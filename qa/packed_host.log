@@ -1,0 +1,229 @@
+Warning: getifaddrs returns Operation not permitted
+Warning: getifaddrs returns Operation not permitted
+WorkerThreadPool: 9 threads, 2 max low-priority.
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+SDL: Init OK!
+Accessibility: AccessKit driver loaded.
+Xshape 1.1 detected.
+Xinerama 1.1 detected.
+Xrandr 1.6 detected.
+Xrender 0.11 detected.
+Xinput 2.2 detected.
+XInput: Refreshing devices.
+XInput: No touch devices found.
+Input method started.
+Detecting GPUs, set DRI_PRIME in the environment to override GPU detection logic.
+Only one GPU found, using default.
+Accessibility: window 0 adapter created.
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+XcursorGetTheme could not get cursor theme
+Failed loading custom cursor: crossed_circle
+DBus 1.16.6 detected.
+Using "default" pen tablet driver...
+Shader 'CanvasSdfShaderGLES3' SHA256: e1fc4015d45db07fce0346b99c312728ab006030520ec796da1461e1428345c5
+Shader 'SkeletonShaderGLES3' SHA256: e42116215ed2a92dea7085176e3b3f1089edcb71a3405ab67073ce8e77114587
+Shader 'ParticlesShaderGLES3' SHA256: ffb4401639aafac71f9f113685cb6db157587dac2f1a352495327188f37419b2
+Shader 'ParticlesCopyShaderGLES3' SHA256: 826f4c822241d48a5251f5069f9781b034e657d580e0c94bb916da952bee53b5
+Shader 'CopyShaderGLES3' SHA256: 8e9443aa4b684ddd8943bffac4063cca51daba573b73bd6ebb6a15a023b35d42
+Shader 'CubemapFilterShaderGLES3' SHA256: 7d0f7673e184bb74d9f911e0aa90b55d157f7c33b79e4672b4fca4fb3573ac00
+Shader 'GlowShaderGLES3' SHA256: 427cfd9bd0cc4045ecaa4bc4f23055a2a40660411d8e1663897a7c2cd3c80665
+Shader 'PostShaderGLES3' SHA256: d42fe4516c6fdc8d420760c688277f65a0eb2c3ab6939c556404e04b25605697
+Shader 'FeedShaderGLES3' SHA256: 9c5f15371d9ed62661ff3bb3ecc28f82cb15be9a4be89518b1f6fd8d372fbe4b
+Shader 'CanvasShaderGLES3' SHA256: 16f1396f2f5ac39d277138cd33a6d284e2d97309f2a547816c220d0ef0318826
+Shader 'CanvasOcclusionShaderGLES3' SHA256: 6baa8caaecef40c331cf27f156879d8ca7d8bf94ec84f8168903490f61264d2d
+Shader 'SceneShaderGLES3' SHA256: 31a20b10164e4dec5c32d2d55b7815f3753e61e5a14deee17dcbc8ad8ddad8d8
+Shader 'SkyShaderGLES3' SHA256: 018037c76675d5aa479b8d6fab4462587586616124093692f099b74ed4b847ef
+Shader 'TexBlitShaderGLES3' SHA256: 164ea8204afa014fcb0dc8b854e570f311fcde3c83c12332ea81730620f6a63d
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+CORE API HASH: 2004498165
+EDITOR API HASH: 1696660745
+SceneTreeFTI: traversal method DEFAULT
+Loaded system CA certificates
+Loading resource: res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn remapped: res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn
+Loading resource: res://game/main.gdc remapped: res://game/main.gdc
+Completed load for: 'res://game/main.gd' remapped 'res://game/main.gdc' at thread -1
+Completed load for: 'res://main.tscn' remapped 'res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn' at thread -1
+Loading resource: res://assets/v3/NotoSerif.ttf remapped: res://assets/v3/NotoSerif.ttf
+Loading resource: res://.godot/imported/NotoSerif.ttf-69b61435325a30dddffe13cf064c3729.fontdata remapped: res://.godot/imported/NotoSerif.ttf-69b61435325a30dddffe13cf064c3729.fontdata
+Completed load for: 'res://assets/v3/NotoSerif.ttf' remapped 'res://assets/v3/NotoSerif.ttf' at thread -1
+Loading resource: res://assets/v3/Inter.ttf remapped: res://assets/v3/Inter.ttf
+Loading resource: res://.godot/imported/Inter.ttf-a21e2462b9d3c6ebfd686c1f85330dd9.fontdata remapped: res://.godot/imported/Inter.ttf-a21e2462b9d3c6ebfd686c1f85330dd9.fontdata
+Completed load for: 'res://assets/v3/Inter.ttf' remapped 'res://assets/v3/Inter.ttf' at thread -1
+Loading resource: res://assets/v3/Wood049_1K-JPG_Color.jpg remapped: res://assets/v3/Wood049_1K-JPG_Color.jpg
+Loading resource: res://.godot/imported/Wood049_1K-JPG_Color.jpg-6c7e7e983d1a1ada74933c8c9ce52c41.ctex remapped: res://.godot/imported/Wood049_1K-JPG_Color.jpg-6c7e7e983d1a1ada74933c8c9ce52c41.ctex
+Completed load for: 'res://assets/v3/Wood049_1K-JPG_Color.jpg' remapped 'res://assets/v3/Wood049_1K-JPG_Color.jpg' at thread -1
+Loading resource: res://assets/v3/wooden_bookshelf_worn.gltf remapped: res://assets/v3/wooden_bookshelf_worn.gltf
+Loading resource: res://.godot/imported/wooden_bookshelf_worn.gltf-677fa731db40ff8c59b52493a04a5cf5.scn remapped: res://.godot/imported/wooden_bookshelf_worn.gltf-677fa731db40ff8c59b52493a04a5cf5.scn
+Loading resource: res://assets/v3/textures/wooden_bookshelf_worn_diff_1k.jpg remapped: res://assets/v3/textures/wooden_bookshelf_worn_diff_1k.jpg
+Loading resource: res://.godot/imported/wooden_bookshelf_worn_diff_1k.jpg-cb3d3e2ec76006591d9402232687302f.ctex remapped: res://.godot/imported/wooden_bookshelf_worn_diff_1k.jpg-cb3d3e2ec76006591d9402232687302f.ctex
+Completed load for: 'res://assets/v3/textures/wooden_bookshelf_worn_diff_1k.jpg' remapped 'res://assets/v3/textures/wooden_bookshelf_worn_diff_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/wooden_bookshelf_worn_arm_1k.jpg remapped: res://assets/v3/textures/wooden_bookshelf_worn_arm_1k.jpg
+Loading resource: res://.godot/imported/wooden_bookshelf_worn_arm_1k.jpg-8ebf1510851753add0af0d130bc77b8b.ctex remapped: res://.godot/imported/wooden_bookshelf_worn_arm_1k.jpg-8ebf1510851753add0af0d130bc77b8b.ctex
+Completed load for: 'res://assets/v3/textures/wooden_bookshelf_worn_arm_1k.jpg' remapped 'res://assets/v3/textures/wooden_bookshelf_worn_arm_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/wooden_bookshelf_worn_nor_gl_1k.jpg remapped: res://assets/v3/textures/wooden_bookshelf_worn_nor_gl_1k.jpg
+Loading resource: res://.godot/imported/wooden_bookshelf_worn_nor_gl_1k.jpg-9284bdb4557b9ebd3d743cc6dfee103e.ctex remapped: res://.godot/imported/wooden_bookshelf_worn_nor_gl_1k.jpg-9284bdb4557b9ebd3d743cc6dfee103e.ctex
+Completed load for: 'res://assets/v3/textures/wooden_bookshelf_worn_nor_gl_1k.jpg' remapped 'res://assets/v3/textures/wooden_bookshelf_worn_nor_gl_1k.jpg' at thread -1
+Completed load for: 'res://assets/v3/wooden_bookshelf_worn.gltf' remapped 'res://assets/v3/wooden_bookshelf_worn.gltf' at thread -1
+Loading resource: res://assets/v3/book_encyclopedia_set_01.gltf remapped: res://assets/v3/book_encyclopedia_set_01.gltf
+Loading resource: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn remapped: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn
+Loading resource: res://assets/v3/textures/book_encyclopedia_set_01_cover_diff_1k.jpg remapped: res://assets/v3/textures/book_encyclopedia_set_01_cover_diff_1k.jpg
+Loading resource: res://.godot/imported/book_encyclopedia_set_01_cover_diff_1k.jpg-a38012178b8d69d113b688fcf34a9860.ctex remapped: res://.godot/imported/book_encyclopedia_set_01_cover_diff_1k.jpg-a38012178b8d69d113b688fcf34a9860.ctex
+Completed load for: 'res://assets/v3/textures/book_encyclopedia_set_01_cover_diff_1k.jpg' remapped 'res://assets/v3/textures/book_encyclopedia_set_01_cover_diff_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/book_encyclopedia_set_01_cover_arm_1k.jpg remapped: res://assets/v3/textures/book_encyclopedia_set_01_cover_arm_1k.jpg
+Loading resource: res://.godot/imported/book_encyclopedia_set_01_cover_arm_1k.jpg-57457a737b4b7daf0678d3c7b37718a5.ctex remapped: res://.godot/imported/book_encyclopedia_set_01_cover_arm_1k.jpg-57457a737b4b7daf0678d3c7b37718a5.ctex
+Completed load for: 'res://assets/v3/textures/book_encyclopedia_set_01_cover_arm_1k.jpg' remapped 'res://assets/v3/textures/book_encyclopedia_set_01_cover_arm_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg remapped: res://assets/v3/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg
+Loading resource: res://.godot/imported/book_encyclopedia_set_01_cover_nor_gl_1k.jpg-7ee13fb86b6c22cff98473d9df34b511.ctex remapped: res://.godot/imported/book_encyclopedia_set_01_cover_nor_gl_1k.jpg-7ee13fb86b6c22cff98473d9df34b511.ctex
+Completed load for: 'res://assets/v3/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg' remapped 'res://assets/v3/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/book_encyclopedia_set_01_paper_diff_1k.jpg remapped: res://assets/v3/textures/book_encyclopedia_set_01_paper_diff_1k.jpg
+Loading resource: res://.godot/imported/book_encyclopedia_set_01_paper_diff_1k.jpg-573c9386be6905e862a59d153dd643b2.ctex remapped: res://.godot/imported/book_encyclopedia_set_01_paper_diff_1k.jpg-573c9386be6905e862a59d153dd643b2.ctex
+Completed load for: 'res://assets/v3/textures/book_encyclopedia_set_01_paper_diff_1k.jpg' remapped 'res://assets/v3/textures/book_encyclopedia_set_01_paper_diff_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg remapped: res://assets/v3/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg
+Loading resource: res://.godot/imported/book_encyclopedia_set_01_paper_roughness_1k.jpg-72f2d165c4cb94aa2470ef1e1e6c3941.ctex remapped: res://.godot/imported/book_encyclopedia_set_01_paper_roughness_1k.jpg-72f2d165c4cb94aa2470ef1e1e6c3941.ctex
+Completed load for: 'res://assets/v3/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg' remapped 'res://assets/v3/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg remapped: res://assets/v3/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg
+Loading resource: res://.godot/imported/book_encyclopedia_set_01_paper_nor_gl_1k.jpg-a0f9f6f105c0f52b09dbce4761e86a43.ctex remapped: res://.godot/imported/book_encyclopedia_set_01_paper_nor_gl_1k.jpg-a0f9f6f105c0f52b09dbce4761e86a43.ctex
+Completed load for: 'res://assets/v3/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg' remapped 'res://assets/v3/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg' at thread -1
+Completed load for: 'res://assets/v3/book_encyclopedia_set_01.gltf' remapped 'res://assets/v3/book_encyclopedia_set_01.gltf' at thread -1
+Loading resource: res://assets/v3/book_encyclopedia_set_01.gltf remapped: res://assets/v3/book_encyclopedia_set_01.gltf
+Loading resource: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn remapped: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn
+Completed load for: 'res://assets/v3/book_encyclopedia_set_01.gltf' remapped 'res://assets/v3/book_encyclopedia_set_01.gltf' at thread -1
+Loading resource: res://assets/v3/modern_arm_chair_01.gltf remapped: res://assets/v3/modern_arm_chair_01.gltf
+Loading resource: res://.godot/imported/modern_arm_chair_01.gltf-122b2661cf2846975b6b0c1ff2cac3f1.scn remapped: res://.godot/imported/modern_arm_chair_01.gltf-122b2661cf2846975b6b0c1ff2cac3f1.scn
+Loading resource: res://assets/v3/textures/modern_arm_chair_01_legs_diff_1k.jpg remapped: res://assets/v3/textures/modern_arm_chair_01_legs_diff_1k.jpg
+Loading resource: res://.godot/imported/modern_arm_chair_01_legs_diff_1k.jpg-a6db9b4719d23ac90b7d3a526a7bb677.ctex remapped: res://.godot/imported/modern_arm_chair_01_legs_diff_1k.jpg-a6db9b4719d23ac90b7d3a526a7bb677.ctex
+Completed load for: 'res://assets/v3/textures/modern_arm_chair_01_legs_diff_1k.jpg' remapped 'res://assets/v3/textures/modern_arm_chair_01_legs_diff_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/modern_arm_chair_01_legs_arm_1k.jpg remapped: res://assets/v3/textures/modern_arm_chair_01_legs_arm_1k.jpg
+Loading resource: res://.godot/imported/modern_arm_chair_01_legs_arm_1k.jpg-502654081c534a7c3d84ca92d5ba401e.ctex remapped: res://.godot/imported/modern_arm_chair_01_legs_arm_1k.jpg-502654081c534a7c3d84ca92d5ba401e.ctex
+Completed load for: 'res://assets/v3/textures/modern_arm_chair_01_legs_arm_1k.jpg' remapped 'res://assets/v3/textures/modern_arm_chair_01_legs_arm_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg remapped: res://assets/v3/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg
+Loading resource: res://.godot/imported/modern_arm_chair_01_legs_nor_gl_1k.jpg-55352399b48dce2515ba57249ebcb95a.ctex remapped: res://.godot/imported/modern_arm_chair_01_legs_nor_gl_1k.jpg-55352399b48dce2515ba57249ebcb95a.ctex
+Completed load for: 'res://assets/v3/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg' remapped 'res://assets/v3/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/modern_arm_chair_01_pillow_diff_1k.jpg remapped: res://assets/v3/textures/modern_arm_chair_01_pillow_diff_1k.jpg
+Loading resource: res://.godot/imported/modern_arm_chair_01_pillow_diff_1k.jpg-a0ab14af0a4d2949a56f886993c1670f.ctex remapped: res://.godot/imported/modern_arm_chair_01_pillow_diff_1k.jpg-a0ab14af0a4d2949a56f886993c1670f.ctex
+Completed load for: 'res://assets/v3/textures/modern_arm_chair_01_pillow_diff_1k.jpg' remapped 'res://assets/v3/textures/modern_arm_chair_01_pillow_diff_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/modern_arm_chair_01_pillow_arm_1k.jpg remapped: res://assets/v3/textures/modern_arm_chair_01_pillow_arm_1k.jpg
+Loading resource: res://.godot/imported/modern_arm_chair_01_pillow_arm_1k.jpg-782688a5d39605bc7222c9b703e9da4d.ctex remapped: res://.godot/imported/modern_arm_chair_01_pillow_arm_1k.jpg-782688a5d39605bc7222c9b703e9da4d.ctex
+Completed load for: 'res://assets/v3/textures/modern_arm_chair_01_pillow_arm_1k.jpg' remapped 'res://assets/v3/textures/modern_arm_chair_01_pillow_arm_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg remapped: res://assets/v3/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg
+Loading resource: res://.godot/imported/modern_arm_chair_01_pillow_nor_gl_1k.jpg-4e815bbb133aa0450720ca8a45e303e9.ctex remapped: res://.godot/imported/modern_arm_chair_01_pillow_nor_gl_1k.jpg-4e815bbb133aa0450720ca8a45e303e9.ctex
+Completed load for: 'res://assets/v3/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg' remapped 'res://assets/v3/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg' at thread -1
+Completed load for: 'res://assets/v3/modern_arm_chair_01.gltf' remapped 'res://assets/v3/modern_arm_chair_01.gltf' at thread -1
+Loading resource: res://assets/v3/wooden_bookshelf_worn.gltf remapped: res://assets/v3/wooden_bookshelf_worn.gltf
+Loading resource: res://.godot/imported/wooden_bookshelf_worn.gltf-677fa731db40ff8c59b52493a04a5cf5.scn remapped: res://.godot/imported/wooden_bookshelf_worn.gltf-677fa731db40ff8c59b52493a04a5cf5.scn
+Completed load for: 'res://assets/v3/wooden_bookshelf_worn.gltf' remapped 'res://assets/v3/wooden_bookshelf_worn.gltf' at thread -1
+Loading resource: res://assets/v3/book_encyclopedia_set_01.gltf remapped: res://assets/v3/book_encyclopedia_set_01.gltf
+Loading resource: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn remapped: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn
+Completed load for: 'res://assets/v3/book_encyclopedia_set_01.gltf' remapped 'res://assets/v3/book_encyclopedia_set_01.gltf' at thread -1
+Loading resource: res://assets/v3/book_encyclopedia_set_01.gltf remapped: res://assets/v3/book_encyclopedia_set_01.gltf
+Loading resource: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn remapped: res://.godot/imported/book_encyclopedia_set_01.gltf-defc205c0e4058744bfe7e838069155c.scn
+Completed load for: 'res://assets/v3/book_encyclopedia_set_01.gltf' remapped 'res://assets/v3/book_encyclopedia_set_01.gltf' at thread -1
+Loading resource: res://assets/v3/modern_arm_chair_01.gltf remapped: res://assets/v3/modern_arm_chair_01.gltf
+Loading resource: res://.godot/imported/modern_arm_chair_01.gltf-122b2661cf2846975b6b0c1ff2cac3f1.scn remapped: res://.godot/imported/modern_arm_chair_01.gltf-122b2661cf2846975b6b0c1ff2cac3f1.scn
+Completed load for: 'res://assets/v3/modern_arm_chair_01.gltf' remapped 'res://assets/v3/modern_arm_chair_01.gltf' at thread -1
+Loading resource: res://assets/v3/alternate.glb remapped: res://assets/v3/alternate.glb
+Loading resource: res://.godot/imported/alternate.glb-69aaa329919d4f4bce5c56c4369fe363.scn remapped: res://.godot/imported/alternate.glb-69aaa329919d4f4bce5c56c4369fe363.scn
+Completed load for: 'res://assets/v3/alternate.glb' remapped 'res://assets/v3/alternate.glb' at thread -1
+Loading resource: res://assets/v3/computerScreen.fbx remapped: res://assets/v3/computerScreen.fbx
+Loading resource: res://.godot/imported/computerScreen.fbx-e2dd8d5c4b387d43588386735c8ddc6a.scn remapped: res://.godot/imported/computerScreen.fbx-e2dd8d5c4b387d43588386735c8ddc6a.scn
+Completed load for: 'res://assets/v3/computerScreen.fbx' remapped 'res://assets/v3/computerScreen.fbx' at thread -1
+Loading resource: res://assets/v3/desk_lamp_arm_01.gltf remapped: res://assets/v3/desk_lamp_arm_01.gltf
+Loading resource: res://.godot/imported/desk_lamp_arm_01.gltf-d1e8310cb73bf1892ab178c3290e04d0.scn remapped: res://.godot/imported/desk_lamp_arm_01.gltf-d1e8310cb73bf1892ab178c3290e04d0.scn
+Loading resource: res://assets/v3/textures/desk_lamp_arm_01_diff_1k.jpg remapped: res://assets/v3/textures/desk_lamp_arm_01_diff_1k.jpg
+Loading resource: res://.godot/imported/desk_lamp_arm_01_diff_1k.jpg-18159ffb58808946f5b5932e6e2109ec.ctex remapped: res://.godot/imported/desk_lamp_arm_01_diff_1k.jpg-18159ffb58808946f5b5932e6e2109ec.ctex
+Completed load for: 'res://assets/v3/textures/desk_lamp_arm_01_diff_1k.jpg' remapped 'res://assets/v3/textures/desk_lamp_arm_01_diff_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/desk_lamp_arm_01_arm_1k.jpg remapped: res://assets/v3/textures/desk_lamp_arm_01_arm_1k.jpg
+Loading resource: res://.godot/imported/desk_lamp_arm_01_arm_1k.jpg-8a21d1defab03db0c8089b793a7be1b0.ctex remapped: res://.godot/imported/desk_lamp_arm_01_arm_1k.jpg-8a21d1defab03db0c8089b793a7be1b0.ctex
+Completed load for: 'res://assets/v3/textures/desk_lamp_arm_01_arm_1k.jpg' remapped 'res://assets/v3/textures/desk_lamp_arm_01_arm_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/desk_lamp_arm_01_nor_gl_1k.jpg remapped: res://assets/v3/textures/desk_lamp_arm_01_nor_gl_1k.jpg
+Loading resource: res://.godot/imported/desk_lamp_arm_01_nor_gl_1k.jpg-7527ed02acdbc58c452315d559c15531.ctex remapped: res://.godot/imported/desk_lamp_arm_01_nor_gl_1k.jpg-7527ed02acdbc58c452315d559c15531.ctex
+Completed load for: 'res://assets/v3/textures/desk_lamp_arm_01_nor_gl_1k.jpg' remapped 'res://assets/v3/textures/desk_lamp_arm_01_nor_gl_1k.jpg' at thread -1
+Completed load for: 'res://assets/v3/desk_lamp_arm_01.gltf' remapped 'res://assets/v3/desk_lamp_arm_01.gltf' at thread -1
+Loading resource: res://assets/v3/mantel_clock_01.gltf remapped: res://assets/v3/mantel_clock_01.gltf
+Loading resource: res://.godot/imported/mantel_clock_01.gltf-8fa79d09690b95fbff67f0eb01ad1294.scn remapped: res://.godot/imported/mantel_clock_01.gltf-8fa79d09690b95fbff67f0eb01ad1294.scn
+Loading resource: res://assets/v3/textures/mantel_clock_01_diff_1k.jpg remapped: res://assets/v3/textures/mantel_clock_01_diff_1k.jpg
+Loading resource: res://.godot/imported/mantel_clock_01_diff_1k.jpg-a7c48b3d82319fd83593a326ebe69ff3.ctex remapped: res://.godot/imported/mantel_clock_01_diff_1k.jpg-a7c48b3d82319fd83593a326ebe69ff3.ctex
+Completed load for: 'res://assets/v3/textures/mantel_clock_01_diff_1k.jpg' remapped 'res://assets/v3/textures/mantel_clock_01_diff_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/mantel_clock_01_arm_1k.jpg remapped: res://assets/v3/textures/mantel_clock_01_arm_1k.jpg
+Loading resource: res://.godot/imported/mantel_clock_01_arm_1k.jpg-2032eea9446bece268aa3781ba49ae7a.ctex remapped: res://.godot/imported/mantel_clock_01_arm_1k.jpg-2032eea9446bece268aa3781ba49ae7a.ctex
+Completed load for: 'res://assets/v3/textures/mantel_clock_01_arm_1k.jpg' remapped 'res://assets/v3/textures/mantel_clock_01_arm_1k.jpg' at thread -1
+Loading resource: res://assets/v3/textures/mantel_clock_01_nor_gl_1k.jpg remapped: res://assets/v3/textures/mantel_clock_01_nor_gl_1k.jpg
+Loading resource: res://.godot/imported/mantel_clock_01_nor_gl_1k.jpg-16094f75bf8e709c5080c8d4ed1a72e4.ctex remapped: res://.godot/imported/mantel_clock_01_nor_gl_1k.jpg-16094f75bf8e709c5080c8d4ed1a72e4.ctex
+Completed load for: 'res://assets/v3/textures/mantel_clock_01_nor_gl_1k.jpg' remapped 'res://assets/v3/textures/mantel_clock_01_nor_gl_1k.jpg' at thread -1
+Completed load for: 'res://assets/v3/mantel_clock_01.gltf' remapped 'res://assets/v3/mantel_clock_01.gltf' at thread -1
+Loading resource: res://assets/v3/globe.glb remapped: res://assets/v3/globe.glb
+Loading resource: res://.godot/imported/globe.glb-4a2fe63cf5abf93898a7a2a40cb32537.scn remapped: res://.godot/imported/globe.glb-4a2fe63cf5abf93898a7a2a40cb32537.scn
+Loading resource: res://assets/v3/globe_House_Props_Diffuse.png remapped: res://assets/v3/globe_House_Props_Diffuse.png
+Loading resource: res://.godot/imported/globe_House_Props_Diffuse.png-bb38337573cf947ba309ab44dd4d275d.ctex remapped: res://.godot/imported/globe_House_Props_Diffuse.png-bb38337573cf947ba309ab44dd4d275d.ctex
+Completed load for: 'res://assets/v3/globe_House_Props_Diffuse.png' remapped 'res://assets/v3/globe_House_Props_Diffuse.png' at thread -1
+Completed load for: 'res://assets/v3/globe.glb' remapped 'res://assets/v3/globe.glb' at thread -1
+Loading resource: res://assets/v3/land.glb remapped: res://assets/v3/land.glb
+Loading resource: res://.godot/imported/land.glb-106265960f8337be3f2f528eb6478fab.scn remapped: res://.godot/imported/land.glb-106265960f8337be3f2f528eb6478fab.scn
+Completed load for: 'res://assets/v3/land.glb' remapped 'res://assets/v3/land.glb' at thread -1
+Loading resource: res://assets/v3/mobile.glb remapped: res://assets/v3/mobile.glb
+Loading resource: res://.godot/imported/mobile.glb-e8fac0451e78fdf10167ba254e1faed6.scn remapped: res://.godot/imported/mobile.glb-e8fac0451e78fdf10167ba254e1faed6.scn
+Loading resource: res://assets/v3/mobile_endesga64_1024.png remapped: res://assets/v3/mobile_endesga64_1024.png
+Loading resource: res://.godot/imported/mobile_endesga64_1024.png-d55658f80c246ced3f537fabd683fccd.ctex remapped: res://.godot/imported/mobile_endesga64_1024.png-d55658f80c246ced3f537fabd683fccd.ctex
+Completed load for: 'res://assets/v3/mobile_endesga64_1024.png' remapped 'res://assets/v3/mobile_endesga64_1024.png' at thread -1
+Completed load for: 'res://assets/v3/mobile.glb' remapped 'res://assets/v3/mobile.glb' at thread -1
+Loading resource: res://assets/v3/mug.glb remapped: res://assets/v3/mug.glb
+Loading resource: res://.godot/imported/mug.glb-7c9810c0c992ee0dc9f3416800176d4e.scn remapped: res://.godot/imported/mug.glb-7c9810c0c992ee0dc9f3416800176d4e.scn
+Completed load for: 'res://assets/v3/mug.glb' remapped 'res://assets/v3/mug.glb' at thread -1
+Loading resource: res://assets/v3/folder.glb remapped: res://assets/v3/folder.glb
+Loading resource: res://.godot/imported/folder.glb-edc0ea394ddbb0238001acfdfe990dac.scn remapped: res://.godot/imported/folder.glb-edc0ea394ddbb0238001acfdfe990dac.scn
+Completed load for: 'res://assets/v3/folder.glb' remapped 'res://assets/v3/folder.glb' at thread -1
+Loading resource: res://assets/v3/pen.glb remapped: res://assets/v3/pen.glb
+Loading resource: res://.godot/imported/pen.glb-8821cda47cc4b55bfc1717299b6440b1.scn remapped: res://.godot/imported/pen.glb-8821cda47cc4b55bfc1717299b6440b1.scn
+Completed load for: 'res://assets/v3/pen.glb' remapped 'res://assets/v3/pen.glb' at thread -1
+Loading resource: res://assets/v3/ru.svg remapped: res://assets/v3/ru.svg
+Loading resource: res://.godot/imported/ru.svg-0fe5d4b013ee2dc9b061952e43a4184a.ctex remapped: res://.godot/imported/ru.svg-0fe5d4b013ee2dc9b061952e43a4184a.ctex
+Completed load for: 'res://assets/v3/ru.svg' remapped 'res://assets/v3/ru.svg' at thread -1
+Loading resource: res://assets/v3/Hand_low_R.gltf remapped: res://assets/v3/Hand_low_R.gltf
+Loading resource: res://.godot/imported/Hand_low_R.gltf-1bb941194c878ae41c2925b1e6f7fd85.scn remapped: res://.godot/imported/Hand_low_R.gltf-1bb941194c878ae41c2925b1e6f7fd85.scn
+Completed load for: 'res://assets/v3/Hand_low_R.gltf' remapped 'res://assets/v3/Hand_low_R.gltf' at thread -1
+Loading resource: res://assets/v3/grip.res remapped: res://assets/v3/grip.res
+Completed load for: 'res://assets/v3/grip.res' remapped 'res://assets/v3/grip.res' at thread -1
+Loading resource: res://assets/room.wav remapped: res://assets/room.wav
+Loading resource: res://.godot/imported/room.wav-36858adbb9744515d2b9c1fc1e7a5f8e.sample remapped: res://.godot/imported/room.wav-36858adbb9744515d2b9c1fc1e7a5f8e.sample
+Completed load for: 'res://assets/room.wav' remapped 'res://assets/room.wav' at thread -1
+Loading resource: res://assets/v3/landmark.svg remapped: res://assets/v3/landmark.svg
+Loading resource: res://.godot/imported/landmark.svg-713ec5f7ce3da4b57bf8cba759c619f4.ctex remapped: res://.godot/imported/landmark.svg-713ec5f7ce3da4b57bf8cba759c619f4.ctex
+Completed load for: 'res://assets/v3/landmark.svg' remapped 'res://assets/v3/landmark.svg' at thread -1
+Loading resource: res://assets/v3/feather.svg remapped: res://assets/v3/feather.svg
+Loading resource: res://.godot/imported/feather.svg-55a1a6c7aa93f085138675cae37cfda4.ctex remapped: res://.godot/imported/feather.svg-55a1a6c7aa93f085138675cae37cfda4.ctex
+Completed load for: 'res://assets/v3/feather.svg' remapped 'res://assets/v3/feather.svg' at thread -1
+Loading resource: res://assets/v3/play.svg remapped: res://assets/v3/play.svg
+Loading resource: res://.godot/imported/play.svg-19804b8c65319a1873938f2dfdd87f98.ctex remapped: res://.godot/imported/play.svg-19804b8c65319a1873938f2dfdd87f98.ctex
+Completed load for: 'res://assets/v3/play.svg' remapped 'res://assets/v3/play.svg' at thread -1
+Loading resource: res://assets/v3/save.svg remapped: res://assets/v3/save.svg
+Loading resource: res://.godot/imported/save.svg-0737caebd267885a966e2daefc2653fb.ctex remapped: res://.godot/imported/save.svg-0737caebd267885a966e2daefc2653fb.ctex
+Completed load for: 'res://assets/v3/save.svg' remapped 'res://assets/v3/save.svg' at thread -1
+Loading resource: res://assets/v3/settings.svg remapped: res://assets/v3/settings.svg
+Loading resource: res://.godot/imported/settings.svg-8a19093e8b5c27870ee5c76d4d7ce78e.ctex remapped: res://.godot/imported/settings.svg-8a19093e8b5c27870ee5c76d4d7ce78e.ctex
+Completed load for: 'res://assets/v3/settings.svg' remapped 'res://assets/v3/settings.svg' at thread -1
+Loading resource: res://assets/v3/book-open.svg remapped: res://assets/v3/book-open.svg
+Loading resource: res://.godot/imported/book-open.svg-408d2f402790bac67d49acd5277af832.ctex remapped: res://.godot/imported/book-open.svg-408d2f402790bac67d49acd5277af832.ctex
+Completed load for: 'res://assets/v3/book-open.svg' remapped 'res://assets/v3/book-open.svg' at thread -1
+Loading resource: res://assets/v3/power.svg remapped: res://assets/v3/power.svg
+Loading resource: res://.godot/imported/power.svg-1eca2d92c4332302d65519038d56c5f2.ctex remapped: res://.godot/imported/power.svg-1eca2d92c4332302d65519038d56c5f2.ctex
+Completed load for: 'res://assets/v3/power.svg' remapped 'res://assets/v3/power.svg' at thread -1
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 1 resources still in use at exit.
+   at: clear (core/io/resource.cpp:817)
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"
+Accessibility: window 0 adapter destroyed.
+Leaked instance: AudioStreamPlaybackWAV:9223372088176281650 - Reference count: 1
+Leaked instance: AudioStreamWAV:9223372088109172789 - Reference count: 1
+Hint: Leaked instances typically happen when nodes are removed from the scene tree (with `remove_child()`) but not freed (with `free()` or `queue_free()`).
+Resource still in use: res://assets/room.wav (AudioStreamWAV)
+Orphan StringName: Master (static: 0, total: 2)
+StringName: 1 unclaimed string names at exit.
+code 0

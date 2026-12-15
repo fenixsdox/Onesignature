@@ -1,0 +1,23 @@
+Linux e40c38a67540 6.18.64 #1 SMP Fri Nov 20 00:21:14 UTC 2026 x86_64 GNU/Linux
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vdb         20G  6.9G   12G  37% /workspace
+               total        used        free      shared  buff/cache   available
+Mem:           9.7Gi       2.9Gi       2.0Gi       735Mi       5.9Gi       6.8Gi
+Swap:             0B          0B          0B
+/usr/local/bin/git
+/usr/bin/curl
+/usr/bin/unzip
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3
+MISSING_OR_NOT_ON_PATH: cmake
+MISSING_OR_NOT_ON_PATH: ninja
+/usr/bin/java
+MISSING_OR_NOT_ON_PATH: javac
+/usr/bin/gcc
+/usr/bin/g++
+/usr/local/bin/godot
+/usr/local/bin/godot4
+MISSING_OR_NOT_ON_PATH: sdkmanager
+MISSING_OR_NOT_ON_PATH: adb
+ANDROID_HOME=
+ANDROID_SDK_ROOT=
+JAVA_HOME=

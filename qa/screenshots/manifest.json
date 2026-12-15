@@ -1,0 +1,1466 @@
+[
+  {
+    "file": "qa/screenshots/v2/menu.png",
+    "state": "menu",
+    "scene": "main.tscn",
+    "commit": "0633ceb",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "861c1d8d7ede916ef2a75be43bc6bc4fe866444b81723a46f83bf558b6905a26"
+  },
+  {
+    "file": "qa/screenshots/v2/new.png",
+    "state": "new",
+    "scene": "main.tscn",
+    "commit": "0633ceb",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "a499e474e282c73735360e4c8d2bd83783dc9e95e98d9cba2ca5b61734ddffed"
+  },
+  {
+    "file": "qa/screenshots/v2/return.png",
+    "state": "return",
+    "scene": "main.tscn",
+    "commit": "0633ceb",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "861c1d8d7ede916ef2a75be43bc6bc4fe866444b81723a46f83bf558b6905a26"
+  },
+  {
+    "file": "qa/screenshots/v2/settings.png",
+    "state": "settings",
+    "scene": "main.tscn",
+    "commit": "0633ceb",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "3135421995514d40da3ad355d1e153c533f81a90b848d371d3919f5ef8bd26c2"
+  },
+  {
+    "file": "qa/screenshots/a/country.png",
+    "state": "country",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP A",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "8193e809632c93d363e90e0556788ecbf2e634542ffcd02d6e25fc16dd4a8ef2"
+  },
+  {
+    "file": "qa/screenshots/a/desk.png",
+    "state": "desk",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP A",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "620538acd685cdc09ab65798423bf2ff53576afccd139511535934edf731f86e"
+  },
+  {
+    "file": "qa/screenshots/a/menu.png",
+    "state": "menu",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP A",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "fb0e0f2fdb6b453e00b46929d1d57cd1fe14a20e20b6edfc7056c39521f04a41"
+  },
+  {
+    "file": "qa/screenshots/b/computer.png",
+    "state": "computer",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "af011021e8c91cd1c74685ec25ad8f5101b5da293e5c9fe30ad91c3cd9a6f81e"
+  },
+  {
+    "file": "qa/screenshots/b/country.png",
+    "state": "country",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "204a8aca1580c0db8f6f65595b1335bf84bd892f66793cc2b4cab2629d011ef5"
+  },
+  {
+    "file": "qa/screenshots/b/decree.png",
+    "state": "decree",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "d9d1b04b5b2314f50e6277471e8e8817a836c257db9f0648db738b43d9d1b8df"
+  },
+  {
+    "file": "qa/screenshots/b/desk.png",
+    "state": "desk",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "7884143c10eb5cea4d40e66473af8b3aca6d4aa93b8f8541c195bb28d70f8b86"
+  },
+  {
+    "file": "qa/screenshots/b/end.png",
+    "state": "end",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "21df44f31f554b4b9b84e6eb9cb7bff52222d0831ebec9a684f5513f3a6ff284"
+  },
+  {
+    "file": "qa/screenshots/b/herter.png",
+    "state": "herter",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "a0cef06b3e99e55c74d91cd4957208b973f721590390789af4415eb8fff3e62e"
+  },
+  {
+    "file": "qa/screenshots/b/history.png",
+    "state": "history",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "3bf54c051e662c0531f2934c7aab3e2b902d3c1750a80809b11fb38867165f68"
+  },
+  {
+    "file": "qa/screenshots/b/laws.png",
+    "state": "laws",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "2207c339faa3e8848cc9d67d24263f8c485d19c8ca857ca933bde292cad0e502"
+  },
+  {
+    "file": "qa/screenshots/b/menu.png",
+    "state": "menu",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "4ac68344a35ba8349a3cfcc7ea0d6d39bf84489157a7b4e959659e7134a2d9dc"
+  },
+  {
+    "file": "qa/screenshots/b/pause_menu.png",
+    "state": "pause_menu",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "1b35535d2c38d6486d5dd69aacb97ad7054aa4913829baea5f4ee17638de6ebb"
+  },
+  {
+    "file": "qa/screenshots/b/phone.png",
+    "state": "phone",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "a6852acf4ec1d8a5d0083ecb700b91bc9b507d810e60a9d0b152c0b2dc3eed8e"
+  },
+  {
+    "file": "qa/screenshots/b/press.png",
+    "state": "press",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "2c6c9e4d8466abfe1c31158a99acae7f6dbc460846295d79a5eaa9a48bdd6803"
+  },
+  {
+    "file": "qa/screenshots/b/reports.png",
+    "state": "reports",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "11f586879b83893e0dc60bde174deef6b04f6e3b79bc651ebbaba27df827d87a"
+  },
+  {
+    "file": "qa/screenshots/b/settings.png",
+    "state": "settings",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "a1639a7cb8b3d80fed0b18700dc4d7586ea56f3311e9f3d42b6d2e2796bd0158"
+  },
+  {
+    "file": "qa/screenshots/b/slots.png",
+    "state": "slots",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "523daccdc2e34c0592bc50e6d2c28bfc71266d29cb8388603b1b3e5e699f0584"
+  },
+  {
+    "file": "qa/screenshots/b/truth.png",
+    "state": "truth",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "5544a8ed9e79b5c6ffc09e0ff8f73e4fe2cfad23ab88b0ded8f768a33e9454a5"
+  },
+  {
+    "file": "qa/screenshots/b/whats.png",
+    "state": "whats",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "25007104a6d0908d49990a9036726a4e330d816620370f258552dfe3fd9ffcb1"
+  },
+  {
+    "file": "qa/screenshots/b/world.png",
+    "state": "world",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP B",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e9050f76c090177763c720123b57f71d098f9801ba0fc7e3a5d1d6d4352f8726"
+  },
+  {
+    "file": "qa/screenshots/c/analysis.png",
+    "state": "analysis",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "2bd86d43d785351f011bb47e913b8db5686154109f76c8f19dbb168b25286b51"
+  },
+  {
+    "file": "qa/screenshots/c/country.png",
+    "state": "country",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "8ffa9d8f94bb923d00ebf9f5c8594d2204aa4768b28dba279852236b9be80105"
+  },
+  {
+    "file": "qa/screenshots/c/decree.png",
+    "state": "decree",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "1085415b7f3f48ba5dad4e5625c87fe007d08e847b8ae7ed4c33303f370cc24b"
+  },
+  {
+    "file": "qa/screenshots/c/desk.png",
+    "state": "desk",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "896de9f46c4f7a1be539c733d8286c9e87e1aa86982ab9ba95405a01ba46e58d"
+  },
+  {
+    "file": "qa/screenshots/c/draft.png",
+    "state": "draft",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "2bd86d43d785351f011bb47e913b8db5686154109f76c8f19dbb168b25286b51"
+  },
+  {
+    "file": "qa/screenshots/c/grab.png",
+    "state": "grab",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "177ffd7b89caeb6f059b42baaf2c3d7f77224e4faf2dae6c5fa5636af88ed8e5"
+  },
+  {
+    "file": "qa/screenshots/c/keyboard.png",
+    "state": "keyboard",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "8e9bc92406a412b0e4950ce1bdcce12059c2178d0889ad0b5e70b7b88c9babbe"
+  },
+  {
+    "file": "qa/screenshots/c/menu.png",
+    "state": "menu",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "270619fd6bb6f5cc27675dc57672a93bb2ce2c9abde655a36424d270f1d4eec4"
+  },
+  {
+    "file": "qa/screenshots/c/review.png",
+    "state": "review",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP C",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "2bd86d43d785351f011bb47e913b8db5686154109f76c8f19dbb168b25286b51"
+  },
+  {
+    "file": "qa/screenshots/d/about.png",
+    "state": "about",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "7a9c40db68e5fe16df0ac6fe527146bbfcdc78f84fe9ec4a5a578fbc5749abc5"
+  },
+  {
+    "file": "qa/screenshots/d/analysis.png",
+    "state": "analysis",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e2d0f85d40c4e82128bf363ae0aece68ec77c203b33b231aa397103b5e0a4e24"
+  },
+  {
+    "file": "qa/screenshots/d/computer.png",
+    "state": "computer",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "6ba2d0c4df058f09d3e65d9e35d96a376ac6e618fdd648f495975d52e2f58ac0"
+  },
+  {
+    "file": "qa/screenshots/d/country.png",
+    "state": "country",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "d7cee7d2922e778d41634e18a13d7bb7c7a8ee8ffadd0cacc070635cfdf6073f"
+  },
+  {
+    "file": "qa/screenshots/d/decree.png",
+    "state": "decree",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "ad4a3400465cb7aae91d58c7383d6ec54f9dfe29ad52f19e9bc4e20f93078777"
+  },
+  {
+    "file": "qa/screenshots/d/desk.png",
+    "state": "desk",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "896de9f46c4f7a1be539c733d8286c9e87e1aa86982ab9ba95405a01ba46e58d"
+  },
+  {
+    "file": "qa/screenshots/d/diagnostics.png",
+    "state": "diagnostics",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "5b99a2ad1d8f3fcbd90796de499c962e94aa3a24afc0c7079b77754d3b2d10e4"
+  },
+  {
+    "file": "qa/screenshots/d/draft.png",
+    "state": "draft",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "9a08e6b16e06daf35ab67d4b94c9dbe5e71376d18c73c1847d0a6da5764e7ba1"
+  },
+  {
+    "file": "qa/screenshots/d/end.png",
+    "state": "end",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "3887a0c8756740be96b32b48234b8ae77dfbb22dea12dbe5991233438d7ace69"
+  },
+  {
+    "file": "qa/screenshots/d/grab.png",
+    "state": "grab",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "88562b901115c9bc63bbc4ed1f246e740aeb0f93731a4d1f35b3bbf0f1263b31"
+  },
+  {
+    "file": "qa/screenshots/d/herter.png",
+    "state": "herter",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "823df0880f33006bf795e7e65229d0175142aeddda6acb61f20c9050f0289892"
+  },
+  {
+    "file": "qa/screenshots/d/history.png",
+    "state": "history",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "3148063f24ae84d1f4c49a1785b2dd6c698f2362989ebd7bbf64f463fb18cedf"
+  },
+  {
+    "file": "qa/screenshots/d/keyboard.png",
+    "state": "keyboard",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "8e9bc92406a412b0e4950ce1bdcce12059c2178d0889ad0b5e70b7b88c9babbe"
+  },
+  {
+    "file": "qa/screenshots/d/laws.png",
+    "state": "laws",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "f696981a06f5449e9c370a3312ff17e2cc6ccddbd481038f109c8a61447a9795"
+  },
+  {
+    "file": "qa/screenshots/d/licenses.png",
+    "state": "licenses",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "1984ec7b5498d0fa122c89e43d9b44c4f4f17d42eeb1c4a99171828fc80150cf"
+  },
+  {
+    "file": "qa/screenshots/d/menu.png",
+    "state": "menu",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "69e20594111d0801dfc44b36f28691f6558abfdd1528578ed10751ee9576b8d3"
+  },
+  {
+    "file": "qa/screenshots/d/pause_menu.png",
+    "state": "pause_menu",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "ab4692aad164e75c1b19ed0c15c2d625436dc969569016f178311474ef0c4720"
+  },
+  {
+    "file": "qa/screenshots/d/phone.png",
+    "state": "phone",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "3a1046bd83e505caf3c8318dc738f18268158403cecf428c945976b29c49d5ef"
+  },
+  {
+    "file": "qa/screenshots/d/press.png",
+    "state": "press",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "d7098a873af1d1ec6d1959f99e1de642ed8848eb6ed3cb78b74357c7191cb3c5"
+  },
+  {
+    "file": "qa/screenshots/d/reports.png",
+    "state": "reports",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e41d256518c70baa3c57b5c012f91f9c6e517dd0048c5221e0e9a374d134a554"
+  },
+  {
+    "file": "qa/screenshots/d/result.png",
+    "state": "result",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "940c0d11fc6b7f1a0cccf27f432b472cbbccdaafe252eacbe809518e30cf0186"
+  },
+  {
+    "file": "qa/screenshots/d/review.png",
+    "state": "review",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "603fd20c0368bebebcfd4846c7d11ce9399defd9dfcefce7010a72a1d2f30057"
+  },
+  {
+    "file": "qa/screenshots/d/settings.png",
+    "state": "settings",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "1d8c4fbdbf351661e1b60b25fd689d93eeca6698d3900dc9ae1d267d1b33905a"
+  },
+  {
+    "file": "qa/screenshots/d/sign.png",
+    "state": "sign",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "0325ef139f271c9341c24bee557044e4d8022f35c91d5daf1d9a8b3b1e2815fc"
+  },
+  {
+    "file": "qa/screenshots/d/slots.png",
+    "state": "slots",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "b71cb2a5e7620a40a7922d0916fb047c376288b0dbf2b7a00ecd99132f06ee38"
+  },
+  {
+    "file": "qa/screenshots/d/truth.png",
+    "state": "truth",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "6dde34ddc1d564ac0dfe69ca40442f7b9c667ecc2fe383670382529198bf8f45"
+  },
+  {
+    "file": "qa/screenshots/d/whats.png",
+    "state": "whats",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "53a6467a6be4809c5137686c898ebebe7f08ce62fc942caa6ad08ad684af2c41"
+  },
+  {
+    "file": "qa/screenshots/d/world.png",
+    "state": "world",
+    "scene": "main.tscn",
+    "commit": "a0b2e82 + WIP D",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "1c9dfebb863eb4a8d793ec1ca994cc38e9c06a5cd5d8e02b98eafae8585aea97"
+  },
+  {
+    "file": "qa/screenshots/rc/about.png",
+    "state": "about",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "74d674b8ddb4d0e5f9f732866543684a4e0d8707314d735ac5429814b68f6fbf"
+  },
+  {
+    "file": "qa/screenshots/rc/analysis.png",
+    "state": "analysis",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "b02b1d2435d0b696dfa42dfbd7bf1d702fc0aea44fc6f3d5c4bd865c6bf10b9a"
+  },
+  {
+    "file": "qa/screenshots/rc/computer.png",
+    "state": "computer",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "d0ef2297e3b19a59bb8569c10dbaeab91de9e7bb2cb9107923e5951898feaed5"
+  },
+  {
+    "file": "qa/screenshots/rc/country.png",
+    "state": "country",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "0dd1e674572434e7b1d4ddd79733b5cc75bb502baec210053139e2d3b78c54de"
+  },
+  {
+    "file": "qa/screenshots/rc/country_details.png",
+    "state": "country_details",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "ef7fb713c9d6ccc016e6aa7d718400546344f0c596eab3848defeb5c97ca5de1"
+  },
+  {
+    "file": "qa/screenshots/rc/decree.png",
+    "state": "decree",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "218b268ec4a81132248fbf6ab66f85e99db4ebace49a393c51574351122dfde8"
+  },
+  {
+    "file": "qa/screenshots/rc/desk.png",
+    "state": "desk",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e2016c256acef875b1d4a2a45a688c792aa00690acfa5bc1e7315f1c6a060243"
+  },
+  {
+    "file": "qa/screenshots/rc/diagnostics.png",
+    "state": "diagnostics",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "6cd5f19453606b11ebd4dca3c998e10e05acfeef001c20bb7eaa35dc8de744fb"
+  },
+  {
+    "file": "qa/screenshots/rc/draft.png",
+    "state": "draft",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "253833917116a3f81ea4a4bc5bc2c1ce859f0d5f7bafacf11d60aa3490f06f41"
+  },
+  {
+    "file": "qa/screenshots/rc/end.png",
+    "state": "end",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "8ccde4f580c56a7a6ff777767be99a1f5154e647b71e9c59e46b573b9b34dbc5"
+  },
+  {
+    "file": "qa/screenshots/rc/grab.png",
+    "state": "grab",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "138453c87cec7647e6c3b631569d05ad0653781cec4e22c88e0faa2bb5ce13f3"
+  },
+  {
+    "file": "qa/screenshots/rc/guide.png",
+    "state": "guide",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "3e98f740204ac9e82196a4ab7c365da7a1e41678424d322610558834e06f4a13"
+  },
+  {
+    "file": "qa/screenshots/rc/herter.png",
+    "state": "herter",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "894675aa78489d4feceb63646d54e1fcefdaac391f693f3c70ac249adcd75975"
+  },
+  {
+    "file": "qa/screenshots/rc/history.png",
+    "state": "history",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e68cde1a5335c36d6fbf5880195797e83ca38135d3b346d0a658456ed66470f0"
+  },
+  {
+    "file": "qa/screenshots/rc/keyboard.png",
+    "state": "keyboard",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "79b0ecf691951a5410fb419259ef46b2aa9e77adc45639189571945f960b571a"
+  },
+  {
+    "file": "qa/screenshots/rc/laws.png",
+    "state": "laws",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "2762373042573389392c7f5837e40d6aa4ca5216dcad342ee1d067a2b7343ee3"
+  },
+  {
+    "file": "qa/screenshots/rc/licenses.png",
+    "state": "licenses",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "de1b7d69779257c65588a46f191f5f41eb4d2aef8ede1308f05d2a5c0e9d9499"
+  },
+  {
+    "file": "qa/screenshots/rc/menu.png",
+    "state": "menu",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "754dda42b600c5bb41bf748a8c63cd5205fbf78e6ac6d36e56dc7173ed12f13b"
+  },
+  {
+    "file": "qa/screenshots/rc/pause_menu.png",
+    "state": "pause_menu",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "dd463a4e0e332b7554a39128aa5fce80c1eaca04c9afe46858feccaee5b2f189"
+  },
+  {
+    "file": "qa/screenshots/rc/phone.png",
+    "state": "phone",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "6041214a9800082eab9fb84ae5761a20b9868f7fa0c9cf29d2594a4b5a4a8146"
+  },
+  {
+    "file": "qa/screenshots/rc/press.png",
+    "state": "press",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "d7098a873af1d1ec6d1959f99e1de642ed8848eb6ed3cb78b74357c7191cb3c5"
+  },
+  {
+    "file": "qa/screenshots/rc/reports.png",
+    "state": "reports",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e41d256518c70baa3c57b5c012f91f9c6e517dd0048c5221e0e9a374d134a554"
+  },
+  {
+    "file": "qa/screenshots/rc/result.png",
+    "state": "result",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "bf5f439de93c8e5013e376439c78ff589dd5a008964aeea6c8eda601e6779c97"
+  },
+  {
+    "file": "qa/screenshots/rc/review.png",
+    "state": "review",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "14910e26c07c314a4fff8e6ee51447e526d71563ca92ef1b24579c4f33ae4757"
+  },
+  {
+    "file": "qa/screenshots/rc/settings.png",
+    "state": "settings",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "71fe2d96952a6ebf1cbed01f6657ce62b9219d779c1bfba1b59194c0155d414d"
+  },
+  {
+    "file": "qa/screenshots/rc/sign.png",
+    "state": "sign",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "ceb975521a2c822addd0453b19a16735612cdf1009873228311d2c9bef0a556c"
+  },
+  {
+    "file": "qa/screenshots/rc/slots.png",
+    "state": "slots",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "6c0c48fffbde921e06604c3abdc95d627f8b330be8c571f9a4ea15f56460ade9"
+  },
+  {
+    "file": "qa/screenshots/rc/truth.png",
+    "state": "truth",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "0eb6c84c6df78d40ffc5cd6822900fde2dc0606a52ebcceb8e27278a5a1ec2ad"
+  },
+  {
+    "file": "qa/screenshots/rc/whats.png",
+    "state": "whats",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "ab6f53df35d07793f35118af80969f4d1e2771415d3e56ca9f2e7527e4dd9485"
+  },
+  {
+    "file": "qa/screenshots/rc/world.png",
+    "state": "world",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1280,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "619fa2b43b779d6136b1e54527d14d10aebd55c15be75a0640fb1eae2ae611f5"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/about.png",
+    "state": "about",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "ee295433e6fdfb8fa8b6ad7f47bdf7f1f8f114a1d5bab5938768d73521831ba4"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/analysis.png",
+    "state": "analysis",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "aa92b8e129c471d16e01d8d908a2f371a378d2a7b32c7a8910b09a9c8dfe8db5"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/computer.png",
+    "state": "computer",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "503e87799213e317aa6cbc240703f9dea656616f2043da4dbf00c9b5b70c59fd"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/country.png",
+    "state": "country",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "95a5af35244a1fa649410b4eebd77c72d1d9210b2c94e82459510975c83bb0b2"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/country_details.png",
+    "state": "country_details",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "7f1130e7f062b6e34608659f849629c14db79ab88ca6474310cec5edf9ff1706"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/decree.png",
+    "state": "decree",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "98452619d05321c54d8012069db67c1023ae5797fbdc56d452b175f57f9273ee"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/desk.png",
+    "state": "desk",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "f6686a19ccba37d890bcc6073ac979b0ae7ed9b08b75aa68e6064da9cd732ad0"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/diagnostics.png",
+    "state": "diagnostics",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "53daa72486f55d7dcfae84e0a6eb079afa67ea2ba00d5e1fc5183d1b1a1d50f1"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/draft.png",
+    "state": "draft",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "6c430d2ac99f15978dc646986aad2d31d0afb9003d2e0e2d61f10e5ea0d3233f"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/end.png",
+    "state": "end",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "42373e197ff996193a6106f8f4125ddc0810ed58694e4cfe49142835d35a4e5a"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/grab.png",
+    "state": "grab",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "20902539e9faa05d29be5c15bae14975a8dc7ba56ace40e0311b5a780e80ec25"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/guide.png",
+    "state": "guide",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "77f3801a5a19f61379c39811b1116aee853f9a10718bc13eaa40b56bf4e9d500"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/herter.png",
+    "state": "herter",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "981233eaad25a45f50c84ec3f962da36b3aec077923eb8c5007e5a526601a635"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/history.png",
+    "state": "history",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e8ddf2003a44a497d1db9d90b1b755071c13a3007ca900bc0e2f2b748ad5eb7e"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/keyboard.png",
+    "state": "keyboard",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "4215f019f331424eb09f310c0590a8823f2af18b59f44e4eb8d4223d1cd1732b"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/laws.png",
+    "state": "laws",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "6fc43579c54098b23ec792989df4d20032587346f9cd31d104794f1555ce76c4"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/licenses.png",
+    "state": "licenses",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "e4902ed6af3ede089552d7185a9778846e77f9fac0e3cfc424ebc2d019d31887"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/menu.png",
+    "state": "menu",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "a9b9064663955a4bf43e27d1b123959fc9e61c5696c6975b2a66f0c45ae9e4a8"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/pause_menu.png",
+    "state": "pause_menu",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "d3895e3e43824f24f97a6cf295563de78bd924fe6a2fe5d13c6f023da1894302"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/phone.png",
+    "state": "phone",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "b9c077664f20332c5f446da1e927221c585bce6a7a93bc10313e12cfba36b8de"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/press.png",
+    "state": "press",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "0e025176f2d11706cfab810b5a030dc3d47bf744bd357ef8fa2db4f00bd586cd"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/reports.png",
+    "state": "reports",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "af79f1bd255776d8eb5328794953eb75861d8309d763104f616bc41c6ebabbd7"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/result.png",
+    "state": "result",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "73fd7b2f335631cbafe1be3971b27e4cfe677f3a04e54a2c67464b235f16a65f"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/review.png",
+    "state": "review",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "881f0ee6b490bc6b956ec859aa5fc62b7a78ff880db1cdacd5f0fad8ede9078a"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/settings.png",
+    "state": "settings",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "aeb373492f90befe30bb88aba0c9e9dd31ca0f3531878d0eca23d44dc33043e4"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/sign.png",
+    "state": "sign",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "70e871658b88f64e382ca56bbf80fad17c4d7f01e5b1a41570820f1e6aed82c9"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/slots.png",
+    "state": "slots",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "78193ac614e6563cb2b99fed689f11381f529fa3b4c3abe1eb4f8c36b91010a7"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/truth.png",
+    "state": "truth",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "f7c91022c354b4216f7d1b763168635a9a695943caba52c88aca70dd9b80a2a7"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/whats.png",
+    "state": "whats",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "ed81b7c07a4fbe9eda1e4368ee564a2df8b5ec546a39597af7b0833a6d2d8a57"
+  },
+  {
+    "file": "qa/screenshots/rc-wide/world.png",
+    "state": "world",
+    "scene": "main.tscn",
+    "commit": "c189193",
+    "size": [
+      1600,
+      720
+    ],
+    "method": "Godot Viewport after frame_post_draw / Xvfb Mesa",
+    "sha256": "bdd57651a537fd6adc14108d968a5b3b8f7e4e5e051ae6d59275673c1921fbd8"
+  }
+]

@@ -1,0 +1,33 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: a6c757b973d98114adc7d76d802c825a8b5ddd9f8928b9781598017c4898646f
+Signer #1 certificate SHA-1 digest: 9e282e2e0da2b42d49f8cfea6c0655c81144b270
+Signer #1 certificate MD5 digest: 1e6d6184af7590cf286205f5a4d853b9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 145ff9216067b427a37f6f2edfcd1bb229e06dbeee3c3e0a32e4f5c0fbf03106
+Signer #1 public key SHA-1 digest: 793934842f50335fa541e13340c9e1ba3edb21d7
+Signer #1 public key MD5 digest: 8ea167334afdef54b5f61e643503d7b5
+zipalign -P 16 OK
+package: name='game.onesignature.offline' versionCode='3' versionName='3.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+native-code: 'arm64-v8a'
+000000000023f0c0 T Java_game_LocalAI_cancel
+000000000023f120 T Java_game_LocalAI_infer
+000000000023f0e4 T Java_game_LocalAI_release
+000000000023f0d4 T Java_game_LocalAI_reset
+b5449c287fbcfc74d9fe657f51d5f37c0c90c4cf92541d281e5b9df0bbdc85a2  build/OneSignature.apk
+lib/arm64-v8a/libc++_shared.so 1374336
+lib/arm64-v8a/libgodot_android.so 76181608
+lib/arm64-v8a/libsignature.so 6992560
+APK bytes 454555632
+Packaged GGUF matches LFS. No development directories.
+Plugin registered, class included, INTERNET absent.

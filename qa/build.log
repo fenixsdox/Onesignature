@@ -1,0 +1,84 @@
+Starting a Gradle Daemon, 1 incompatible and 4 stopped Daemons could not be reused, use --status for details
+
+> Configure project :
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.6.1) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+
+> Task :preBuild UP-TO-DATE
+> Task :preStandardDebugBuild UP-TO-DATE
+> Task :mergeStandardDebugNativeDebugMetadata NO-SOURCE
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :generateStandardDebugBuildConfig UP-TO-DATE
+> Task :checkStandardDebugAarMetadata UP-TO-DATE
+> Task :generateStandardDebugResValues UP-TO-DATE
+> Task :mapStandardDebugSourceSetPaths UP-TO-DATE
+> Task :generateStandardDebugResources UP-TO-DATE
+> Task :mergeStandardDebugResources UP-TO-DATE
+> Task :packageStandardDebugResources UP-TO-DATE
+> Task :parseStandardDebugLocalResources UP-TO-DATE
+> Task :createStandardDebugCompatibleScreenManifests UP-TO-DATE
+> Task :extractDeepLinksStandardDebug UP-TO-DATE
+> Task :processStandardDebugMainManifest UP-TO-DATE
+> Task :processStandardDebugManifest UP-TO-DATE
+> Task :processStandardDebugManifestForPackage UP-TO-DATE
+> Task :processStandardDebugResources UP-TO-DATE
+> Task :compileStandardDebugKotlin UP-TO-DATE
+> Task :javaPreCompileStandardDebug UP-TO-DATE
+> Task :compileStandardDebugJavaWithJavac UP-TO-DATE
+> Task :mergeStandardDebugShaders UP-TO-DATE
+> Task :compileStandardDebugShaders NO-SOURCE
+> Task :generateStandardDebugAssets UP-TO-DATE
+> Task :mergeStandardDebugAssets
+> Task :compressStandardDebugAssets
+> Task :checkStandardDebugDuplicateClasses UP-TO-DATE
+> Task :desugarStandardDebugFileDependencies UP-TO-DATE
+> Task :mergeExtDexStandardDebug UP-TO-DATE
+> Task :mergeLibDexStandardDebug UP-TO-DATE
+> Task :dexBuilderStandardDebug UP-TO-DATE
+> Task :mergeProjectDexStandardDebug UP-TO-DATE
+> Task :mergeStandardDebugGlobalSynthetics UP-TO-DATE
+> Task :processStandardDebugJavaRes UP-TO-DATE
+> Task :mergeStandardDebugJavaResource UP-TO-DATE
+> Task :mergeStandardDebugJniLibFolders UP-TO-DATE
+> Task :mergeStandardDebugNativeLibs UP-TO-DATE
+> Task :stripStandardDebugDebugSymbols UP-TO-DATE
+> Task :validateSigningStandardDebug UP-TO-DATE
+> Task :writeStandardDebugAppMetadata UP-TO-DATE
+> Task :writeStandardDebugSigningConfigVersions UP-TO-DATE
+> Task :packageStandardDebug
+> Task :createStandardDebugApkListingFileRedirect UP-TO-DATE
+> Task :assembleStandardDebug
+
+BUILD SUCCESSFUL in 43s
+37 actionable tasks: 3 executed, 34 up-to-date
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+b5449c287fbcfc74d9fe657f51d5f37c0c90c4cf92541d281e5b9df0bbdc85a2  build/OneSignature.apk
+lib/arm64-v8a/libc++_shared.so 1374336
+lib/arm64-v8a/libgodot_android.so 76181608
+lib/arm64-v8a/libsignature.so 6992560
+APK bytes 454555632
+Packaged GGUF matches LFS. No development directories.
+Plugin registered, class included, INTERNET absent.

@@ -7,6 +7,7 @@ assets.mkdir()
 with zipfile.ZipFile('.deps/game.zip') as z:
  for name in z.namelist():
   if name=="notices/gdunit.txt":continue
+  if name.startswith(('reports/','qa/','ASSET_MANIFEST.','dependencies.lock','GATES.json','TASKS.json','DEPENDENCIES.json','ai/response_schema.json')):continue
   if name.startswith(('addons/','testing/','native/','scripts/','logs/')):continue
   z.extract(name,assets)
 assert (assets/'project.binary').is_file()

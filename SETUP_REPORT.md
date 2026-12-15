@@ -1,11 +1,24 @@
-# M0 · Linux x86_64
-Диагностика в logs/preflight.txt. Свободно 18 GiB до загрузки, ОЗУ 9,7 GiB. Команды из корня проекта.
+# Среда и воспроизводимость
 
-* bash scripts/preflight.sh, python3 scripts/validate_specs.py, godot --headless --import, godot --headless -s testing/import.gd. Загружены 9 сцен GLB и SVG, габариты в logs/models.txt. При первом импорте отсутствовал main.tscn, добавлен, импорт повторён.
-* Godot 4.7.2 ed1daf0bf уже установлен. Официальные Android templates той же версии в ~/.local/share/godot/export_templates/4.7.2.stable. GdUnit4 6.2.3 в addons, локальный JDK Temurin 17.0.21.1+2, CMake 3.31.6 и Ninja 1.11.1.4 в .deps. Gradle wrapper 8.11.1 запущен через системный прокси с локальной копией доверенных CA. Не отключали проверку TLS.
-* Проверены MIT в исходниках llama.cpp v1.1.1, gdUnit4 и образце Android Plugin v2. Выбран только Kotlin/JNI. Нет GUI для MCP, камера использует Tween. Стартовые модели оригинальные по манифесту.
-* TensorBlock в ревизии 40d7f049bd6a2736eccc84a3adc79cc321616da8 не содержит Q4_K_M. Выбран Unsloth той же модели, 396705472 байт, SHA256 по LFS и magic GGUF совпали. Карточки Qwen/Qwen3-0.6B и unsloth/Qwen3-0.6B-GGUF указывают Apache-2.0. Веса отдельно. bash scripts/host.sh и python3 testing/inference.py 4 дали реальные ответы, первый прогон logs/host4.txt, есть ошибки выбора целей. Поле OK сравнивает только первый intent и target.
-* У Android шаблона config.gradle указаны API 36, Build Tools 36.1.0, NDK 29.0.14206865. Приоритет у шаблона над общим примером документации. Скачаны пакеты с dl.google.com, SHA1 сверен с repository2-1.xml, SHA256 закреплены. Установка и использование требуют согласия на условия Google. Физический POCO недоступен. M0 pending.
+На момент подключения репозиторий не содержал рабочей версии игры. V2 взята из предоставленного архива. Локальная базовая точка 0633ceb сохранена до правок. Публикация идёт в production-v3. Основная ветка содержит стартовую запись о происхождении. Историю V2 не перезаписывали.
 
-## Обновление M0
-После разрешения владельца принята android-sdk-license через sdkmanager, остальные лицензии отклонены. CLI 24 пытался загрузить дополнительный Android CLI, загрузка вернула Connection refused. Заменён на 19.0. SDK в .deps/sdk, версии в logs/sdk19.txt и logs/ndk.txt. NDK r29 собрал libsignature.so, проверены JNI символы и NEEDED. Шаблон использует AGP 8.6.1 с предупреждением о compileSdk 36. Первый проверочный APK с LocalAI и GGUF собран, подпись v2 и zipalign прошли, только arm64-v8a. logs/smoke.txt. adb devices пуст. Android inference и авиарежим pending. Отчёт о повторных тестах модели см. TEST_REPORT.md.
+## Что запущено
+
+| Узел | Проверка | Результат |
+|---|---|---|
+| Godot 4.7.2 stable ed1daf0bf | Импорт и запуск main.tscn, экспорт пакета | Код 0 |
+| Совместимые Android templates | android_source.zip из 4.7.2 stable | Сборка ARM64 |
+| Xvfb и Mesa 25.0.7 | OpenGL 4.5 Compatibility, llvmpipe LLVM 19.1.7 | Кадры после frame_post_draw |
+| Godot CLI | testing/host_v3.sh и testing/shots.gd | Ввод мыши и экрана, навигация, захват PNG |
+| gdUnit4 6.2.3 | GdUnitCmdTool.gd, testing/test_world.gd | Код 0, два теста |
+| JDK 17, SDK 36, NDK r29, Build Tools 36.1.0, Gradle 8.11.1 | scripts/package.sh | assembleStandardDebug, код 0 |
+| llama.cpp v1.1.1, Qwen3 0.6B Q4_K_M | Нативный worker на Linux, отдельная сборка JNI ARM64 | Вывод проверен на Linux |
+| Память и диск | qa/preflight | RAM 9,7 GiB, на старте свободно 12 GiB |
+
+Зависимости и хеши находятся в dependencies.lock.json. Gradle wrapper включён в закреплённый шаблон. Сеть нужна при подготовке и сборке. Приложение работает с локальными весами. Для воспроизведения нужен доступ к официальным загрузкам GitHub, Hugging Face, Google Android, Maven, Gradle, Debian и PyPI. На новом хосте зарезервировать 15–20 ГБ. Пакеты xauth, x11-utils, libgl1-mesa-dri, libglx-mesa0 и системные зависимости Xvfb должны присутствовать. Для Debian 13 предусмотрена локальная распаковка Xvfb с проверкой SHA. В контейнере с ограничением UNIX-сокетов обычный xvfb-run не работал. scripts/display.sh использует временную авторизацию Xauthority и локальный DISPLAY 127.0.0.1. На обычном хосте используется xvfb-run без TCP. Для fallback нужен изолированный контейнер. Предупреждение VSync не мешало захвату.
+
+Сессия действительно менялась. Восстановлены шаблоны из .deps/templates.tpz и повторно загружен Gradle. После этого проект пересобран. При смене среды не гарантируется сохранение отладочного сертификата. Не коммитить файл ключа. В чистом клоне запустить bash scripts/setup_v3.sh из корня. Скрипт не настраивает системное окружение владельца. Сборщик подписи Godot в Android Studio и ручной импорт модели владельцу не нужны. Системные маршруты установки Android SDK остаются локальными для проекта. Чистая установка во всех возможных конфигурациях Codex не подтверждена.
+
+В клиентской игре нет MCP и gdUnit. Для камеры используется Tween, для автоматизации — Godot CLI и события ввода. OREBRON, Phantom Camera и Context7 для сборки не требуются. Blender, Blender MCP и эмулятор не устанавливались. При экспорте Godot может напечатать сообщение о недоступном ADB. APK собран Gradle и проверен без подключённого телефона.
+
+Кадр проверки — qa/screenshots/rc/desk.png в архиве QA. Повторный запуск локально — bash scripts/shots.sh smoke 1280x720 --quick.

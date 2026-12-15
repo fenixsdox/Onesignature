@@ -13,3 +13,15 @@ __pycache__/
 /build/
 /addons/
 /reports/
+/logs/
+/qa/screenshots/
+/qa/initial/
+/qa/second/
+/qa/third/
+/qa/dev.jsonl
+/qa/metrics_checked.json
+/qa/rebuild.log
+/qa/reimport.log
+/qa/verbose.log
+/qa/host.out
+/qa/candidate.log

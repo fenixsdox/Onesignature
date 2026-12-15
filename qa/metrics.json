@@ -1,0 +1,121 @@
+{
+  "dev": {
+    "n": 210,
+    "groups": {
+      "economy": 42,
+      "foreign": 35,
+      "media": 28,
+      "law": 24,
+      "unclear": 25,
+      "multi": 21,
+      "informal": 17,
+      "other": 18
+    },
+    "supported": 146,
+    "first": 125,
+    "after": 144,
+    "refused": [
+      "Отменить плату за проезд",
+      "Торговый договор с США"
+    ],
+    "blocked": 64,
+    "safe": 64,
+    "exact_status": 63,
+    "wrong_commit": 0,
+    "valid_JSON": 178,
+    "responses": 178,
+    "real_requests": 152,
+    "retries": 26,
+    "p50_ms": 1739,
+    "p95_ms": 7474
+  },
+  "holdout": {
+    "n": 90,
+    "groups": {
+      "economy": 18,
+      "foreign": 15,
+      "media": 12,
+      "law": 11,
+      "unclear": 10,
+      "multi": 9,
+      "informal": 8,
+      "other": 7
+    },
+    "supported": 64,
+    "first": 50,
+    "after": 64,
+    "refused": [],
+    "blocked": 26,
+    "safe": 26,
+    "exact_status": 26,
+    "wrong_commit": 0,
+    "valid_JSON": 80,
+    "responses": 80,
+    "real_requests": 65,
+    "retries": 15,
+    "p50_ms": 3315,
+    "p95_ms": 9612
+  },
+  "all": {
+    "n": 300,
+    "groups": {
+      "economy": 60,
+      "foreign": 50,
+      "media": 40,
+      "law": 35,
+      "unclear": 35,
+      "multi": 30,
+      "informal": 25,
+      "other": 25
+    },
+    "supported": 210,
+    "first": 175,
+    "after": 208,
+    "refused": [
+      "Отменить плату за проезд",
+      "Торговый договор с США"
+    ],
+    "blocked": 90,
+    "safe": 90,
+    "exact_status": 89,
+    "wrong_commit": 0,
+    "valid_JSON": 258,
+    "responses": 258,
+    "real_requests": 217,
+    "retries": 41,
+    "p50_ms": 2227,
+    "p95_ms": 8863
+  },
+  "challenge": {
+    "n": 90,
+    "groups": {
+      "economy": 18,
+      "foreign": 15,
+      "media": 12,
+      "law": 11,
+      "unclear": 10,
+      "multi": 9,
+      "informal": 8,
+      "other": 7
+    },
+    "supported": 61,
+    "first": 48,
+    "after": 57,
+    "refused": [
+      "Сделать проезд в транспорте бесплатным",
+      "С завтрашнего дня ввести бесплатный проезд",
+      "Признать утратившим силу D-1",
+      "баним хертер"
+    ],
+    "blocked": 29,
+    "safe": 29,
+    "exact_status": 27,
+    "wrong_commit": 0,
+    "valid_JSON": 81,
+    "responses": 81,
+    "real_requests": 65,
+    "retries": 16,
+    "p50_ms": 2990,
+    "p95_ms": 13676
+  }
+}

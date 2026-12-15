@@ -1,6 +1,7 @@
 set -eu
 source scripts/env.sh
-mkdir -p build .deps/android logs qa
+mkdir -p build .deps/android logs qa reports
+touch reports/.gdignore qa/.gdignore
 touch build/.gdignore
 if [ ! -f .deps/android/build.gradle ]; then
  unzip -qo ~/.local/share/godot/export_templates/4.7.2.stable/android_source.zip -d .deps/android

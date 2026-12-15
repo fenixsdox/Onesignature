@@ -1,0 +1,19 @@
+rc/menu rc/country MAE RGB 52.162
+rc/desk rc/decree MAE RGB 106.807
+rc/draft rc/analysis MAE RGB 111.902
+rc/analysis rc/review MAE RGB 112.038
+rc/review rc/result MAE RGB 12.832
+rc/truth rc/whats MAE RGB 7.814
+rc-wide/menu rc-wide/country MAE RGB 50.615
+rc-wide/desk rc-wide/decree MAE RGB 106.416
+rc-wide/draft rc-wide/analysis MAE RGB 112.512
+rc-wide/analysis rc-wide/review MAE RGB 113.157
+rc-wide/review rc-wide/result MAE RGB 14.211
+rc-wide/truth rc-wide/whats MAE RGB 6.067
+b/menu rc/menu MAE RGB 6.095
+b/desk rc/desk MAE RGB 13.137
+b/whats rc/whats MAE RGB 22.787
+b/truth rc/truth MAE RGB 24.993
+b/herter rc/herter MAE RGB 15.171
+b/computer rc/computer MAE RGB 10.742
+60 images checked

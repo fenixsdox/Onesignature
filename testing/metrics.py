@@ -11,4 +11,7 @@ data={k:list(map(json.loads,open('qa/final-'+k+'.jsonl'))) for k in ('dev','hold
 assert len(data['dev'])==210 and len(data['holdout'])==90
 data['all']=sum(data.values(),[])
 assert len(set(i['text'] for i in data['all']))==300
+data["challenge"]=list(map(json.loads,open("qa/final-challenge.jsonl")))
+assert len(data["challenge"])==90
+assert all(r["changed"]==r["single_transaction"] and r["state_same"]!=r["changed"] for r in data["all"]+data["challenge"])
 print(json.dumps({k:stats(k,v) for k,v in data.items()},indent=2,ensure_ascii=False))

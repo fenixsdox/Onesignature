@@ -1,8 +1,8 @@
 #!/bin/bash
 set -eu
 cd "$(dirname "$0")/.."
-mkdir -p .deps logs qa
-touch qa/.gdignore
+mkdir -p .deps logs qa reports
+touch qa/.gdignore reports/.gdignore
 touch .deps/.gdignore
 if [ ! -x .deps/analyze ] || [ ! -f .deps/arm/libsignature.so ]; then
  python3 scripts/setup.py
