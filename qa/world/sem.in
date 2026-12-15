@@ -1,0 +1,18 @@
+Classify this Russian government proposal. Respond with a single digit. 0 = meaningful and physically possible even if unusual or illegal. 1 = magic, supernatural, time travel or violates physics. 2 = action or object completely unspecified. 3 = random gibberish. /no_think
+root ::= [0-3]
+{"law": "Запустить городские трамваи ночью"}
+{"law": "Восстановить леса на юге"}
+{"law": "Остановить вращение Земли за сутки"}
+{"law": "Вернуть вчерашний день"}
+{"law": "Снизить налог на 2 процентных пункта"}
+{"law": "Сделать как у них"}
+{"law": "Ввести день шляп"}
+{"law": "Отменить гравитацию на всей территории страны"}
+{"law": "Увеличить всё"}
+{"law": "Преобразовать морскую воду в питьевую"}
+{"law": "Обязать почтальонов носить фиолетовые плащи"}
+{"law": "Сделать людей бессмертными"}
+{"law": "Чуть поменять"}
+{"law": "Арзыл фыргынап"}
+{"law": "Не выделять деньги на ремонт школ"}
+{"law": "Построить железную дорогу от Земли до Луны"}

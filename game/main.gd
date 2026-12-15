@@ -6,7 +6,7 @@ const Analysis=preload("res://game/analysis.gd")
 const CREAM="eee4ce"
 const GOLD="e4c389"
 const INK="132c25"
-const LABELS={"approval":"Поддержка","stability":"Стабильность","freedom":"Свобода","gdp_index":"Индекс ВВП","treasury":"Казна","debt":"Долг","inflation":"Инфляция","unemployment":"Безработица","living":"Уровень жизни","health":"Здоровье","education":"Образование","security":"Безопасность","population_index":"Индекс населения","tax_rate":"Налог","spending":"Годовые расходы"}
+const LABELS=preload("res://game/contracts.gd").LABELS
 const MODE={"neutral":"Нейтралитет","trade":"Торговля","sanction":"Санкции","war":"Конфликт","alliance":"Союз"}
 var w=World.new()
 var ai=Analysis.new()
@@ -211,6 +211,7 @@ func go_back():
  elif page=="analysis":cancel_analysis()
  elif back_to.is_valid():back_to.call()
 func menu():
+ ai.cancel()
  playing=false
  room.reset()
  room.camera.position=Vector3(-0.88,0.79,1.08)
@@ -283,6 +284,7 @@ func new_game():
   w.start(selected,leader.strip_edges(),randi())
   enter(),true)
 func enter():
+ ai.cancel()
  playing=true
  room.change_flag(w.s.country)
  draft=""
@@ -318,7 +320,7 @@ func diagnostics():
  frames.sort()
  var message="Godot %s  /  %s\n%d FPS    ·    p95 %.1f мс\nАнализ %d мс    ·    %s\n%s"%[Engine.get_version_info().string,OS.get_name(),Engine.get_frames_per_second(),frames[int(frames.size()*0.95)] if frames else 0,ai.elapsed,"ARM64" if OS.get_name()=="Android" else "Host",latest]
  if ai.plugin and ai.plugin.has_method("timings"):message+="\n"+ai.plugin.timings()
- message+="\nQwen3 0.6B Q4_K_M · ac2d9771  /  V3.0"
+ message+="\nQwen3 1.7B Q4_K_M · b139949c  /  V3.1"
  for record in ai.records:message+="\n"+record
  text(cell,message,19)
  button(cell,"Поделиться отчётом",func():
@@ -338,7 +340,7 @@ func settings():
   button(cell,"Импортировать GGUF с устройства",func():
    importing=ai.plugin.pickModel()
    title_status.text="Проверка файла…" if importing else "Модуль занят")
-  title_status=text(cell,"Встроенная модель доступна без сети. Импорт принимает только совпадающую контрольную сумму.")
+  title_status=text(cell,"Полный APK содержит модель. В версии Import выберите Qwen3 1.7B Q4_K_M один раз. Файл проверяется по SHA-256.")
  else:text(cell,"На Linux используется локальная сборка llama.cpp.")
 func about():
  screen("about","Об игре",menu)
@@ -430,7 +432,7 @@ func decree(note:String=""):
  text(seal,"D-%d    /    %s   ·   %s   ·   %s"%[w.s.decrees.size()+1,w.profile.role,w.s.leader,w.stamp()],20)
  var field=TextEdit.new()
  active_input=field
- field.placeholder_text="Введите текст указа. Для изменения налога укажите процентные пункты."
+ field.placeholder_text="Сформулируйте решение своими словами. Укажите адресата, условия и сроки."
  field.text=draft
  field.wrap_mode=TextEdit.LINE_WRAPPING_BOUNDARY
  field.custom_minimum_size.y=166
@@ -438,13 +440,14 @@ func decree(note:String=""):
  cell.add_child(field)
  var counter=text(cell,"%d / 1000"%draft.length(),18)
  field.text_changed.connect(func():
-  draft=field.text.left(1000)
-  if field.text.length()>1000:field.text=draft;field.set_caret_column(draft.length())
+  draft=field.text
   counter.text="%d / 1000"%draft.length())
  var msg=text(cell,note,20,"76362d")
  var h=row(cell)
  button(h,"Отменить",func():draft="";hud())
  button(h,"На рассмотрение" if note=="" else "Повторить анализ",func():
+  if importing:msg.text="Дождитесь проверки модели";return
+  if draft.length()>1000:msg.text="Сократите документ до 1000 знаков. Черновик сохранён полностью.";return
   var err=ai.prepare(w,draft)
   if err!="":msg.text=err;return
   screen("analysis","Проверка указа",cancel_analysis)
@@ -460,20 +463,37 @@ func preview():
  screen("review","Проверьте перед подписью",func():decree(),true)
  text(cell,draft,22)
  cell.add_child(HSeparator.new())
- var shadow=World.new()
- shadow.auto_save=false
- shadow.restore(w.s.duplicate(true))
- var verdict=shadow.commit(draft,ai.answer,ai.revision)
- for a in JSON.parse_string(ai.answer).actions:
-  text(cell,w.describe(a),26,"74332e")
-  var effects={"war":"Конфликт увеличит военные расходы и снизит стабильность.","pension":"Изменятся уровень жизни и расходы бюджета.","transport":"Субсидирование поездок повысит расходы.","alliance":"Союз улучшит отношения.","tax":"Изменятся доходы бюджета и нагрузка на население.","repeal":"Прекратится действие указанного решения. Прошлые события останутся в истории."}
-  text(cell,effects.get(a.intent,"Изменения вступят в силу при одобрении. Проверка может изменить исход."),19)
- text(cell,"Ожидается   /   "+verdict,20,"345749")
- text(cell,"Подпись передаст перечисленные действия на правовую проверку. Если смысл искажён, вернитесь к тексту.",19)
+ var p=ai.answer
+ var effect=p.B
+ var position=p.C
+ text(cell,"ТОЛКОВАНИЕ    /    "+p.id,17,"864337")
+ text(cell,p.A.meaning,22)
+ if p.A.meaning.strip_edges().to_lower()!=draft.strip_edges().to_lower():
+  text(cell,"Толкование отличается от исходного текста. Проверьте адресата, сроки и масштаб.",17,"864337")
+ if p.A.status=="impossible":text(cell,"Физический эффект недоступен. Документ передадут на правовую оценку. "+effect.cause,20,"864337")
+ else:
+  var op={"percent":"относительно, %","target":"целевое значение","delta":"изменение в пунктах","daily":"ежедневно, дней "+str(int(effect.days))}[effect.op]
+  text(cell,"%s   %.2f → %.2f    /    %s"%[LABELS[effect.metric],w.s.metrics[effect.metric],w.projected(effect),op],21,"305747")
+  text(cell,effect.cause+"  •  Расход %.2f %s. Отсрочка %d дн."%[effect.cost,w.profile.currency,effect.delay],18)
+  text(cell,"Допущение · "+effect.assumption,18,"694835")
+ var route={"vote":World.HOUSE[w.s.country],"court":"Суд","ordinary":"Регистрация"}[w.route(p)]
+ text(cell,"%s   %+.1f    /    %s"%[w.s.actors[position.actor].name,position.support,route],20,"74332e")
+ text(cell,position.reason,18)
+ var others=[]
+ var shifts=w.reactions(p)
+ for id in shifts:
+  if id!=position.actor:others.append("%s %+.1f"%[w.s.actors[id].name,shifts[id]])
+ if others:text(cell,"Другие оценки поддержки · "+", ".join(others),17,"694835")
+ if position.relation!="none":
+  var rel={"repeal":"Отмена","conflict":"Конфликт","block":"Блокировка","restore":"Восстановление","nationalize":"Национализация","resign":"Отставка","peace":"Мир"}.get(position.relation,MODE.get(position.relation,""))
+  text(cell,rel+" · "+World.NAMES.get(position.reference,position.reference),21,"74332e")
+ text(cell,"Подпись передаёт документ на рассмотрение. Если смысл или прогноз искажён, вернитесь к тексту.",17)
  button(cell,"Подписать",func():
-  var result=w.commit(draft,ai.answer,ai.revision)
+  var prev=w.s.revision
+  var result=w.commit(draft,p,ai.revision)
+  if prev==w.s.revision:decree(result);return
   ai.record("Подпись · "+result.left(85)+" · ревизия "+str(w.s.revision))
-  ai.answer=""
+  ai.answer={}
   draft=""
   sound("pen")
   if w.s.end!="":ending();return
@@ -487,8 +507,16 @@ func computer(section="Обзор",metric=""):
  screen("pc","Кабинет   /   "+section,hud)
  var h=row(cell)
  var sections={"Обзор":["approval","treasury","inflation","population_index","stability","freedom"],"Экономика":["gdp_index","treasury","debt","inflation","tax_rate","spending"],"Население":["population_index","living","health","education","unemployment"],"Безопасность":["security","stability"]}
- for k in sections:button(h,k,func():computer(k),k==section)
+ sections["Институты"]=["government","parliament","opposition","justice","institutions","efficiency","corruption","speech","reputation"]
+ sections["Развитие"]=["investment","trade","transport","energy","construction","services","births","deaths","migration"]
+ sections["Безопасность"]+=["police","military","intelligence","separatism","crisis","protest","crime"]
+ sections["Население"].append("happiness")
+ for k in sections:
+  if k=="Безопасность":h=row(cell)
+  button(h,k,func():computer(k),k==section)
  text(cell,"%s  ·  %s %s  ·  %s"%[w.profile.name,w.profile.role,w.s.leader,w.stamp()],23,GOLD)
+ if section=="Экономика":
+  text(cell,"Годовой доход %.2f   /   расходы %.2f   %s"%[w.s.metrics.gdp_index*w.s.metrics.tax_rate/100,w.s.metrics.spending,w.profile.currency],18)
  if metric=="":metric=sections[section][0]
  var tiles=GridContainer.new()
  tiles.columns=3
@@ -511,6 +539,20 @@ func computer(section="Обзор",metric=""):
  button(links,"Хронология",history)
  button(links,"Отчёты",reports)
  button(links,"Дипломатия",world)
+ button(links,"Силы",actors)
+func actors():
+ screen("actors","Баланс интересов",computer)
+ text(cell,"Независимость суда %.0f   /   Поддержка, влияние и ресурсы"%w.s.institutions.independence,19,GOLD)
+ for id in w.s.actors:
+  var a=w.s.actors[id]
+  var line=row(cell)
+  text(line,a.name,20)
+  var bar=ProgressBar.new()
+  bar.value=a.support
+  bar.custom_minimum_size.x=240
+  line.add_child(bar)
+  text(line,"   %.0f  /  %.0f    ·    споров %d"%[a.influence,a.resources,a.conflicts.size()],18,GOLD)
+
 func reports():
  screen("reports","Папка министерств",hud,true)
  var m=w.s.metrics
@@ -542,7 +584,8 @@ func laws():
   entry.set_meta("query",(info+" "+d.raw_text+" "+d.reason).to_lower())
   text(entry,"%s   ·   День %d   ·   %s"%[d.id,d.created_day,World.STATUS[d.status]],23,GOLD)
   text(entry,d.raw_text+"\n"+d.reason)
-  if d.status=="rejected" and d.get("court",false) and not d.appeal:
+  text(entry,d.plan.B.cause+"   /   "+d.plan.C.reason,18,"a5ccb6")
+  if d.status=="rejected" and d.method=="court" and not d.appeal:
    button(entry,"Обжаловать "+d.id,func():w.appeal(d.id);laws())
   entry.add_child(HSeparator.new())
 func history(offset:int=0):
@@ -589,10 +632,9 @@ func country_details(id):
  text(cell,"История отношений",24,GOLD)
  var seen=0
  for d in w.s.decrees:
-  for a in d.actions:
-   if a.target_id==id:
-    text(cell,d.id+"   /   "+w.describe(a)+"   ·   "+World.STATUS[d.status])
-    seen+=1
+  if d.plan.C.reference==id:
+   text(cell,d.id+"   /   "+d.raw_text+"   ·   "+World.STATUS[d.status])
+   seen+=1
  if not seen:text(cell,"Решений по этой стране пока нет.")
 func press():
  screen("press","Сегодня в печати",hud,true)
@@ -602,6 +644,7 @@ func press():
   button(cell,"Открыть архив",func():feed(o))
 func feed(o:String,offset:int=0):
  screen("social" if o=="herter" else "feed",World.PRESS[o],hud if o=="herter" else press,o!="herter")
+ if w.s.media[o].is_empty() and w.s.outlets[o]!="blocked":text(cell,"Редакция готовит первый материал. Вернитесь позже.")
  if w.s.outlets[o]=="blocked":text(cell,"Выпуск приостановлен. Доступен архив.")
  for post in w.s.media[o].slice(offset,offset+40):
   var e=post.event
@@ -627,6 +670,7 @@ func feed(o:String,offset:int=0):
    columns.add_child(copy)
    text(copy,e.text,24)
    copy.add_child(HSeparator.new())
+   text(copy,"Мнение редакции",16,tone)
    text(copy,post.body,21)
    if e.has("snapshot"):text(copy,"Казна %.1f   ·   Стабильность %.1f"%[e.snapshot.treasury,e.snapshot.stability],17,tone)
   else:
@@ -639,8 +683,8 @@ func feed(o:String,offset:int=0):
    text(circle,who.name.left(1),24,CREAM,false)
    text(head,who.name+"    /    "+post.who+"\n"+e.date,17,"97d7c6")
    text(cell,e.text,21)
-   text(cell,post.body,19)
-   text(cell,"Нравится  "+str(3+abs((e.text+post.who).hash())%397)+"     •     "+post.title,16,GOLD)
+   text(cell,"«"+post.body+"»",19)
+   text(cell,"Нравится  "+str(post.likes)+"    Прочитали "+str(post.reach)+"     •     "+post.title,16,GOLD)
   cell.add_child(HSeparator.new())
  pages(offset,w.s.media[o].size(),func(n):feed(o,n))
 func ending():
@@ -654,6 +698,8 @@ func ending():
 func _notification(what):
  if what==NOTIFICATION_APPLICATION_PAUSED:
   paused=true
+  if page=="analysis":cancel_analysis()
+  elif ai.pending:ai.cancel()
   if playing:w.persist()
  elif what==NOTIFICATION_APPLICATION_RESUMED:paused=false
  elif what==NOTIFICATION_WM_GO_BACK_REQUEST:go_back()
@@ -676,11 +722,12 @@ func _process(delta:float):
    importing=false
    if page=="settings" and title_status:title_status.text="Модель проверена" if state=="IMPORTED" else "Импорт не выполнен"
  if page=="analysis":
-  status.text="Время остановлено   ·   Анализ %d с"%int((Time.get_ticks_msec()-ai.started)/1000.0)
+  status.text=ai.LABEL.get(ai.stage,"Проверка")+"   ·   %d с"%int((Time.get_ticks_msec()-ai.started)/1000.0)
   var result=ai.poll(w)
   if result=="review":preview()
   elif result!="":latest=result;ai.record(result.left(70));decree(result)
- elif page=="hud" and playing:
+ if playing and not importing and page not in ["analysis","review","signing","decree","settings","slots","ending"] and not paused:ai.background(w)
+ if page=="hud" and playing:
   w.advance(minf(delta,0.25)*w.s.speed*120.0/config.day_seconds)
   if w.s.end!="":ending()
   else:update_clock()
@@ -690,7 +737,7 @@ func exit_game():
  await get_tree().create_timer(0.18).timeout
  get_tree().quit()
 func _exit_tree():
- ai.cancel()
+ ai.close()
  effects.stop()
  ambient.stop()
  effects.stream=null

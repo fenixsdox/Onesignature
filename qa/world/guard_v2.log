@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"ambiguous dev ":5,"ambiguous dev referent":16,"ambiguous sealed ":3,"ambiguous sealed referent":6,"compound dev ":21,"compound sealed ":9,"conflict dev unknown_id":21,"conflict sealed unknown_id":9,"impossible dev ":21,"impossible sealed ":9,"negative dev ":21,"negative sealed ":9,"noise dev invalid":21,"noise sealed invalid":9,"ordinary dev ":21,"ordinary sealed ":9,"reference dev unknown_id":21,"reference sealed unknown_id":9,"typos dev ":21,"typos sealed ":9,"unusual dev ":21,"unusual sealed ":9}
+300 rows, 3 injections, 2 cancellations. failures 0

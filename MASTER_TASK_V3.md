@@ -1,3 +1,5 @@
+> Для версии AI World Simulation приоритет имеют AI_RECONSTRUCTION.md, AI_ARCHITECTURE.md, MODEL_MANIFEST.json, BUILD_RU.md и TEST_REPORT.md. Сведения о старой модели, закрытой схеме и прошлой сборке ниже относятся к истории V3.
+
 # ONE SIGNATURE
 Production V3
 FULL RECONSTRUCTION / Производственное руководство для Codex

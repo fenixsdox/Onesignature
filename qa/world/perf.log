@@ -1,0 +1,10 @@
+n=6 wall 178.714 RSS KiB 2301508
+input/output/TTFT/total 208.0 25.0 5.54206 22.3984
+input/output/TTFT/total 205.0 22.0 7.93487 31.6763
+input/output/TTFT/total 204.0 20.0 6.3341 17.9454
+input/output/TTFT/total 207.0 24.0 5.00382 28.6842
+input/output/TTFT/total 214.0 31.0 9.03903 39.2163
+input/output/TTFT/total 211.0 28.0 7.44396 31.5756
+TTFT p50 6.889 p95 9.039
+total p50 30.13 p95 39.216
+decode tok/s p50 1.056 p95 1.636

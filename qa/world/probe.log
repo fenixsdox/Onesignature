@@ -1,0 +1,5 @@
+6.29611	{"status":"valid","meaning":"Закон позволяет открывать ночные читальные залы в малых городах, но с ограничениями на время работы и численность посетителей."}
+5.34553	{"metric":"reputation","op":"delta","value":10,"delay":1,"days":1,"cost":50,"cause":"increase in public access to books during night hours","assumption":"public will continue to use the library during night hours"}
+5.57917	{"actor":"courts","support":5,"procedure":"court","reason":"court provides support for the growth of education by ensuring access to books and resources in libraries.","relation":"none","reference":""}
+8.3948	{"headline":"Парламент одобрил создание ночных читален","body":"Голос истины заявил, что ночные читален помогут обеспечить безопасность ночного времени в столице."}
+6.97777	{"trigger":"above","metric":"education","threshold":66,"delay":3,"change":2,"proposal":"После открытия ночных читален. education 66"}

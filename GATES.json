@@ -1,85 +1,12 @@
 {
-  "status": "candidate_not_accepted",
-  "gates": [
-    {
-      "id": "environment",
-      "status": "PASS",
-      "evidence": [
-        "SETUP_REPORT.md",
-        "qa/preflight"
-      ]
-    },
-    {
-      "id": "assets",
-      "status": "PENDING",
-      "evidence": [
-        "ASSET_MANIFEST.csv",
-        "qa/import.log",
-        "THIRD_PARTY_NOTICES.md"
-      ]
-    },
-    {
-      "id": "visual",
-      "status": "FAIL",
-      "evidence": [
-        "VISUAL_QA.md",
-        "qa/screenshots/manifest.json"
-      ]
-    },
-    {
-      "id": "ui",
-      "status": "PASS",
-      "evidence": [
-        "qa/visual-check.log",
-        "qa/integration.log",
-        "qa/ui.log"
-      ]
-    },
-    {
-      "id": "ai",
-      "status": "FAIL",
-      "evidence": [
-        "AI_REPORT.md",
-        "qa/metrics.json"
-      ]
-    },
-    {
-      "id": "simulation",
-      "status": "PASS",
-      "evidence": [
-        "qa/core.log",
-        "qa/extended.log",
-        "qa/extra.log",
-        "qa/gdunit.xml"
-      ]
-    },
-    {
-      "id": "apk",
-      "status": "PASS",
-      "evidence": [
-        "qa/apk.log",
-        "qa/download.sha256"
-      ]
-    },
-    {
-      "id": "device",
-      "status": "PENDING",
-      "evidence": [
-        "DEVICE_CHECKLIST.md"
-      ]
-    }
-  ],
-  "ai": {
-    "minimum_cases": 300,
-    "holdout": 90,
-    "exact_supported_min": 0.95,
-    "correct_ambiguous_min": 0.9,
-    "wrong_commits_max": 0
-  },
-  "device": {
-    "fps_min": 30,
-    "frame_p95_ms_max": 40,
-    "pss_gb_max": 2.5,
-    "typical_response_s_max": 30
-  }
+  "status":"test_build_not_accepted",
+  "gates":[
+    {"id":"legacy_reproduction","status":"PARTIAL","evidence":["qa/world/legacy.log"]},
+    {"id":"host_model","status":"PASS","evidence":["qa/world/weights.sha256","qa/world/retest.log"]},
+    {"id":"state","status":"PASS","evidence":["qa/world/state_v2.log","qa/world/politics.log","qa/world/guard_v2.log"]},
+    {"id":"interpretation","status":"NOT_MET","evidence":["qa/world/replay.log","qa/world/scores.txt"]},
+    {"id":"media","status":"NOT_MET","evidence":["qa/world/retest.log"]},
+    {"id":"packaging","status":"PASS","evidence":["qa/world/apk.log","qa/world/delivery.log"]},
+    {"id":"device","status":"PENDING","evidence":["DEVICE_CHECKLIST.md"]}
+  ]
 }

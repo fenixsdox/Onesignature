@@ -1,0 +1,162 @@
+{
+  "about.png": [
+    "ee295433e6fdfb8fa8b6ad7f47bdf7f1f8f114a1d5bab5938768d73521831ba4",
+    35.83,
+    24.24
+  ],
+  "actors.png": [
+    "7a84d519be96ed717e6e77a97b726f150b9d4a7dc5e75a084c49ae853dda0672",
+    37.35,
+    27.55
+  ],
+  "analysis.png": [
+    "9fee410586677abdcb85267c94dfdc6b7972c2bd2438be496ec8b19b1497dffc",
+    39.47,
+    23.17
+  ],
+  "computer.png": [
+    "a931637c4e5ca0ea2153a68307f205beeaa2e89b24f692c083d6c7991756a782",
+    45.08,
+    37.93
+  ],
+  "country.png": [
+    "3e8303166e90ab7a5bf7ef32cea36e48dc3ade66150bead228254218a929db4d",
+    67.33,
+    70.71
+  ],
+  "country_details.png": [
+    "7f1130e7f062b6e34608659f849629c14db79ab88ca6474310cec5edf9ff1706",
+    37.48,
+    23.43
+  ],
+  "decree.png": [
+    "3137f4c40111eae5ca6beaeeb25b9b84b1e77f49c57310110c0f7649d4c5846f",
+    151.84,
+    95.83
+  ],
+  "desk.png": [
+    "1a2dad6952fdaed772bfbd8866a6625a83f7a9a4b3203c1792f3772fe1373131",
+    69.57,
+    56.62
+  ],
+  "diagnostics.png": [
+    "f55890c1c2a368ae47739020cdb0e38e38623da89a030781e1196d38b640927b",
+    34.64,
+    26.45
+  ],
+  "draft.png": [
+    "af42423a5bff4e1cb6840c6f087511d2bc704d5b4de5270bec4bbf94f4475364",
+    151.96,
+    95.98
+  ],
+  "end.png": [
+    "a8bef95014407f8269e81cef1072dc92de339d5c6d66910a4464e7e2a751ac65",
+    41.05,
+    37.99
+  ],
+  "grab.png": [
+    "a45c7d712f4231490d8749fb7ae8b429ea1e6b82c2902ef4ae0875750ed3af71",
+    98.16,
+    76.79
+  ],
+  "guide.png": [
+    "77f3801a5a19f61379c39811b1116aee853f9a10718bc13eaa40b56bf4e9d500",
+    43.21,
+    29.68
+  ],
+  "herter.png": [
+    "6241b035aeec83105ddfa9e312e9992e279671cbc8c55ee6b6a709fe6b6cae04",
+    35.63,
+    27.16
+  ],
+  "history.png": [
+    "faf9823ff996bbf12e4002ae7a4c356f3bbb299750f164ca28fd588487fb90b6",
+    37.8,
+    32.45
+  ],
+  "keyboard.png": [
+    "4d82889c31149f2f0c5ffd0b284594d4c8065e0c0166ed72f758236762f8593d",
+    103.79,
+    87.21
+  ],
+  "laws.png": [
+    "5435aa44b6ff2cac177832b105eb2719a74f59427454e3fab21f1e9717606075",
+    45.32,
+    51.92
+  ],
+  "licenses.png": [
+    "e4902ed6af3ede089552d7185a9778846e77f9fac0e3cfc424ebc2d019d31887",
+    37.98,
+    32.72
+  ],
+  "menu.png": [
+    "b6e3982891731432491be5f20f0cacf23039e4e4c58a13ba76913d3bef857429",
+    47.14,
+    42.0
+  ],
+  "pause_menu.png": [
+    "d3895e3e43824f24f97a6cf295563de78bd924fe6a2fe5d13c6f023da1894302",
+    40.89,
+    36.05
+  ],
+  "phone.png": [
+    "763242c72f243eafb7ce3f05b6e1bd9a46eb5e250f60b837937ac09a264d3d44",
+    32.78,
+    20.39
+  ],
+  "press.png": [
+    "00b96b396a28fa22c463e1c51712fbd499f5c330899152024a400797c5320ef9",
+    155.64,
+    95.43
+  ],
+  "ratify.png": [
+    "f0c2b992be97910a21b642cf4c68e44acb1ef4c685d84e11c3f7afe4072e1737",
+    151.55,
+    93.14
+  ],
+  "reports.png": [
+    "904288eab932b0190e319b91130d2b71fb52a597ad2e23febcb13e6eee6e8b70",
+    165.0,
+    93.82
+  ],
+  "result.png": [
+    "2944b1ab514c39c5fd5446c87cd3aac8c6ee984da909cfa2eb527c02d4060852",
+    155.44,
+    92.1
+  ],
+  "review.png": [
+    "f0c2b992be97910a21b642cf4c68e44acb1ef4c685d84e11c3f7afe4072e1737",
+    151.55,
+    93.14
+  ],
+  "settings.png": [
+    "aeb373492f90befe30bb88aba0c9e9dd31ca0f3531878d0eca23d44dc33043e4",
+    39.22,
+    22.34
+  ],
+  "sign.png": [
+    "67ddb52161a644a711dc44d0d2da51cff9a82657f3b59eb9788dbb52af66cdf5",
+    115.63,
+    72.82
+  ],
+  "slots.png": [
+    "85b1222db76122ea5a02159bc174300646e429624327e0107aaf9a6244f06ad3",
+    34.79,
+    19.71
+  ],
+  "truth.png": [
+    "d768a838178746f24a408962d088d4c08ed33f99e077929a6289212c160cc0a3",
+    161.39,
+    93.18
+  ],
+  "whats.png": [
+    "4ae6d28474f02bcf57627c95f3a12b42caa3d6101d6b2d30213e898a2af8659d",
+    157.88,
+    95.6
+  ],
+  "world.png": [
+    "bdd57651a537fd6adc14108d968a5b3b8f7e4e5e051ae6d59275673c1921fbd8",
+    46.95,
+    52.87
+  ]
+}

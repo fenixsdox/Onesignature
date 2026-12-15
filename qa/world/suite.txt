@@ -1,0 +1,20 @@
+modern_arm_chair_01.gltf 8916 [P: (-0.406809, 0.000382, -0.575452), S: (0.820344, 1.022852, 0.986562)]
+mug.glb 232 [P: (-0.123461, 0.0, -0.14256), S: (0.343669, 0.27336, 0.28512)]
+pen.glb 180 [P: (-0.641923, -0.873266, -0.229551), S: (0.848337, 2.891226, 0.43637)]
+wooden_bookshelf_worn.gltf 10106 [P: (-0.686976, -0.0, -0.290651), S: (1.373952, 2.063442, 0.581302)]
+DE days 192 queue 40
+CN days 192 queue 40
+US days 192 queue 40
+100 checks 0 failures
+DE end day 749 events 785
+US end day 749 events 785
+CN end day 749 events 785
+60 political checks 0 failures
+decree (797.0, 354.0)
+pen(768.5002, 443.6053)
+decree (797.0, 354.0)
+UI DONE
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"ambiguous dev ":5,"ambiguous dev referent":16,"ambiguous sealed ":3,"ambiguous sealed referent":6,"compound dev ":21,"compound sealed ":9,"conflict dev unknown_id":21,"conflict sealed unknown_id":9,"impossible dev ":21,"impossible sealed ":9,"negative dev ":21,"negative sealed ":9,"noise dev invalid":21,"noise sealed invalid":9,"ordinary dev ":21,"ordinary sealed ":9,"reference dev unknown_id":21,"reference sealed unknown_id":9,"typos dev ":21,"typos sealed ":9,"unusual dev ":21,"unusual sealed ":9}
+300 rows, 3 injections, 2 cancellations. failures 0

@@ -3,7 +3,7 @@
   "locale": "ru",
   "platform": "android-arm64",
   "engine": "Godot 4",
-  "model": "Qwen3-0.6B-Q4_K_M.gguf",
+  "model": "Qwen3-1.7B-Q4_K_M.gguf",
   "offline": true,
   "orientation": "landscape",
   "countries": [

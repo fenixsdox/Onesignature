@@ -33,6 +33,7 @@ func run():
  game=load("res://main.tscn").instantiate()
  root.add_child(game)
  game.w.auto_save=false
+ game.ai.trace=true
  await snap("menu")
  await click("Новая игра")
  await snap("country")
@@ -61,7 +62,7 @@ func run():
   if game.page!=target[key]:printerr("FAIL TAP ",key);quit(2);return
  await snap("decree")
  game.active_input.grab_focus()
- game.active_input.insert_text_at_caret("Поднять пенсии на 10%")
+ game.active_input.insert_text_at_caret("Открыть ночные читальные залы в малых городах")
  game.keyboard_override=340
  await snap("keyboard")
  game.keyboard_override=0
@@ -69,10 +70,13 @@ func run():
  await snap("draft",6)
  await click("На рассмотрение")
  await snap("analysis",1)
- for i in 600:
+ for i in 3500:
   if game.page!="analysis":break
   await create_timer(0.1).timeout
  await snap("review")
+ var scroll=game.cell.get_parent()
+ scroll.scroll_vertical=9999
+ await snap("ratify")
  await click("Подписать")
  await create_timer(0.38).timeout
  await snap("sign",0)
@@ -80,8 +84,14 @@ func run():
  await snap("result")
  await click("К столу")
  game.w.advance(120*9)
+ var deadline=Time.get_ticks_msec()+150000
+ for tick in 2400:
+  if Time.get_ticks_msec()>=deadline:break
+  if game.w.s.media.truth.size()>1 and game.w.s.media.whats.size()>1 and game.w.s.media.herter.size()>1:break
+  await create_timer(0.1).timeout
+ print("MEDIA ",game.w.s.media.truth.size()," / ",game.w.s.media.whats.size()," / ",game.w.s.media.herter.size()," future ", game.w.s.futures.size())
  game.write_slot("1")
- for fn in ["guide","settings","diagnostics","about","licenses","pause_menu","computer","reports","laws","history","world","phone","press","slots"]:
+ for fn in ["actors","guide","settings","diagnostics","about","licenses","pause_menu","computer","reports","laws","history","world","phone","press","slots"]:
   game.call(fn)
   await snap(fn)
  for o in ["truth","whats","herter"]:

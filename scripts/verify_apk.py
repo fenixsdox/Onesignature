@@ -5,10 +5,10 @@ bt=Path(os.environ['ANDROID_HOME'])/'build-tools/36.1.0'
 with zipfile.ZipFile(apk) as z:
  names=z.namelist()
  assert {n.split('/')[1] for n in names if n.startswith('lib/')}=={'arm64-v8a'}
- assert all(n in names for n in ['lib/arm64-v8a/libsignature.so','lib/arm64-v8a/libgodot_android.so','assets/project.binary','assets/weights.gguf','assets/ai/actions.gbnf','assets/ai/SYSTEM_PROMPT.txt'])
+ assert all(n in names for n in ['lib/arm64-v8a/libsignature.so','lib/arm64-v8a/libgodot_android.so','assets/project.binary','assets/weights.gguf','assets/ai/contracts.json'])
  assert not any(n.startswith(('assets/addons/','assets/reports/','assets/qa/','assets/ASSET_MANIFEST.','assets/testing/','assets/.deps/','assets/scripts/','assets/native/')) for n in names)
  assert not any('gdunit' in n.lower() for n in names)
- with z.open('assets/weights.gguf') as f:assert hashlib.file_digest(f,'sha256').hexdigest()=='ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a'
+ with z.open('assets/weights.gguf') as f:assert hashlib.file_digest(f,'sha256').hexdigest()=='b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897'
  assert z.getinfo('assets/weights.gguf').compress_type==0
  for n in names:
   if n.startswith('lib/'):print(n,z.getinfo(n).file_size)

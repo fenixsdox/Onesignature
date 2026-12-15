@@ -1,0 +1,88 @@
+Starting a Gradle Daemon, 1 incompatible and 1 stopped Daemons could not be reused, use --status for details
+
+> Configure project :
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.6.1) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+
+> Task :preBuild UP-TO-DATE
+> Task :preStandardDebugBuild UP-TO-DATE
+> Task :mergeStandardDebugNativeDebugMetadata NO-SOURCE
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :generateStandardDebugBuildConfig
+> Task :checkStandardDebugAarMetadata UP-TO-DATE
+> Task :generateStandardDebugResValues UP-TO-DATE
+> Task :mapStandardDebugSourceSetPaths UP-TO-DATE
+> Task :generateStandardDebugResources UP-TO-DATE
+> Task :mergeStandardDebugResources UP-TO-DATE
+> Task :packageStandardDebugResources UP-TO-DATE
+> Task :parseStandardDebugLocalResources UP-TO-DATE
+> Task :createStandardDebugCompatibleScreenManifests
+> Task :extractDeepLinksStandardDebug UP-TO-DATE
+> Task :processStandardDebugMainManifest
+> Task :processStandardDebugManifest
+> Task :javaPreCompileStandardDebug UP-TO-DATE
+> Task :mergeStandardDebugShaders UP-TO-DATE
+> Task :compileStandardDebugShaders NO-SOURCE
+> Task :generateStandardDebugAssets UP-TO-DATE
+> Task :mergeStandardDebugAssets
+> Task :checkStandardDebugDuplicateClasses UP-TO-DATE
+> Task :desugarStandardDebugFileDependencies UP-TO-DATE
+> Task :mergeExtDexStandardDebug UP-TO-DATE
+> Task :mergeLibDexStandardDebug UP-TO-DATE
+The message received from the daemon indicates that the daemon has disappeared.
+Build request sent: Build{id=b354b1a9-3414-4615-8b3c-d6481e8a0eb2, currentDir=/workspace/scratch/65d0c19039a6/game/.deps/android}
+Attempting to read last messages from the daemon log...
+Daemon pid: 1617
+  log file: /home/agent/.gradle/daemon/8.11.1/daemon-1617.out.log
+----- Last 20 lines from daemon log file - daemon-1617.out.log -----
+2026-12-15T11:46:31.209+0300 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-12-15T11:46:31.209+0300 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=fbf54ee9-394d-49ba-9b19-50218cb921b6,javaHome=/workspace/scratch/65d0c19039a6/game/.deps/jdk,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=/home/agent/.gradle/daemon,pid=1617,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx4536m,-Dfile.encoding=UTF-8,-Djavax.net.ssl.trustStore=/workspace/scratch/65d0c19039a6/game/.deps/certs,-Duser.country,-Duser.language=en,-Duser.variant]
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.6.1) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.----- End of the daemon log -----
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+> Task :processStandardDebugManifestForPackage
+> Task :compressStandardDebugAssets
+> Task :mergeStandardDebugJniLibFolders

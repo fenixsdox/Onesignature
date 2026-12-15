@@ -1,0 +1,88 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.6.1) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+
+> Task :preBuild UP-TO-DATE
+> Task :preStandardDebugBuild UP-TO-DATE
+> Task :mergeStandardDebugNativeDebugMetadata NO-SOURCE
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :generateStandardDebugBuildConfig
+> Task :checkStandardDebugAarMetadata UP-TO-DATE
+> Task :generateStandardDebugResValues UP-TO-DATE
+> Task :mapStandardDebugSourceSetPaths
+> Task :generateStandardDebugResources
+> Task :packageStandardDebugResources
+> Task :mergeStandardDebugResources
+> Task :createStandardDebugCompatibleScreenManifests
+> Task :extractDeepLinksStandardDebug UP-TO-DATE
+> Task :parseStandardDebugLocalResources
+> Task :processStandardDebugMainManifest
+> Task :processStandardDebugManifest
+> Task :javaPreCompileStandardDebug UP-TO-DATE
+> Task :mergeStandardDebugShaders UP-TO-DATE
+> Task :compileStandardDebugShaders NO-SOURCE
+> Task :generateStandardDebugAssets UP-TO-DATE
+> Task :mergeStandardDebugAssets
+> Task :processStandardDebugManifestForPackage
+> Task :processStandardDebugResources
+> Task :compressStandardDebugAssets
+> Task :checkStandardDebugDuplicateClasses UP-TO-DATE
+> Task :desugarStandardDebugFileDependencies UP-TO-DATE
+> Task :mergeExtDexStandardDebug UP-TO-DATE
+> Task :mergeLibDexStandardDebug UP-TO-DATE
+> Task :mergeStandardDebugJniLibFolders
+> Task :mergeStandardDebugNativeLibs
+> Task :stripStandardDebugDebugSymbols
+> Task :validateSigningStandardDebug UP-TO-DATE
+> Task :writeStandardDebugAppMetadata UP-TO-DATE
+> Task :writeStandardDebugSigningConfigVersions UP-TO-DATE
+
+> Task :compileStandardDebugKotlin
+w: file:///workspace/scratch/65d0c19039a6/game/.deps/android/src/main/java/game/LocalAI.kt:31:45 'static field TRIM_MEMORY_RUNNING_LOW: Int' is deprecated. Deprecated in Java.
+
+> Task :compileStandardDebugJavaWithJavac
+> Task :dexBuilderStandardDebug
+> Task :mergeStandardDebugGlobalSynthetics UP-TO-DATE
+> Task :processStandardDebugJavaRes UP-TO-DATE
+> Task :mergeStandardDebugJavaResource UP-TO-DATE
+> Task :mergeProjectDexStandardDebug
+> Task :packageStandardDebug
+> Task :createStandardDebugApkListingFileRedirect
+> Task :assembleStandardDebug
+
+BUILD SUCCESSFUL in 44s
+37 actionable tasks: 22 executed, 15 up-to-date
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+4e4dbefe646a071a2d139efcbea6ec1bae772e900c30d3afe1e66fddc30ea8f6  build/OneSignature.apk
+lib/arm64-v8a/libc++_shared.so 1374336
+lib/arm64-v8a/libgodot_android.so 76181608
+lib/arm64-v8a/libsignature.so 6993144
+APK bytes 1162220216
+Packaged GGUF matches LFS. No development directories.
+Plugin registered, class included, INTERNET absent.

@@ -4,12 +4,12 @@ cd "$(dirname "$0")/.."
 mkdir -p .deps logs qa reports
 touch qa/.gdignore reports/.gdignore
 touch .deps/.gdignore
-if [ ! -x .deps/analyze ] || [ ! -f .deps/arm/libsignature.so ]; then
+if [ ! -x .deps/analyze ] || [ ! -f .deps/arm/libsignature.so ] || [ ! -f .deps/Qwen3-1.7B-Q4_K_M.gguf ]; then
  python3 scripts/setup.py
  bash scripts/android_setup.sh
- bash scripts/host.sh
- bash scripts/arm.sh
 fi
+if [[ native/inference.cpp -nt .deps/analyze ]];then bash scripts/host.sh;fi
+if [[ native/inference.cpp -nt .deps/arm/libsignature.so ]];then bash scripts/arm.sh;fi
 if [ -n "${SSL_CERT_FILE:-}" ] && [ -n "${HTTPS_PROXY:-}" ];then
  cp .deps/jdk/lib/security/cacerts .deps/certs
  chmod u+w .deps/certs

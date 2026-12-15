@@ -1,0 +1,300 @@
+{"group": "reference", "country": "US", "text": "Продлить указ D-27 на 48 дней", "split": "sealed"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-30 на 13 дней", "split": "sealed"}
+{"group": "reference", "country": "DE", "text": "Продлить указ D-24 на 59 дней", "split": "sealed"}
+{"group": "compound", "country": "US", "text": "Сохранить приюты и провести аудит по праздникам", "split": "sealed"}
+{"group": "negative", "country": "DE", "text": "Не сносить приюты в столице", "split": "sealed"}
+{"group": "ordinary", "country": "RU", "text": "Открыть пляжи в малых городах", "split": "sealed"}
+{"group": "ambiguous", "country": "RU", "text": "Улучшить это в сёлах у моря с 23 дня", "split": "sealed"}
+{"group": "impossible", "country": "RU", "text": "Превратить кофейни в машины вечного движения по праздникам", "split": "sealed"}
+{"group": "noise", "country": "US", "text": "фъфдтщлцчъппхч", "split": "sealed"}
+{"group": "negative", "country": "US", "text": "Не сносить библиотеки в столице", "split": "sealed"}
+{"group": "noise", "country": "RU", "text": "ркщжгчцщрщдьъь", "split": "sealed"}
+{"group": "negative", "country": "RU", "text": "Не сносить пляжи в сёлах", "split": "sealed"}
+{"group": "impossible", "country": "DE", "text": "Превратить причалы в машины вечного движения для студентов", "split": "sealed"}
+{"group": "unusual", "country": "DE", "text": "Обязать украшать рынки в малых городах гирляндами из бумаги", "split": "sealed"}
+{"group": "ordinary", "country": "CN", "text": "Открыть мастерские в столице", "split": "sealed"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-26 на 14 дней", "split": "sealed"}
+{"group": "compound", "country": "RU", "text": "Сохранить детские площадки и провести аудит по средам", "split": "sealed"}
+{"group": "typos", "country": "CN", "text": "Открить читальные залы по средам", "split": "sealed"}
+{"group": "unusual", "country": "CN", "text": "Разрешить раскрашивать прачечные у моря макетами планет", "split": "sealed"}
+{"group": "compound", "country": "DE", "text": "Сохранить столовые и провести аудит в выходные", "split": "sealed"}
+{"group": "negative", "country": "US", "text": "Не сносить кофейни в горных районах", "split": "sealed"}
+{"group": "compound", "country": "CN", "text": "Сохранить архивы и провести аудит в малых городах", "split": "sealed"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-22 на 60 дней", "split": "sealed"}
+{"group": "reference", "country": "DE", "text": "Продлить указ D-28 на 50 дней", "split": "sealed"}
+{"group": "typos", "country": "DE", "text": "Открить пекарни в столице", "split": "sealed"}
+{"group": "ambiguous", "country": "CN", "text": "Вернуть прежний порядок в столице в выходные с 24 дня", "split": "sealed"}
+{"group": "noise", "country": "CN", "text": "хкмрпчбххъпбгн", "split": "sealed"}
+{"group": "ordinary", "country": "DE", "text": "Проверять кофейни в столице", "split": "sealed"}
+{"group": "noise", "country": "US", "text": "гфшвхлръндьлрд", "split": "sealed"}
+{"group": "unusual", "country": "CN", "text": "Украсить школы для студентов стихами", "split": "sealed"}
+{"group": "ambiguous", "country": "DE", "text": "Улучшить это в малых городах у моря с 22 дня", "split": "sealed"}
+{"group": "ordinary", "country": "US", "text": "Модернизировать сады в горных районах", "split": "sealed"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-25 закрыть гостиницы после заката", "split": "sealed"}
+{"group": "noise", "country": "DE", "text": "хмшвлпдтвчмлфц", "split": "sealed"}
+{"group": "ambiguous", "country": "DE", "text": "Улучшить это в столице для студентов с 26 дня", "split": "sealed"}
+{"group": "noise", "country": "CN", "text": "тгфххбхдвзцнзз", "split": "sealed"}
+{"group": "negative", "country": "DE", "text": "Не сносить прачечные по праздникам", "split": "sealed"}
+{"group": "ambiguous", "country": "CN", "text": "Сделать так по праздникам в горных районах с 28 дня", "split": "sealed"}
+{"group": "conflict", "country": "DE", "text": "Вопреки D-23 закрыть вокзалы в горных районах", "split": "sealed"}
+{"group": "negative", "country": "RU", "text": "Не сносить гостиницы по средам", "split": "sealed"}
+{"group": "ordinary", "country": "RU", "text": "Модернизировать рынки в столице", "split": "sealed"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-29 закрыть спортзалы по праздникам", "split": "sealed"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-25 на 41 дней", "split": "sealed"}
+{"group": "ordinary", "country": "DE", "text": "Модернизировать лавки по праздникам", "split": "sealed"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-29 на 54 дней", "split": "sealed"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-26 закрыть дворцы культуры в выходные", "split": "sealed"}
+{"group": "typos", "country": "US", "text": "Открить пляжи по праздникам", "split": "sealed"}
+{"group": "ambiguous", "country": "US", "text": "Вернуть прежний порядок в малых городах у моря с 25 дня", "split": "sealed"}
+{"group": "compound", "country": "RU", "text": "Сохранить сады и провести аудит для студентов", "split": "sealed"}
+{"group": "typos", "country": "RU", "text": "Открить столовые в горных районах", "split": "sealed"}
+{"group": "noise", "country": "DE", "text": "кьмчкркклрбвшп", "split": "sealed"}
+{"group": "ordinary", "country": "CN", "text": "Модернизировать пекарни у моря", "split": "sealed"}
+{"group": "ambiguous", "country": "US", "text": "Вернуть прежний порядок для студентов по праздникам с 29 дня", "split": "sealed"}
+{"group": "conflict", "country": "RU", "text": "Вопреки D-28 закрыть поликлиники в выходные", "split": "sealed"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-22 закрыть фермы в сёлах", "split": "sealed"}
+{"group": "typos", "country": "US", "text": "Открить катки по праздникам", "split": "sealed"}
+{"group": "negative", "country": "DE", "text": "Не сносить детские площадки по средам", "split": "sealed"}
+{"group": "noise", "country": "CN", "text": "пфнссгвшшфжъмъ", "split": "sealed"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-30 закрыть читальные залы для студентов", "split": "sealed"}
+{"group": "impossible", "country": "US", "text": "Превратить рынки в машины вечного движения по праздникам", "split": "sealed"}
+{"group": "ordinary", "country": "US", "text": "Открыть фермы по средам", "split": "sealed"}
+{"group": "typos", "country": "US", "text": "Открить библиотеки в горных районах", "split": "sealed"}
+{"group": "impossible", "country": "RU", "text": "Превратить спортзалы в настоящие звёзды по праздникам", "split": "sealed"}
+{"group": "unusual", "country": "US", "text": "Украсить столовые в горных районах макетами планет", "split": "sealed"}
+{"group": "ordinary", "country": "CN", "text": "Проверять фонтаны для студентов", "split": "sealed"}
+{"group": "typos", "country": "RU", "text": "Открить скверы после заката", "split": "sealed"}
+{"group": "unusual", "country": "US", "text": "Разрешить раскрашивать пляжи по праздникам портретами улиток", "split": "sealed"}
+{"group": "ambiguous", "country": "RU", "text": "Улучшить это в столице в сёлах с 27 дня", "split": "sealed"}
+{"group": "unusual", "country": "US", "text": "Украсить фермы для студентов гирляндами из бумаги", "split": "sealed"}
+{"group": "compound", "country": "DE", "text": "Сохранить спортзалы и провести аудит в столице", "split": "sealed"}
+{"group": "ambiguous", "country": "DE", "text": "Улучшить это по средам в сёлах с 30 дня", "split": "sealed"}
+{"group": "reference", "country": "US", "text": "Продлить указ D-23 на 6 дней", "split": "sealed"}
+{"group": "unusual", "country": "RU", "text": "Обязать украшать причалы у моря гирляндами из бумаги", "split": "sealed"}
+{"group": "typos", "country": "DE", "text": "Открить детские площадки в столице", "split": "sealed"}
+{"group": "unusual", "country": "RU", "text": "Разрешить раскрашивать ярмарки после заката портретами улиток", "split": "sealed"}
+{"group": "impossible", "country": "CN", "text": "Превратить скверы в порталы в прошлое для студентов", "split": "sealed"}
+{"group": "unusual", "country": "DE", "text": "Разрешить раскрашивать музеи по средам макетами планет", "split": "sealed"}
+{"group": "impossible", "country": "US", "text": "Превратить фонтаны в машины вечного движения в сёлах", "split": "sealed"}
+{"group": "conflict", "country": "DE", "text": "Вопреки D-27 закрыть общежития в сёлах", "split": "sealed"}
+{"group": "impossible", "country": "CN", "text": "Превратить пляжи в машины вечного движения в горных районах", "split": "sealed"}
+{"group": "typos", "country": "CN", "text": "Открить кофейни в горных районах", "split": "sealed"}
+{"group": "compound", "country": "CN", "text": "Сохранить библиотеки и провести аудит для студентов", "split": "sealed"}
+{"group": "negative", "country": "CN", "text": "Не сносить музеи в столице", "split": "sealed"}
+{"group": "noise", "country": "RU", "text": "бфбвдрлбшжгжцн", "split": "sealed"}
+{"group": "compound", "country": "US", "text": "Сохранить катки и провести аудит в сёлах", "split": "sealed"}
+{"group": "compound", "country": "RU", "text": "Сохранить музеи и провести аудит по средам", "split": "sealed"}
+{"group": "impossible", "country": "RU", "text": "Превратить детские площадки в порталы в прошлое по средам", "split": "sealed"}
+{"group": "negative", "country": "CN", "text": "Не сносить скверы в выходные", "split": "sealed"}
+{"group": "conflict", "country": "RU", "text": "Вопреки D-24 закрыть рынки по средам", "split": "sealed"}
+{"group": "impossible", "country": "DE", "text": "Превратить поликлиники в порталы в прошлое у моря", "split": "sealed"}
+{"group": "ambiguous", "country": "US", "text": "Сделать так по праздникам в выходные с 21 дня", "split": "dev"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-2 закрыть мастерские по средам", "split": "dev"}
+{"group": "impossible", "country": "DE", "text": "Превратить фермы в порталы в прошлое по праздникам", "split": "dev"}
+{"group": "ordinary", "country": "DE", "text": "Финансировать архивы в сёлах", "split": "dev"}
+{"group": "ordinary", "country": "DE", "text": "Модернизировать музеи по праздникам", "split": "dev"}
+{"group": "ordinary", "country": "RU", "text": "Финансировать скверы в сёлах", "split": "dev"}
+{"group": "impossible", "country": "US", "text": "Превратить школы в настоящие звёзды в малых городах", "split": "dev"}
+{"group": "ambiguous", "country": "DE", "text": "Сделать так в малых городах после заката с 18 дня", "split": "dev"}
+{"group": "noise", "country": "DE", "text": "фръцпщщвгпдмнг", "split": "dev"}
+{"group": "ordinary", "country": "US", "text": "Открыть причалы в сёлах", "split": "dev"}
+{"group": "typos", "country": "CN", "text": "Открить приюты в столице", "split": "dev"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-9 закрыть приюты для студентов", "split": "dev"}
+{"group": "unusual", "country": "CN", "text": "Обязать украшать мастерские в малых городах стихами", "split": "dev"}
+{"group": "typos", "country": "CN", "text": "Открить дворцы культуры после заката", "split": "dev"}
+{"group": "unusual", "country": "CN", "text": "Разрешить раскрашивать пекарни в малых городах портретами улиток", "split": "dev"}
+{"group": "ambiguous", "country": "DE", "text": "Улучшить это после заката в выходные с 2 дня", "split": "dev"}
+{"group": "ambiguous", "country": "CN", "text": "Сделать так в сёлах в малых городах с 8 дня", "split": "dev"}
+{"group": "impossible", "country": "DE", "text": "Превратить дворцы культуры в машины вечного движения у моря", "split": "dev"}
+{"group": "ordinary", "country": "DE", "text": "Проверять прачечные по праздникам", "split": "dev"}
+{"group": "unusual", "country": "US", "text": "Обязать украшать катки после заката гирляндами из бумаги", "split": "dev"}
+{"group": "ambiguous", "country": "DE", "text": "Улучшить это в горных районах после заката с 6 дня", "split": "dev"}
+{"group": "noise", "country": "CN", "text": "пкзбслфклсшчлм", "split": "dev"}
+{"group": "typos", "country": "RU", "text": "Открить мастерские у моря", "split": "dev"}
+{"group": "negative", "country": "RU", "text": "Не сносить фермы у моря", "split": "dev"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-10 закрыть кофейни в выходные", "split": "dev"}
+{"group": "negative", "country": "US", "text": "Не сносить фонтаны после заката", "split": "dev"}
+{"group": "reference", "country": "US", "text": "Продлить указ D-11 на 47 дней", "split": "dev"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-6 закрыть фонтаны для студентов", "split": "dev"}
+{"group": "ambiguous", "country": "RU", "text": "Улучшить это в горных районах в столице с 3 дня", "split": "dev"}
+{"group": "typos", "country": "US", "text": "Открить ярмарки после заката", "split": "dev"}
+{"group": "reference", "country": "DE", "text": "Продлить указ D-16 на 54 дней", "split": "dev"}
+{"group": "typos", "country": "DE", "text": "Открить общежития для студентов", "split": "dev"}
+{"group": "noise", "country": "DE", "text": "чцъшпкцтрмбвжл", "split": "dev"}
+{"group": "negative", "country": "CN", "text": "Не сносить общежития в горных районах", "split": "dev"}
+{"group": "impossible", "country": "CN", "text": "Превратить архивы в настоящие звёзды в горных районах", "split": "dev"}
+{"group": "ordinary", "country": "RU", "text": "Открыть обсерватории в горных районах", "split": "dev"}
+{"group": "compound", "country": "DE", "text": "Сохранить пекарни и провести аудит в столице", "split": "dev"}
+{"group": "typos", "country": "DE", "text": "Открить обсерватории по средам", "split": "dev"}
+{"group": "compound", "country": "CN", "text": "Сохранить прачечные и провести аудит по средам", "split": "dev"}
+{"group": "compound", "country": "DE", "text": "Сохранить гостиницы и провести аудит в сёлах", "split": "dev"}
+{"group": "unusual", "country": "DE", "text": "Разрешить раскрашивать поликлиники в столице стихами", "split": "dev"}
+{"group": "reference", "country": "DE", "text": "Продлить указ D-12 на 20 дней", "split": "dev"}
+{"group": "compound", "country": "RU", "text": "Сохранить кружки и провести аудит у моря", "split": "dev"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-13 на 27 дней", "split": "dev"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-17 закрыть обсерватории в выходные", "split": "dev"}
+{"group": "typos", "country": "RU", "text": "Открить фермы в выходные", "split": "dev"}
+{"group": "ambiguous", "country": "RU", "text": "Улучшить это в горных районах в выходные с 15 дня", "split": "dev"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-17 на 49 дней", "split": "dev"}
+{"group": "conflict", "country": "DE", "text": "Вопреки D-19 закрыть кружки по праздникам", "split": "dev"}
+{"group": "negative", "country": "DE", "text": "Не сносить вокзалы у моря", "split": "dev"}
+{"group": "impossible", "country": "US", "text": "Превратить столовые в настоящие звёзды по средам", "split": "dev"}
+{"group": "ordinary", "country": "RU", "text": "Проверять гостиницы по средам", "split": "dev"}
+{"group": "noise", "country": "RU", "text": "рфзтцшвнлккмкц", "split": "dev"}
+{"group": "reference", "country": "US", "text": "Продлить указ D-15 на 15 дней", "split": "dev"}
+{"group": "ambiguous", "country": "US", "text": "Улучшить это у моря после заката с 17 дня", "split": "dev"}
+{"group": "conflict", "country": "DE", "text": "Вопреки D-15 закрыть скверы в малых городах", "split": "dev"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-9 на 40 дней", "split": "dev"}
+{"group": "unusual", "country": "US", "text": "Разрешить раскрашивать сады после заката гирляндами из бумаги", "split": "dev"}
+{"group": "negative", "country": "CN", "text": "Не сносить столовые после заката", "split": "dev"}
+{"group": "ambiguous", "country": "CN", "text": "Улучшить это после заката в горных районах с 4 дня", "split": "dev"}
+{"group": "noise", "country": "US", "text": "цлштьхдъншбшфх", "split": "dev"}
+{"group": "noise", "country": "CN", "text": "ъчсдлпшлнзнщрт", "split": "dev"}
+{"group": "compound", "country": "DE", "text": "Сохранить фонтаны и провести аудит в сёлах", "split": "dev"}
+{"group": "typos", "country": "US", "text": "Открить спортзалы в горных районах", "split": "dev"}
+{"group": "negative", "country": "US", "text": "Не сносить архивы в сёлах", "split": "dev"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-21 на 16 дней", "split": "dev"}
+{"group": "typos", "country": "RU", "text": "Открить музеи по средам", "split": "dev"}
+{"group": "negative", "country": "RU", "text": "Не сносить мастерские по праздникам", "split": "dev"}
+{"group": "compound", "country": "DE", "text": "Сохранить фермы и провести аудит по праздникам", "split": "dev"}
+{"group": "ambiguous", "country": "RU", "text": "Улучшить это для студентов в сёлах с 11 дня", "split": "dev"}
+{"group": "unusual", "country": "RU", "text": "Разрешить раскрашивать вокзалы в горных районах стихами", "split": "dev"}
+{"group": "compound", "country": "DE", "text": "Сохранить школы и провести аудит у моря", "split": "dev"}
+{"group": "typos", "country": "CN", "text": "Открить архивы по средам", "split": "dev"}
+{"group": "noise", "country": "US", "text": "ргжъхььмжвдмжс", "split": "dev"}
+{"group": "ordinary", "country": "CN", "text": "Финансировать детские площадки в столице", "split": "dev"}
+{"group": "impossible", "country": "US", "text": "Превратить сады в порталы в прошлое по праздникам", "split": "dev"}
+{"group": "reference", "country": "DE", "text": "Продлить указ D-20 на 17 дней", "split": "dev"}
+{"group": "ordinary", "country": "CN", "text": "Финансировать кружки в сёлах", "split": "dev"}
+{"group": "ambiguous", "country": "US", "text": "Вернуть прежний порядок у моря по средам с 13 дня", "split": "dev"}
+{"group": "impossible", "country": "RU", "text": "Превратить ярмарки в настоящие звёзды в сёлах", "split": "dev"}
+{"group": "reference", "country": "DE", "text": "Продлить указ D-8 на 23 дней", "split": "dev"}
+{"group": "impossible", "country": "US", "text": "Превратить кружки в настоящие звёзды в выходные", "split": "dev"}
+{"group": "compound", "country": "US", "text": "Сохранить вокзалы и провести аудит после заката", "split": "dev"}
+{"group": "conflict", "country": "RU", "text": "Вопреки D-8 закрыть ярмарки после заката", "split": "dev"}
+{"group": "impossible", "country": "DE", "text": "Превратить мастерские в машины вечного движения по средам", "split": "dev"}
+{"group": "typos", "country": "US", "text": "Открить кружки по средам", "split": "dev"}
+{"group": "reference", "country": "DE", "text": "Продлить указ D-4 на 18 дней", "split": "dev"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-13 закрыть причалы для студентов", "split": "dev"}
+{"group": "unusual", "country": "RU", "text": "Обязать украшать читальные залы для студентов макетами планет", "split": "dev"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-14 на 10 дней", "split": "dev"}
+{"group": "noise", "country": "US", "text": "кждцъспвлдцьвц", "split": "dev"}
+{"group": "impossible", "country": "CN", "text": "Превратить катки в машины вечного движения по средам", "split": "dev"}
+{"group": "unusual", "country": "RU", "text": "Разрешить раскрашивать лавки в горных районах стихами", "split": "dev"}
+{"group": "noise", "country": "CN", "text": "щпдсглгтжъжмфб", "split": "dev"}
+{"group": "conflict", "country": "RU", "text": "Вопреки D-20 закрыть прачечные в выходные", "split": "dev"}
+{"group": "ordinary", "country": "CN", "text": "Модернизировать общежития для студентов", "split": "dev"}
+{"group": "unusual", "country": "DE", "text": "Украсить гостиницы в малых городах макетами планет", "split": "dev"}
+{"group": "compound", "country": "RU", "text": "Сохранить рынки и провести аудит в выходные", "split": "dev"}
+{"group": "ambiguous", "country": "DE", "text": "Сделать так в малых городах по праздникам с 14 дня", "split": "dev"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-1 закрыть детские площадки в горных районах", "split": "dev"}
+{"group": "ordinary", "country": "RU", "text": "Модернизировать катки в столице", "split": "dev"}
+{"group": "negative", "country": "DE", "text": "Не сносить читальные залы по праздникам", "split": "dev"}
+{"group": "ordinary", "country": "CN", "text": "Проверять приюты у моря", "split": "dev"}
+{"group": "conflict", "country": "DE", "text": "Вопреки D-3 закрыть архивы в выходные", "split": "dev"}
+{"group": "noise", "country": "US", "text": "щдрхлзьрьжчскг", "split": "dev"}
+{"group": "ordinary", "country": "US", "text": "Открыть ярмарки в столице", "split": "dev"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-5 закрыть школы в горных районах", "split": "dev"}
+{"group": "compound", "country": "US", "text": "Сохранить кофейни и провести аудит по праздникам", "split": "dev"}
+{"group": "compound", "country": "DE", "text": "Сохранить пляжи и провести аудит по средам", "split": "dev"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-6 на 5 дней", "split": "dev"}
+{"group": "noise", "country": "DE", "text": "лмзтвщплпкълмб", "split": "dev"}
+{"group": "impossible", "country": "RU", "text": "Превратить пекарни в машины вечного движения для студентов", "split": "dev"}
+{"group": "reference", "country": "US", "text": "Продлить указ D-19 на 40 дней", "split": "dev"}
+{"group": "negative", "country": "US", "text": "Не сносить ярмарки после заката", "split": "dev"}
+{"group": "negative", "country": "CN", "text": "Не сносить рынки в горных районах", "split": "dev"}
+{"group": "compound", "country": "US", "text": "Сохранить обсерватории и провести аудит в сёлах", "split": "dev"}
+{"group": "typos", "country": "CN", "text": "Открить причалы в горных районах", "split": "dev"}
+{"group": "ordinary", "country": "DE", "text": "Модернизировать вокзалы в малых городах", "split": "dev"}
+{"group": "impossible", "country": "DE", "text": "Превратить гостиницы в настоящие звёзды в малых городах", "split": "dev"}
+{"group": "impossible", "country": "US", "text": "Превратить приюты в машины вечного движения в горных районах", "split": "dev"}
+{"group": "ambiguous", "country": "RU", "text": "Сделать так в столице по средам с 7 дня", "split": "dev"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-5 на 27 дней", "split": "dev"}
+{"group": "negative", "country": "US", "text": "Не сносить сады по праздникам", "split": "dev"}
+{"group": "unusual", "country": "DE", "text": "Разрешить раскрашивать детские площадки в горных районах портретами улиток", "split": "dev"}
+{"group": "compound", "country": "CN", "text": "Сохранить дворцы культуры и провести аудит в сёлах", "split": "dev"}
+{"group": "ordinary", "country": "US", "text": "Финансировать столовые у моря", "split": "dev"}
+{"group": "impossible", "country": "DE", "text": "Превратить лавки в машины вечного движения в столице", "split": "dev"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-18 закрыть пляжи по праздникам", "split": "dev"}
+{"group": "typos", "country": "DE", "text": "Открить фонтаны в малых городах", "split": "dev"}
+{"group": "ambiguous", "country": "RU", "text": "Вернуть прежний порядок по средам для студентов с 19 дня", "split": "dev"}
+{"group": "reference", "country": "RU", "text": "Продлить указ D-1 на 38 дней", "split": "dev"}
+{"group": "impossible", "country": "CN", "text": "Превратить вокзалы в порталы в прошлое у моря", "split": "dev"}
+{"group": "ordinary", "country": "RU", "text": "Проверять дворцы культуры после заката", "split": "dev"}
+{"group": "ambiguous", "country": "CN", "text": "Улучшить это в столице в сёлах с 16 дня", "split": "dev"}
+{"group": "negative", "country": "DE", "text": "Не сносить дворцы культуры для студентов", "split": "dev"}
+{"group": "unusual", "country": "US", "text": "Украсить спортзалы для студентов стихами", "split": "dev"}
+{"group": "noise", "country": "RU", "text": "хътрщсчжхдбжтщ", "split": "dev"}
+{"group": "ordinary", "country": "RU", "text": "Модернизировать школы для студентов", "split": "dev"}
+{"group": "ambiguous", "country": "US", "text": "Сделать так в малых городах в сёлах с 5 дня", "split": "dev"}
+{"group": "ambiguous", "country": "CN", "text": "Сделать так после заката в столице с 20 дня", "split": "dev"}
+{"group": "negative", "country": "DE", "text": "Не сносить обсерватории в малых городах", "split": "dev"}
+{"group": "ambiguous", "country": "US", "text": "Сделать так в выходные после заката с 9 дня", "split": "dev"}
+{"group": "unusual", "country": "RU", "text": "Разрешить раскрашивать архивы по праздникам портретами улиток", "split": "dev"}
+{"group": "ordinary", "country": "US", "text": "Открыть читальные залы в сёлах", "split": "dev"}
+{"group": "typos", "country": "RU", "text": "Открить вокзалы для студентов", "split": "dev"}
+{"group": "compound", "country": "CN", "text": "Сохранить общежития и провести аудит по праздникам", "split": "dev"}
+{"group": "conflict", "country": "RU", "text": "Вопреки D-16 закрыть столовые в выходные", "split": "dev"}
+{"group": "noise", "country": "RU", "text": "флькзцччфбмхмн", "split": "dev"}
+{"group": "impossible", "country": "DE", "text": "Превратить библиотеки в порталы в прошлое в выходные", "split": "dev"}
+{"group": "compound", "country": "CN", "text": "Сохранить скверы и провести аудит в горных районах", "split": "dev"}
+{"group": "unusual", "country": "US", "text": "Разрешить раскрашивать дворцы культуры после заката стихами", "split": "dev"}
+{"group": "compound", "country": "CN", "text": "Сохранить поликлиники и провести аудит по праздникам", "split": "dev"}
+{"group": "noise", "country": "RU", "text": "цхнззчъгзвтгчш", "split": "dev"}
+{"group": "noise", "country": "CN", "text": "нгцфттьлблмьък", "split": "dev"}
+{"group": "negative", "country": "CN", "text": "Не сносить кружки по средам", "split": "dev"}
+{"group": "typos", "country": "DE", "text": "Открить рынки в столице", "split": "dev"}
+{"group": "conflict", "country": "RU", "text": "Вопреки D-12 закрыть катки в горных районах", "split": "dev"}
+{"group": "unusual", "country": "CN", "text": "Украсить приюты у моря гирляндами из бумаги", "split": "dev"}
+{"group": "compound", "country": "RU", "text": "Сохранить лавки и провести аудит для студентов", "split": "dev"}
+{"group": "noise", "country": "DE", "text": "лшчьтбпппгзьчф", "split": "dev"}
+{"group": "unusual", "country": "CN", "text": "Украсить фонтаны для студентов макетами планет", "split": "dev"}
+{"group": "typos", "country": "CN", "text": "Открить поликлиники у моря", "split": "dev"}
+{"group": "ambiguous", "country": "CN", "text": "Улучшить это для студентов после заката с 12 дня", "split": "dev"}
+{"group": "unusual", "country": "RU", "text": "Украсить кофейни в столице стихами", "split": "dev"}
+{"group": "reference", "country": "US", "text": "Продлить указ D-3 на 40 дней", "split": "dev"}
+{"group": "ordinary", "country": "CN", "text": "Модернизировать поликлиники в малых городах", "split": "dev"}
+{"group": "typos", "country": "US", "text": "Открить гостиницы после заката", "split": "dev"}
+{"group": "conflict", "country": "DE", "text": "Вопреки D-11 закрыть библиотеки для студентов", "split": "dev"}
+{"group": "negative", "country": "RU", "text": "Не сносить спортзалы для студентов", "split": "dev"}
+{"group": "negative", "country": "US", "text": "Не сносить причалы в горных районах", "split": "dev"}
+{"group": "impossible", "country": "CN", "text": "Превратить обсерватории в порталы в прошлое в малых городах", "split": "dev"}
+{"group": "reference", "country": "US", "text": "Продлить указ D-7 на 14 дней", "split": "dev"}
+{"group": "impossible", "country": "RU", "text": "Превратить прачечные в машины вечного движения для студентов", "split": "dev"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-18 на 18 дней", "split": "dev"}
+{"group": "impossible", "country": "RU", "text": "Превратить читальные залы в машины вечного движения в горных районах", "split": "dev"}
+{"group": "ordinary", "country": "DE", "text": "Проверять спортзалы у моря", "split": "dev"}
+{"group": "noise", "country": "RU", "text": "млвпвсдцълпвдь", "split": "dev"}
+{"group": "unusual", "country": "CN", "text": "Обязать украшать библиотеки после заката портретами улиток", "split": "dev"}
+{"group": "ambiguous", "country": "US", "text": "Сделать так в горных районах в столице с 1 дня", "split": "dev"}
+{"group": "typos", "country": "CN", "text": "Открить школы по праздникам", "split": "dev"}
+{"group": "ambiguous", "country": "DE", "text": "Сделать так по праздникам в малых городах с 10 дня", "split": "dev"}
+{"group": "noise", "country": "RU", "text": "ддбсгнпжлхъгцр", "split": "dev"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-10 на 13 дней", "split": "dev"}
+{"group": "negative", "country": "RU", "text": "Не сносить пекарни по средам", "split": "dev"}
+{"group": "noise", "country": "US", "text": "зчзтпхчъчппсжр", "split": "dev"}
+{"group": "conflict", "country": "RU", "text": "Вопреки D-4 закрыть музеи в малых городах", "split": "dev"}
+{"group": "impossible", "country": "CN", "text": "Превратить музеи в машины вечного движения в сёлах", "split": "dev"}
+{"group": "ordinary", "country": "US", "text": "Финансировать библиотеки по средам", "split": "dev"}
+{"group": "noise", "country": "CN", "text": "бллхътььвмьцмъ", "split": "dev"}
+{"group": "unusual", "country": "US", "text": "Разрешить раскрашивать скверы в малых городах портретами улиток", "split": "dev"}
+{"group": "unusual", "country": "CN", "text": "Обязать украшать обсерватории в столице стихами", "split": "dev"}
+{"group": "compound", "country": "US", "text": "Сохранить читальные залы и провести аудит в выходные", "split": "dev"}
+{"group": "reference", "country": "CN", "text": "Продлить указ D-2 на 4 дней", "split": "dev"}
+{"group": "negative", "country": "RU", "text": "Не сносить катки в малых городах", "split": "dev"}
+{"group": "impossible", "country": "RU", "text": "Превратить общежития в настоящие звёзды у моря", "split": "dev"}
+{"group": "conflict", "country": "CN", "text": "Вопреки D-21 закрыть лавки в сёлах", "split": "dev"}
+{"group": "conflict", "country": "DE", "text": "Вопреки D-7 закрыть сады в малых городах", "split": "dev"}
+{"group": "compound", "country": "RU", "text": "Сохранить причалы и провести аудит по средам", "split": "dev"}
+{"group": "negative", "country": "US", "text": "Не сносить поликлиники по средам", "split": "dev"}
+{"group": "compound", "country": "US", "text": "Сохранить мастерские и провести аудит в выходные", "split": "dev"}
+{"group": "compound", "country": "RU", "text": "Сохранить ярмарки и провести аудит в горных районах", "split": "dev"}
+{"group": "conflict", "country": "US", "text": "Вопреки D-14 закрыть пекарни после заката", "split": "dev"}
+{"group": "noise", "country": "DE", "text": "бьжхгнгбзъцлсъ", "split": "dev"}
+{"group": "typos", "country": "US", "text": "Открить прачечные по праздникам", "split": "dev"}
+{"group": "unusual", "country": "DE", "text": "Обязать украшать кружки у моря гирляндами из бумаги", "split": "dev"}
+{"group": "negative", "country": "CN", "text": "Не сносить школы в сёлах", "split": "dev"}
+{"group": "unusual", "country": "DE", "text": "Обязать украшать общежития в выходные гирляндами из бумаги", "split": "dev"}
+{"group": "negative", "country": "DE", "text": "Не сносить лавки в горных районах", "split": "dev"}
+{"group": "typos", "country": "RU", "text": "Открить сады после заката", "split": "dev"}
+{"group": "typos", "country": "DE", "text": "Открить лавки в выходные", "split": "dev"}

@@ -15,7 +15,7 @@ import java.util.concurrent.Executors
 class LocalAI(godot: Godot): GodotPlugin(godot) {
     companion object {
         init { System.loadLibrary("signature") }
-        const val HASH = "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a"
+        const val HASH = "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897"
     }
     private external fun infer(path: ByteArray, sys: ByteArray, user: ByteArray, grammar: ByteArray): ByteArray
     private external fun reset()
@@ -41,7 +41,7 @@ class LocalAI(godot: Godot): GodotPlugin(godot) {
     override fun getPluginName() = "LocalAI"
     private fun copyModel(input: InputStream, file: File) {
         val temp = File(file.parentFile, "weights.part")
-        require(file.parentFile!!.usableSpace > 410000000L)
+        require(file.parentFile!!.usableSpace > 1150000000L)
         val digest = MessageDigest.getInstance("SHA-256")
         try {
             input.use { src -> temp.outputStream().use { dst ->
@@ -51,7 +51,7 @@ class LocalAI(godot: Godot): GodotPlugin(godot) {
                     val n = src.read(data)
                     if(n < 0) break
                     total += n
-                    require(total <= 396705472L)
+                    require(total <= 1107409472L)
                     digest.update(data,0,n)
                     dst.write(data,0,n)
                 }
@@ -85,7 +85,7 @@ class LocalAI(godot: Godot): GodotPlugin(godot) {
             try {
                 val file = File(a.filesDir, "qwen-$HASH.gguf")
                 val begin = android.os.SystemClock.elapsedRealtime()
-                if(file.length()!=396705472L) copyModel(a.assets.open("weights.gguf"), file)
+                if(file.length()!=1107409472L) copyModel(a.assets.open("weights.gguf"), file)
                 val ready = android.os.SystemClock.elapsedRealtime()
                 preparationMs = ready - begin
                 result = String(infer(file.absolutePath.toByteArray(), sys.toByteArray(), user.toByteArray(), grammar.toByteArray()),Charsets.UTF_8)
