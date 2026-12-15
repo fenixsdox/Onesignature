@@ -1,45 +1,72 @@
 {
-  "status": "not_run",
+  "status": "candidate_not_accepted",
   "gates": [
     {
       "id": "environment",
-      "status": "PENDING",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "SETUP_REPORT.md",
+        "qa/preflight"
+      ]
     },
     {
       "id": "assets",
       "status": "PENDING",
-      "evidence": []
+      "evidence": [
+        "ASSET_MANIFEST.csv",
+        "qa/import.log",
+        "THIRD_PARTY_NOTICES.md"
+      ]
     },
     {
       "id": "visual",
-      "status": "PENDING",
-      "evidence": []
+      "status": "FAIL",
+      "evidence": [
+        "VISUAL_QA.md",
+        "qa/screenshots/manifest.json"
+      ]
     },
     {
       "id": "ui",
-      "status": "PENDING",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "qa/visual-check.log",
+        "qa/integration.log",
+        "qa/ui.log"
+      ]
     },
     {
       "id": "ai",
-      "status": "PENDING",
-      "evidence": []
+      "status": "FAIL",
+      "evidence": [
+        "AI_REPORT.md",
+        "qa/metrics.json"
+      ]
     },
     {
       "id": "simulation",
-      "status": "PENDING",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "qa/core.log",
+        "qa/extended.log",
+        "qa/extra.log",
+        "qa/gdunit.xml"
+      ]
     },
     {
       "id": "apk",
-      "status": "PENDING",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "qa/apk.log",
+        "qa/download.sha256"
+      ]
     },
     {
       "id": "device",
       "status": "PENDING",
-      "evidence": []
+      "evidence": [
+        "DEVICE_CHECKLIST.md"
+      ]
     }
   ],
   "ai": {

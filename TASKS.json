@@ -1,32 +1,12 @@
-[
-  {
-    "id": "M0",
-    "task": "Setup and real AI smoke test",
-    "status": "device_pending",
-    "evidence": "Pinned toolchain, Qwen CPU, JNI and signed smoke APK built. See SETUP_REPORT.md. Next: physical Android inference."
-  },
-  {
-    "id": "M1",
-    "task": "Simulation and saves",
-    "status": "host_tested",
-    "evidence": "game/world.gd and store.gd. 124 checks passed after fixing number and precision handling. See logs/core.txt."
-  },
-  {
-    "id": "M2",
-    "task": "Office and UI",
-    "status": "host_tested",
-    "evidence": "game/office.gd, game/main.gd, audio, touch navigation. logs/ui.txt and logs/integration.txt. Needs GPU and physical touch review."
-  },
-  {
-    "id": "M3",
-    "task": "Media and diplomacy",
-    "status": "host_tested",
-    "evidence": "Media restrictions, archives, diplomacy, court, endings and Qwen validation. 137 simulation checks, 2 GdUnit tests and live local analysis. Needs balance and language testing."
-  },
-  {
-    "id": "M4",
-    "task": "Integration and APK",
-    "status": "device_pending",
-    "evidence": "Signed Android ARM64 test APK verified statically. See TEST_REPORT.md and BUILD_RU.md. Next: POCO launch, airplane-mode inference, visual, keyboard, memory and thermal tests."
-  }
-]
+{
+  "milestone": "M5",
+  "build": "3.0 (3)",
+  "remaining": [
+    "Доработка хвата и света",
+    "Художественная проверка служебных экранов",
+    "Независимый корпус без близких перефразировок",
+    "Проверка оставшихся ложных отказов",
+    "Профилирование и проверка POCO X7 Pro",
+    "Проверка остаточного аудиоресурса при выходе"
+  ]
+}
