@@ -1,0 +1,15 @@
+.deps/
+.godot/
+*.gguf
+*.apk
+*.aab
+*.keystore
+*.jks
+.env
+__pycache__/
+
+/upload/
+/.codex/
+/build/
+/addons/
+/reports/

@@ -1,0 +1,42 @@
+{
+  "country_ids": [
+    "RU",
+    "CN",
+    "US",
+    "DE",
+    "FR",
+    "GB",
+    "JP",
+    "IN",
+    "BR",
+    "CA",
+    "TR",
+    "KR",
+    "IT",
+    "ES",
+    "AU",
+    "MX",
+    "ID",
+    "SA",
+    "ZA",
+    "AR"
+  ],
+  "relations_bounds": [
+    -100,
+    100
+  ],
+  "actions": [
+    "trade",
+    "sanction",
+    "alliance",
+    "war"
+  ],
+  "events": [
+    "economic_crisis",
+    "natural_disaster",
+    "scandal",
+    "scientific_discovery"
+  ],
+  "event_chance_per_day": 0.03,
+  "note": "20 initial diplomatic entities proposed; only four playable. Expand data separately."
+}

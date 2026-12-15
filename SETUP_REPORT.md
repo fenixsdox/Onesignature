@@ -1,0 +1,11 @@
+# M0 · Linux x86_64
+Диагностика в logs/preflight.txt. Свободно 18 GiB до загрузки, ОЗУ 9,7 GiB. Команды из корня проекта.
+
+* bash scripts/preflight.sh, python3 scripts/validate_specs.py, godot --headless --import, godot --headless -s testing/import.gd. Загружены 9 сцен GLB и SVG, габариты в logs/models.txt. При первом импорте отсутствовал main.tscn, добавлен, импорт повторён.
+* Godot 4.7.2 ed1daf0bf уже установлен. Официальные Android templates той же версии в ~/.local/share/godot/export_templates/4.7.2.stable. GdUnit4 6.2.3 в addons, локальный JDK Temurin 17.0.21.1+2, CMake 3.31.6 и Ninja 1.11.1.4 в .deps. Gradle wrapper 8.11.1 запущен через системный прокси с локальной копией доверенных CA. Не отключали проверку TLS.
+* Проверены MIT в исходниках llama.cpp v1.1.1, gdUnit4 и образце Android Plugin v2. Выбран только Kotlin/JNI. Нет GUI для MCP, камера использует Tween. Стартовые модели оригинальные по манифесту.
+* TensorBlock в ревизии 40d7f049bd6a2736eccc84a3adc79cc321616da8 не содержит Q4_K_M. Выбран Unsloth той же модели, 396705472 байт, SHA256 по LFS и magic GGUF совпали. Карточки Qwen/Qwen3-0.6B и unsloth/Qwen3-0.6B-GGUF указывают Apache-2.0. Веса отдельно. bash scripts/host.sh и python3 testing/inference.py 4 дали реальные ответы, первый прогон logs/host4.txt, есть ошибки выбора целей. Поле OK сравнивает только первый intent и target.
+* У Android шаблона config.gradle указаны API 36, Build Tools 36.1.0, NDK 29.0.14206865. Приоритет у шаблона над общим примером документации. Скачаны пакеты с dl.google.com, SHA1 сверен с repository2-1.xml, SHA256 закреплены. Установка и использование требуют согласия на условия Google. Физический POCO недоступен. M0 pending.
+
+## Обновление M0
+После разрешения владельца принята android-sdk-license через sdkmanager, остальные лицензии отклонены. CLI 24 пытался загрузить дополнительный Android CLI, загрузка вернула Connection refused. Заменён на 19.0. SDK в .deps/sdk, версии в logs/sdk19.txt и logs/ndk.txt. NDK r29 собрал libsignature.so, проверены JNI символы и NEEDED. Шаблон использует AGP 8.6.1 с предупреждением о compileSdk 36. Первый проверочный APK с LocalAI и GGUF собран, подпись v2 и zipalign прошли, только arm64-v8a. logs/smoke.txt. adb devices пуст. Android inference и авиарежим pending. Отчёт о повторных тестах модели см. TEST_REPORT.md.

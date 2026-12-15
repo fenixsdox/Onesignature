@@ -1,0 +1,27 @@
+{
+  "id": "CN",
+  "name": "Китай",
+  "role": "Председатель",
+  "legislative_support": 0.8,
+  "judicial_review_weight": 0.25,
+  "term_years": 5,
+  "profile_note": "Вымышленная балансировка, не оценка реальных институтов; срок условный игровой цикл, не юридическое правило.",
+  "currency": "CNY",
+  "initial_metrics": {
+    "approval": 60,
+    "stability": 70,
+    "freedom": 65,
+    "gdp_index": 100,
+    "treasury": 100,
+    "debt": 50,
+    "inflation": 5,
+    "unemployment": 5,
+    "living": 65,
+    "health": 65,
+    "education": 65,
+    "security": 65,
+    "population_index": 100,
+    "tax_rate": 20,
+    "spending": 20
+  }
+}

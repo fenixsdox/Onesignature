@@ -1,0 +1,28 @@
+{
+  "statuses": [
+    "draft",
+    "pending",
+    "passed",
+    "partial",
+    "rejected",
+    "suspended",
+    "repealed"
+  ],
+  "vote": {
+    "delay_days": 3,
+    "threshold": 0.5,
+    "support_formula": "clamp(base_support + (approval-50)/200 - controversy*0.25,0,1)"
+  },
+  "court": {
+    "delay_days": 5,
+    "review_formula": "clamp(review_weight * conflict_score,0,1)"
+  },
+  "endings": [
+    "term_loss",
+    "resignation",
+    "removal",
+    "revolution"
+  ],
+  "revolution_condition": "stability < 15 for 30 consecutive days; seeded event, not guaranteed",
+  "notes": "All numbers are proposed game balance. Country-specific procedures must be explicit, not identical labels."
+}

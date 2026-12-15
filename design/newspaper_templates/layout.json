@@ -1,0 +1,17 @@
+{
+  "fields": [
+    "outlet",
+    "issue",
+    "date",
+    "headline",
+    "illustration_id",
+    "body_left",
+    "body_right"
+  ],
+  "palette": [
+    "#ffffff",
+    "#111111",
+    "#777777"
+  ],
+  "layout": "masthead, rule, headline, image, columns, footer"
+}

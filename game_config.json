@@ -1,0 +1,45 @@
+{
+  "title": "One Signature",
+  "locale": "ru",
+  "platform": "android-arm64",
+  "engine": "Godot 4",
+  "model": "Qwen3-0.6B-Q4_K_M.gguf",
+  "offline": true,
+  "orientation": "landscape",
+  "countries": [
+    "RU",
+    "CN",
+    "US",
+    "DE"
+  ],
+  "future_country_target": 20,
+  "new_game_fields": [
+    "country",
+    "leader_name"
+  ],
+  "mode": "realism",
+  "sandbox": false,
+  "day_seconds": 120,
+  "speeds": [
+    0,
+    1,
+    2,
+    5,
+    10
+  ],
+  "pause_during_ai": true,
+  "lighting": "static",
+  "camera": "seated_touch",
+  "hands": "interaction_only",
+  "media": [
+    "truth",
+    "whats",
+    "herter"
+  ],
+  "herter_read_only": true,
+  "war": "text_only",
+  "world_ui": "country_list",
+  "characters": "procedural_no_biography",
+  "laws": "decree_list",
+  "monetization": "deferred"
+}

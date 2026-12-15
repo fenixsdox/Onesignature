@@ -1,0 +1,2 @@
+# Proposed targets (not measurements)
+30 FPS sustained baseline; 60 optional. Frame time p95 <= 40ms outside inference. Model inference target <= 30s for typical decree, timeout 60s; measure tokens/s, first-token latency, RSS/PSS and temperature. Target total app PSS <= 2.5GB, avoid OS kills; benchmark on POCO X7 Pro 8GB. 30 min session, 20 decrees, compare 2/4/6 threads and context 1024/2048. Reduce output/context/threads or graphics if thermal throttling; never silently replace model. Report actual results and failures.

@@ -1,0 +1,23 @@
+{
+  "record_fields": [
+    "id",
+    "raw_text",
+    "actions",
+    "created_day",
+    "status",
+    "reason",
+    "effects",
+    "repeals_id"
+  ],
+  "rules": {
+    "ban_media": "review required; disable new publication on effective date",
+    "restore_media": "enable publication, retain archive",
+    "ban_author": "require existing author ID and scope; block new posts in scope",
+    "restore_author": "remove matching restriction",
+    "repeal": "reference decree ID; reverse ongoing modifiers, not past events",
+    "custom": "map to bounded declarative effects or request clarification; no executable code",
+    "tax": "validate percent and target; adjust tax_rate within bounds",
+    "spending": "validate budget unit; adjust annual spending",
+    "war": "text event and aggregate effects only"
+  }
+}

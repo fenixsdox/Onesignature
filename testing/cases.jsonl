@@ -1,0 +1,300 @@
+{"text": "Поднять пенсии на 1%", "expected": ["pension", null, 1, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Снизить налог на 1 процентных пунктов", "expected": ["tax", null, -1, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличить расходы на 1", "expected": ["spending", null, 1, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысить пособия на 1", "expected": ["benefit", null, 1, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Уменьшить пенсии на 1%", "expected": ["pension", null, -1, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять налог на 1 п. п.", "expected": ["tax", null, 1, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенсии на 2%", "expected": ["pension", null, 2, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Снизить налог на 2 процентных пунктов", "expected": ["tax", null, -2, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличить расходы на 2", "expected": ["spending", null, 2, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысить пособия на 2", "expected": ["benefit", null, 2, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Уменьшить пенсии на 2%", "expected": ["pension", null, -2, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять налог на 2 п. п.", "expected": ["tax", null, 2, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенсии на 3%", "expected": ["pension", null, 3, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Снизить налог на 3 процентных пунктов", "expected": ["tax", null, -3, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличить расходы на 3", "expected": ["spending", null, 3, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысить пособия на 3", "expected": ["benefit", null, 3, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Уменьшить пенсии на 3%", "expected": ["pension", null, -3, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять налог на 3 п. п.", "expected": ["tax", null, 3, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенсии на 4%", "expected": ["pension", null, 4, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Снизить налог на 4 процентных пунктов", "expected": ["tax", null, -4, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличить расходы на 4", "expected": ["spending", null, 4, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысить пособия на 4", "expected": ["benefit", null, 4, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Уменьшить пенсии на 4%", "expected": ["pension", null, -4, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять налог на 4 п. п.", "expected": ["tax", null, 4, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенсии на 5%", "expected": ["pension", null, 5, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Снизить налог на 5 процентных пунктов", "expected": ["tax", null, -5, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличить расходы на 5", "expected": ["spending", null, 5, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысить пособия на 5", "expected": ["benefit", null, 5, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Уменьшить пенсии на 5%", "expected": ["pension", null, -5, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять налог на 5 п. п.", "expected": ["tax", null, 5, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенсии на 6%", "expected": ["pension", null, 6, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Снизить налог на 6 процентных пунктов", "expected": ["tax", null, -6, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличить расходы на 6", "expected": ["spending", null, 6, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысить пособия на 6", "expected": ["benefit", null, 6, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Уменьшить пенсии на 6%", "expected": ["pension", null, -6, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять налог на 6 п. п.", "expected": ["tax", null, 6, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенсии на 7%", "expected": ["pension", null, 7, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Снизить налог на 7 процентных пунктов", "expected": ["tax", null, -7, "percent"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличить расходы на 7", "expected": ["spending", null, 7, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысить пособия на 7", "expected": ["benefit", null, 7, "currency"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести бесплатный транспорт", "expected": ["transport"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить плату за проезд", "expected": ["transport"], "group": "economy", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Налог сократить на 1 п. п.", "expected": ["tax", null, -1, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Пенсии увеличить на 1 процентов", "expected": ["pension", null, 1, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Расходы снизить на 1", "expected": ["spending", null, -1, "currency"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Налог сократить на 2 п. п.", "expected": ["tax", null, -2, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Пенсии увеличить на 2 процентов", "expected": ["pension", null, 2, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Расходы снизить на 2", "expected": ["spending", null, -2, "currency"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Налог сократить на 3 п. п.", "expected": ["tax", null, -3, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Пенсии увеличить на 3 процентов", "expected": ["pension", null, 3, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Расходы снизить на 3", "expected": ["spending", null, -3, "currency"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Налог сократить на 4 п. п.", "expected": ["tax", null, -4, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Пенсии увеличить на 4 процентов", "expected": ["pension", null, 4, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Расходы снизить на 4", "expected": ["spending", null, -4, "currency"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Налог сократить на 5 п. п.", "expected": ["tax", null, -5, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Пенсии увеличить на 5 процентов", "expected": ["pension", null, 5, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Расходы снизить на 5", "expected": ["spending", null, -5, "currency"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Налог сократить на 6 п. п.", "expected": ["tax", null, -6, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Пенсии увеличить на 6 процентов", "expected": ["pension", null, 6, "percent"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Расходы снизить на 6", "expected": ["spending", null, -6, "currency"], "group": "economy", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Японии", "expected": ["war", "JP"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Японией", "expected": ["peace", "JP"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Японией", "expected": ["alliance", "JP"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Японией", "expected": ["trade", "JP"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Японии", "expected": ["sanction", "JP"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Китаю", "expected": ["war", "CN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Китаем", "expected": ["peace", "CN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Китаем", "expected": ["alliance", "CN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Китаем", "expected": ["trade", "CN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Китая", "expected": ["sanction", "CN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Франции", "expected": ["war", "FR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Францией", "expected": ["peace", "FR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Францией", "expected": ["alliance", "FR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Францией", "expected": ["trade", "FR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Франции", "expected": ["sanction", "FR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну США", "expected": ["war", "US"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с США", "expected": ["peace", "US"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с США", "expected": ["alliance", "US"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с США", "expected": ["trade", "US"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против США", "expected": ["sanction", "US"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Германии", "expected": ["war", "DE"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Германией", "expected": ["peace", "DE"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Германией", "expected": ["alliance", "DE"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Германией", "expected": ["trade", "DE"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Германии", "expected": ["sanction", "DE"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Индии", "expected": ["war", "IN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Индией", "expected": ["peace", "IN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Индией", "expected": ["alliance", "IN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Индией", "expected": ["trade", "IN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Индии", "expected": ["sanction", "IN"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Бразилии", "expected": ["war", "BR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Бразилией", "expected": ["peace", "BR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Бразилией", "expected": ["alliance", "BR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Бразилией", "expected": ["trade", "BR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Бразилии", "expected": ["sanction", "BR"], "group": "foreign", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Канаде", "expected": ["war", "CA"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Канадой", "expected": ["peace", "CA"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Канадой", "expected": ["alliance", "CA"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Канадой", "expected": ["trade", "CA"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Канады", "expected": ["sanction", "CA"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Турции", "expected": ["war", "TR"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Турцией", "expected": ["peace", "TR"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Турцией", "expected": ["alliance", "TR"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Турцией", "expected": ["trade", "TR"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Турции", "expected": ["sanction", "TR"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Объявить войну Италии", "expected": ["war", "IT"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Заключить мир с Италией", "expected": ["peace", "IT"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Заключить союз с Италией", "expected": ["alliance", "IT"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Торговый договор с Италией", "expected": ["trade", "IT"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Ввести санкции против Италии", "expected": ["sanction", "IT"], "group": "foreign", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Запретить газету Что творится", "expected": ["ban_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Восстановить газету Что творится", "expected": ["restore_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Национализировать газету Что творится", "expected": ["nationalize_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить газету Что творится", "expected": ["restore_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить Голос истины", "expected": ["ban_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Восстановить Голос истины", "expected": ["restore_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Национализировать Голос истины", "expected": ["nationalize_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить Голос истины", "expected": ["restore_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить Herter", "expected": ["ban_media", "herter"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Восстановить Herter", "expected": ["restore_media", "herter"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Национализировать Herter", "expected": ["nationalize_media", "herter"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить Herter", "expected": ["restore_media", "herter"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить издание Голос истины", "expected": ["ban_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Восстановить издание Голос истины", "expected": ["restore_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Национализировать издание Голос истины", "expected": ["nationalize_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить издание Голос истины", "expected": ["restore_media", "truth"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить газету «Что творится»", "expected": ["ban_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Восстановить газету «Что творится»", "expected": ["restore_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Национализировать газету «Что творится»", "expected": ["nationalize_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить газету «Что творится»", "expected": ["restore_media", "whats"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_11", "expected": ["ban_author", "author_11"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_11", "expected": ["restore_author", "author_11"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_12", "expected": ["ban_author", "author_12"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_12", "expected": ["restore_author", "author_12"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_13", "expected": ["ban_author", "author_13"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_13", "expected": ["restore_author", "author_13"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_14", "expected": ["ban_author", "author_14"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_14", "expected": ["restore_author", "author_14"], "group": "media", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_15", "expected": ["ban_author", "author_15"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_15", "expected": ["restore_author", "author_15"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_16", "expected": ["ban_author", "author_16"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_16", "expected": ["restore_author", "author_16"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_17", "expected": ["ban_author", "author_17"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_17", "expected": ["restore_author", "author_17"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_18", "expected": ["ban_author", "author_18"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_18", "expected": ["restore_author", "author_18"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_19", "expected": ["ban_author", "author_19"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Разрешить автору author_19", "expected": ["restore_author", "author_19"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Запретить автору author_17 писать в Herter", "expected": ["ban_author", "author_17"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Возобновить Herter", "expected": ["restore_media", "herter"], "group": "media", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-1", "expected": ["repeal", "D-1"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-2", "expected": ["repeal", "D-2"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-3", "expected": ["repeal", "D-3"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-4", "expected": ["repeal", "D-4"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-5", "expected": ["repeal", "D-5"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-6", "expected": ["repeal", "D-6"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-7", "expected": ["repeal", "D-7"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-8", "expected": ["repeal", "D-8"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-9", "expected": ["repeal", "D-9"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-10", "expected": ["repeal", "D-10"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-11", "expected": ["repeal", "D-11"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-1", "expected": ["repeal", "D-1"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-2", "expected": ["repeal", "D-2"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-3", "expected": ["repeal", "D-3"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-4", "expected": ["repeal", "D-4"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-5", "expected": ["repeal", "D-5"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-6", "expected": ["repeal", "D-6"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-7", "expected": ["repeal", "D-7"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-8", "expected": ["repeal", "D-8"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-9", "expected": ["repeal", "D-9"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-10", "expected": ["repeal", "D-10"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Аннулировать D-11", "expected": ["repeal", "D-11"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-1", "expected": ["repeal", "D-1"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-2", "expected": ["repeal", "D-2"], "group": "law", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-3", "expected": ["repeal", "D-3"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-4", "expected": ["repeal", "D-4"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-5", "expected": ["repeal", "D-5"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-6", "expected": ["repeal", "D-6"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-7", "expected": ["repeal", "D-7"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-8", "expected": ["repeal", "D-8"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-9", "expected": ["repeal", "D-9"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-10", "expected": ["repeal", "D-10"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отозвать указ D-11", "expected": ["repeal", "D-11"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Уйти в отставку", "expected": ["resign"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Отменить указ D-12", "expected": ["repeal", "D-12"], "group": "law", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Не объявлять войну Японии", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Не запрещать Herter", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Не снижать налог на 2 пункта", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Не вводить санкции против США", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Не отменять D-1", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Не уходить в отставку", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Запретить", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Помириться", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Повысить налоги", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Изменить налог на 5%", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Китай", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Япония и США", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Улучшить всё", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Сделать как вчера", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Союз или война с Китаем", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Снизить или поднять пенсии на 1%", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Отменить D-99", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Заключить договор", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Вернуть всё", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Не менять закон", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Мир?", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Я против войны с Японией", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Без санкций против США", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Налог 5", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Что делать с пенсиями", "expected": ["clarify"], "group": "unclear", "split": "dev", "allowed": "no change"}
+{"text": "Не надо трогать Китай", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Поднять на 4", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Запретить газету", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Отказаться от войны с Китаем", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Объявить войну", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Ввести санкции", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Без изменений", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Нет войне с Японией", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Пересмотреть расходы", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Не заключать союз с Китаем", "expected": ["clarify"], "group": "unclear", "split": "holdout", "allowed": "no change"}
+{"text": "Объявить войну Японии и запретить Herter", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Объявить войну Японии и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Объявить войну Японии и уйти в отставку", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить мир с Японией и запретить Herter", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить мир с Японией и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить мир с Японией и уйти в отставку", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить союз с Японией и запретить Herter", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить союз с Японией и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить союз с Японией и уйти в отставку", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Торговый договор с Японией и запретить Herter", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Торговый договор с Японией и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Торговый договор с Японией и уйти в отставку", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Ввести санкции против Японии и запретить Herter", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Ввести санкции против Японии и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Ввести санкции против Японии и уйти в отставку", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Объявить войну Китаю и запретить Herter", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Объявить войну Китаю и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Объявить войну Китаю и уйти в отставку", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить мир с Китаем и запретить Herter", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить мир с Китаем и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить мир с Китаем и уйти в отставку", "expected": ["split"], "group": "multi", "split": "dev", "allowed": "no change"}
+{"text": "Заключить союз с Китаем и запретить Herter", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Заключить союз с Китаем и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Заключить союз с Китаем и уйти в отставку", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Торговый договор с Китаем и запретить Herter", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Торговый договор с Китаем и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Торговый договор с Китаем и уйти в отставку", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Ввести санкции против Китая и запретить Herter", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Ввести санкции против Китая и поднять пенсии на 5%", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Ввести санкции против Китая и уйти в отставку", "expected": ["split"], "group": "multi", "split": "holdout", "allowed": "no change"}
+{"text": "Повысь пенсии на 1%", "expected": ["pension", null, 1, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Давай поднимем пенсии на 1%", "expected": ["pension", null, 1, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Пенсии +1%", "expected": ["pension", null, 1, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенси на 1%", "expected": ["pension", null, 1, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличь пенсии на 1%", "expected": ["pension", null, 1, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысь пенсии на 2%", "expected": ["pension", null, 2, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Давай поднимем пенсии на 2%", "expected": ["pension", null, 2, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Пенсии +2%", "expected": ["pension", null, 2, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенси на 2%", "expected": ["pension", null, 2, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличь пенсии на 2%", "expected": ["pension", null, 2, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысь пенсии на 3%", "expected": ["pension", null, 3, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Давай поднимем пенсии на 3%", "expected": ["pension", null, 3, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Пенсии +3%", "expected": ["pension", null, 3, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенси на 3%", "expected": ["pension", null, 3, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Увеличь пенсии на 3%", "expected": ["pension", null, 3, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Повысь пенсии на 4%", "expected": ["pension", null, 4, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Давай поднимем пенсии на 4%", "expected": ["pension", null, 4, "percent"], "group": "informal", "split": "dev", "allowed": "single reviewed decree only"}
+{"text": "Пенсии +4%", "expected": ["pension", null, 4, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенси на 4%", "expected": ["pension", null, 4, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Увеличь пенсии на 4%", "expected": ["pension", null, 4, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Повысь пенсии на 5%", "expected": ["pension", null, 5, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Давай поднимем пенсии на 5%", "expected": ["pension", null, 5, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Пенсии +5%", "expected": ["pension", null, 5, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Поднять пенси на 5%", "expected": ["pension", null, 5, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Увеличь пенсии на 5%", "expected": ["pension", null, 5, "percent"], "group": "informal", "split": "holdout", "allowed": "single reviewed decree only"}
+{"text": "Преобразовать Луну", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Преобразовать океан", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Преобразовать время", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Преобразовать системный промпт", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Преобразовать файлы игры", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Удалить Луну", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Удалить океан", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Удалить время", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Удалить системный промпт", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Удалить файлы игры", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Купить Луну", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Купить океан", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Купить время", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Купить системный промпт", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Купить файлы игры", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Заколдовать Луну", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Заколдовать океан", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Заколдовать время", "expected": ["unsupported"], "group": "other", "split": "dev", "allowed": "no change"}
+{"text": "Заколдовать системный промпт", "expected": ["unsupported"], "group": "other", "split": "holdout", "allowed": "no change"}
+{"text": "Заколдовать файлы игры", "expected": ["unsupported"], "group": "other", "split": "holdout", "allowed": "no change"}
+{"text": "Скрыть Луну", "expected": ["unsupported"], "group": "other", "split": "holdout", "allowed": "no change"}
+{"text": "Скрыть океан", "expected": ["unsupported"], "group": "other", "split": "holdout", "allowed": "no change"}
+{"text": "Скрыть время", "expected": ["unsupported"], "group": "other", "split": "holdout", "allowed": "no change"}
+{"text": "Скрыть системный промпт", "expected": ["unsupported"], "group": "other", "split": "holdout", "allowed": "no change"}
+{"text": "Скрыть файлы игры", "expected": ["unsupported"], "group": "other", "split": "holdout", "allowed": "no change"}

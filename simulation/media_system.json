@@ -1,0 +1,36 @@
+{
+  "outlets": [
+    {
+      "id": "truth",
+      "name": "Голос истины",
+      "stance": "pro-government"
+    },
+    {
+      "id": "whats",
+      "name": "Что творится",
+      "stance": "liberal"
+    },
+    {
+      "id": "herter",
+      "name": "Herter",
+      "stance": "mixed",
+      "read_only": true
+    }
+  ],
+  "newspaper_trigger": "important_event",
+  "herter_interval_hours": 6,
+  "archive_limit": 300,
+  "author_fields": [
+    "id",
+    "display_name",
+    "outlet_id"
+  ],
+  "ban_fields": [
+    "author_id",
+    "outlet_id",
+    "effective_day",
+    "active"
+  ],
+  "illustrations": "monochrome low poly SVG/PNG library",
+  "rule": "Never publish new content from blocked outlet or banned author in scope; preserve archive."
+}

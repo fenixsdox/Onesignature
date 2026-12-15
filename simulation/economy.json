@@ -1,0 +1,71 @@
+{
+  "units": "synthetic game units; not real statistics",
+  "initial": {
+    "approval": 60,
+    "stability": 70,
+    "freedom": 65,
+    "gdp_index": 100,
+    "treasury": 100,
+    "debt": 50,
+    "inflation": 5,
+    "unemployment": 5,
+    "living": 65,
+    "health": 65,
+    "education": 65,
+    "security": 65,
+    "population_index": 100,
+    "tax_rate": 20,
+    "spending": 20
+  },
+  "bounds": {
+    "approval": [
+      0,
+      100
+    ],
+    "stability": [
+      0,
+      100
+    ],
+    "freedom": [
+      0,
+      100
+    ],
+    "living": [
+      0,
+      100
+    ],
+    "health": [
+      0,
+      100
+    ],
+    "education": [
+      0,
+      100
+    ],
+    "security": [
+      0,
+      100
+    ],
+    "unemployment": [
+      0,
+      100
+    ],
+    "tax_rate": [
+      0,
+      100
+    ]
+  },
+  "daily_rules": {
+    "revenue": "gdp_index * tax_rate / 100 / 365",
+    "expense": "spending / 365",
+    "treasury": "treasury + revenue - expense; if negative transfer shortfall to debt",
+    "gdp_index": "max(1,gdp_index*(1+annual_growth/365))",
+    "annual_growth": "clamp(0.02 + (stability-70)*0.0005 - max(0,inflation-5)*0.002,-0.15,0.12)"
+  },
+  "effect_limits": {
+    "approval_per_event": 8,
+    "stability_per_event": 5,
+    "freedom_per_event": 10
+  },
+  "notes": "Proposed balancing defaults; tune via seeded tests. Use annual rates consistently. Tax changes percentage points only if explicit; ambiguous units clarify."
+}

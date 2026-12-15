@@ -1,0 +1,97 @@
+{
+  "downloads": [
+    {
+      "id": "qwen",
+      "path": "Qwen3-0.6B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/50968a4468ef4233ed78cd7c3de230dd1d61a56b/Qwen3-0.6B-Q4_K_M.gguf",
+      "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "jdk",
+      "path": "jdk.tgz",
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "sha256": "0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4",
+      "license": "GPL-2.0 WITH Classpath-exception-2.0"
+    },
+    {
+      "id": "templates",
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.7.2-stable/Godot_v4.7.2-stable_export_templates.tpz",
+      "sha256": "f298490b8d44d934be425a5a65a51bf15f422428b229a06a6e11d9ffea248011",
+      "path": "templates.tpz",
+      "version": "4.7.2-stable",
+      "license": "MIT"
+    },
+    {
+      "id": "platforms;android-36",
+      "url": "https://dl.google.com/android/repository/platform-36_r02.zip",
+      "path": "platform-36_r02.zip",
+      "sha256": "37607369a28c5b640b3a7998868d45898ebcb777565a0e85f9acf36f29631d2e",
+      "license": "android-sdk-license"
+    },
+    {
+      "id": "ndk;29.0.14206865",
+      "url": "https://dl.google.com/android/repository/android-ndk-r29-linux.zip",
+      "path": "android-ndk-r29-linux.zip",
+      "sha256": "4abbbcdc842f3d4879206e9695d52709603e52dd68d3c1fff04b3b5e7a308ecf",
+      "license": "android-sdk-license"
+    },
+    {
+      "id": "build-tools;36.1.0",
+      "url": "https://dl.google.com/android/repository/build-tools_r36.1_linux.zip",
+      "path": "build-tools_r36.1_linux.zip",
+      "sha256": "a7b5889e4a79fcf3b0976bef40d401f4240fb1eed891d9d91169da1111e11d78",
+      "license": "android-sdk-license"
+    },
+    {
+      "id": "cmdline-tools;19.0",
+      "url": "https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip",
+      "path": "commandlinetools-linux-13114758_latest.zip",
+      "sha256": "7ec965280a073311c339e571cd5de778b9975026cfcbe79f2b1cdcb1e15317ee",
+      "license": "android-sdk-license"
+    },
+    {
+      "id": "platform-tools",
+      "url": "https://dl.google.com/android/repository/platform-tools_r37.0.3-linux.zip",
+      "path": "platform-tools_r37.0.3-linux.zip",
+      "sha256": "214548146cadb2ca3508143d8a1d4be4c59de5bb837253e3ede89ed74cf450d1",
+      "license": "android-sdk-license"
+    },
+    {
+      "id": "llama.cpp",
+      "path": "ggml-org.tgz",
+      "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "tag": "v1.1.1",
+      "url": "https://github.com/ggml-org/llama.cpp/archive/v1.1.1.tar.gz",
+      "license": "MIT",
+      "sha256": "fc070bab744397dba8bff7caf1b14346ff6305418da6a456ac5b74e293e4ed7b"
+    },
+    {
+      "id": "gdUnit4",
+      "path": "godot-gdunit-labs.tgz",
+      "commit": "f2e4f8679ebd28e27ef523a4fb7b09e8337bfce9",
+      "tag": "v6.2.3",
+      "url": "https://github.com/godot-gdunit-labs/gdUnit4/archive/v6.2.3.tar.gz",
+      "license": "MIT",
+      "sha256": "42dc61721b1b6bc40dac0ff34a71d2b0811ca92109add0b923ad01f96f04abf8"
+    }
+  ],
+  "reference": {
+    "plugin": "089491f255d37d3d0d06bcaea588c4f980ea8327",
+    "license": "MIT",
+    "url": "https://github.com/m4gr3d/Godot-Android-Plugin-Template"
+  },
+  "host": {
+    "godot": "4.7.2.stable.official.ed1daf0bf",
+    "license": "MIT",
+    "sha256": "8d106cbe6144c2dc7e881d61d2429c1a8a76e6b22ef48bd5e48dcf934953f71e",
+    "path": "/usr/local/bin/godot",
+    "cmake": "3.31.6",
+    "ninja": "1.11.1.4",
+    "gradle": "8.11.1",
+    "agp": "8.6.1",
+    "kotlin": "2.1.21",
+    "url": "https://github.com/godotengine/godot-builds/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip",
+    "zip_sha256": "cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4"
+  }
+}

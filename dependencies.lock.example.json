@@ -1,0 +1,17 @@
+{
+  "downloads": [
+    {
+      "id": "qwen",
+      "url": "https://huggingface.co/tensorblock/Qwen_Qwen3-0.6B-GGUF/resolve/<verified_commit>/Qwen3-0.6B-Q4_K_M.gguf",
+      "sha256": "<verified_sha256>",
+      "path": "models/Qwen3-0.6B-Q4_K_M.gguf"
+    }
+  ],
+  "repositories": [
+    {
+      "id": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp.git",
+      "commit": "<40_hex_commit>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+extends RefCounted
+const ROOT="user://saves/"
+static func read_slot(slot:String)->Dictionary:
+ for ext in [".json",".json.bak"]:
+  var path=ROOT+slot+ext
+  if not FileAccess.file_exists(path): continue
+  var data=JSON.parse_string(FileAccess.get_file_as_string(path))
+  if typeof(data)!=TYPE_DICTIONARY or typeof(data.get("body"))!=TYPE_STRING: continue
+  if data.body.sha256_text()!=data.get("hash"): continue
+  var s=bytes_to_var(Marshalls.base64_to_raw(data.body)) if data.get("binary",false) else JSON.parse_string(data.body)
+  if typeof(s)!=TYPE_DICTIONARY or s.get("schema_version")!=1: continue
+  if not s.get("country") in ["RU","CN","US","DE"]: continue
+  var ok=true
+  for k in ["metrics","diplomacy","media","institutions","authors","author_bans","outlets"]:
+   if typeof(s.get(k))!=TYPE_DICTIONARY: ok=false
+  for k in ["decrees","history","pending_events"]:
+   if typeof(s.get(k))!=TYPE_ARRAY: ok=false
+  for k in ["clock","day","revision","speed","rng_state","leader","seed","end"]:
+   if not s.has(k): ok=false
+  if ok:return s
+ return {}
+
+static func save(slot:String,s:Dictionary)->bool:
+ var dir=ProjectSettings.globalize_path(ROOT)
+ DirAccess.make_dir_recursive_absolute(dir)
+ var path=dir.path_join(slot+".json")
+ var f=FileAccess.open(path+".tmp",FileAccess.WRITE)
+ if not f:return false
+ var body=Marshalls.raw_to_base64(var_to_bytes(s))
+ f.store_string(JSON.stringify({"binary":true,"body":body,"hash":body.sha256_text()}))
+ f.flush()
+ var ok=f.get_error()==OK
+ f.close()
+ if not ok:return false
+ if FileAccess.file_exists(path):
+  var old=JSON.parse_string(FileAccess.get_file_as_string(path))
+  if old is Dictionary and old.get("body") is String and old.body.sha256_text()==old.get("hash"):
+   if DirAccess.rename_absolute(path,path+".bak")!=OK:return false
+ return DirAccess.rename_absolute(path+".tmp",path)==OK

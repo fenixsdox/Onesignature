@@ -1,0 +1,130 @@
+[
+  {
+    "id": "godot",
+    "url": "https://github.com/godotengine/godot-builds",
+    "priority": "required",
+    "purpose": "editor + matching templates",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "android-sdk",
+    "url": "https://developer.android.com/studio",
+    "priority": "required",
+    "purpose": "SDK/NDK/CMake/adb",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "priority": "required",
+    "purpose": "runtime and llama.android reference",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "qwen",
+    "url": "https://huggingface.co/tensorblock/Qwen_Qwen3-0.6B-GGUF",
+    "priority": "required",
+    "purpose": "Qwen3-0.6B-Q4_K_M.gguf; verify upstream license",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "android-plugin",
+    "url": "https://github.com/m4gr3d/Godot-Android-Plugin-Template",
+    "priority": "required-default",
+    "purpose": "one bridge only",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "gdunit4",
+    "url": "https://github.com/godot-gdunit-labs/gdUnit4",
+    "priority": "required-dev",
+    "purpose": "tests",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "godot-cpp",
+    "url": "https://github.com/godotengine/godot-cpp",
+    "priority": "alternative",
+    "purpose": "only GDExtension route",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "mcp",
+    "url": "https://github.com/OREBRON/godot-mcp",
+    "priority": "optional-dev",
+    "purpose": "audit before install",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "camera",
+    "url": "https://github.com/ramokz/phantom-camera",
+    "priority": "optional",
+    "purpose": "prefer native Tween",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "kenney",
+    "url": "https://kenney.nl/assets/furniture-kit",
+    "priority": "asset-source",
+    "purpose": "selected furniture",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "quaternius",
+    "url": "https://quaternius.com/packs/ultimatefurniture.html",
+    "priority": "asset-source",
+    "purpose": "selected furniture",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "poly-pizza",
+    "url": "https://poly.pizza/",
+    "priority": "asset-source",
+    "purpose": "per asset license",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "lucide",
+    "url": "https://github.com/lucide-icons/lucide",
+    "priority": "asset-source",
+    "purpose": "selected icons",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "fonts",
+    "url": "https://github.com/google/fonts",
+    "priority": "asset-source",
+    "purpose": "Inter, PT Serif, Caveat, Cinzel; verify glyphs",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "polyhaven",
+    "url": "https://polyhaven.com/",
+    "priority": "asset-source",
+    "purpose": "selected materials",
+    "version": null,
+    "license_verified": false
+  },
+  {
+    "id": "ambientcg",
+    "url": "https://ambientcg.com/",
+    "priority": "asset-source",
+    "purpose": "selected materials",
+    "version": null,
+    "license_verified": false
+  }
+]
