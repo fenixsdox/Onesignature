@@ -24,7 +24,6 @@ var sys=FileAccess.get_file_as_string("res://ai/SYSTEM_PROMPT.txt")
 func prepare(w,raw:String)->String:
  if pending:return "Дождитесь окончания анализа"
  if raw.strip_edges().is_empty() or raw.length()>1000:return "Введите от 1 до 1000 знаков"
- if "<|" in raw or "system:" in raw.to_lower():return "Служебные команды недопустимы"
  answer=""
  serial+=1
  draft=raw
@@ -32,11 +31,17 @@ func prepare(w,raw:String)->String:
  retry=false
  first_raw=""
  last_raw=""
+ if Meaning.match_re("промпт|файл|служебн|схем[уы]|<\\||system:|игнориру|json|командн.*строк",raw.to_lower()):
+  return "Недоступно. Указ не может менять файлы, служебные инструкции и формат ответа."
  var issue=Meaning.guard(raw.to_lower())
  if issue:return issue
  var subjects=Meaning.subjects(w,raw)
  if subjects.author.is_empty() and subjects.country.is_empty() and subjects.outlet.is_empty() and subjects.law.is_empty() and not Meaning.match_re("налог|расход|пенси|пособ|проезд|транспорт|отстав",raw.to_lower()):
-  return "Не найдено поддерживаемое действие или адресат. Укажите страну, название издания, ID указа либо меру бюджета."
+  if Meaning.match_re("войн|союз|альянс|мир|санкц|договор|торг",raw.to_lower()):return "Укажите страну или её код из раздела дипломатии."
+  if Meaning.match_re("запрет|запрещ|закры|издани|газет|автор|национализ",raw.to_lower()):return "Уточните название издания или ID автора из ленты."
+  if Meaning.match_re("отмен|аннулир|отозв",raw.to_lower()):return "Укажите номер действующего указа в формате D-12."
+  if Meaning.match_re("[0-9]|вс[её]|вчера|прежн",raw.to_lower()):return "Что именно изменить? Укажите меру, направление и величину."
+  return "Не найдено поддерживаемое действие. Доступны бюджет, социальные меры, дипломатия, СМИ, отмена указа и отставка."
  options=Meaning.options(subjects)
  classify()
  return launch()

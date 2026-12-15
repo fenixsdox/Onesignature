@@ -5,7 +5,7 @@ const GOLD="c69c56"
 const PAPER="f2e8d2"
 var camera=Camera3D.new()
 var points={}
-var hand=Node3D.new()
+var hand:Node3D
 var tween:Tween
 var sensitivity=1.0
 var drags={}

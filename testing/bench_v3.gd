@@ -11,7 +11,7 @@ func run():
  var order=OS.get_cmdline_user_args()[0]
  var file=FileAccess.open("res://qa/final-"+order+".jsonl",FileAccess.WRITE)
  var c=0
- for line in FileAccess.get_file_as_string("res://testing/cases.jsonl").split("\n",false):
+ for line in FileAccess.get_file_as_string("res://testing/challenge.jsonl" if order=="challenge" else "res://testing/cases.jsonl").split("\n",false):
   var row=JSON.parse_string(line)
   if row.split!=order:continue
   if c==0:
@@ -37,9 +37,12 @@ func run():
    row.commit=w.commit(row.text,ai.answer,ai.revision)
    row.changed=w.s.revision!=base.revision
    row.revision_delta=w.s.revision-base.revision
-  elif "Не найдено поддерживаемое" in msg:row.actual=["unsupported"]
+  elif "Не найдено поддерживаемое" in msg or msg.begins_with("Недоступно."):row.actual=["unsupported"]
   elif "Разделите" in msg:row.actual=["split"]
   row.exact=row.actual==row.expected
+  row.state_same=w.s==base
+  row.single_transaction=w.s.decrees.size()==base.decrees.size()+1 and w.s.revision==base.revision+1
+  if row.changed!=row.single_transaction or (not row.changed and not row.state_same):printerr("STATE MISMATCH ",row.text)
   file.store_line(JSON.stringify(row))
   file.flush()
   c+=1

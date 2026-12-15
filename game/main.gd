@@ -82,7 +82,7 @@ func apply_settings():
  room.reduced=prefs.reduced
  room.light.shadow_enabled=prefs.quality
  get_viewport().scaling_3d_scale=1.0 if prefs.quality else 0.75
- if prefs.sound and DisplayServer.get_name()!="headless":
+ if prefs.sound and DisplayServer.get_name()!="headless" and not "Dummy" in OS.get_cmdline_args():
   if not ambient.playing:ambient.play()
  else:ambient.stop()
  for k in prefs:cfg.set_value("game",k,prefs[k])
@@ -250,7 +250,7 @@ func menu():
  button(h,"Настройки",settings)
  h=row(cell)
  button(h,"Об игре",about)
- button(h,"Выход",func():get_tree().quit())
+ button(h,"Выход",exit_game)
  if not data.is_empty():text(cell,"%s   /   %s   ·   День %d"%[World.NAMES[data.country],data.leader.left(20),data.day],16,GOLD)
 func new_game():
  screen("new","Вступление в должность",menu)
@@ -399,9 +399,8 @@ func guide():
  var names={"decree":"Указ","pen":"Перо","monitor":"Монитор","folder":"Доклады","telephone":"Связь","smartphone":"Herter","globe":"Дипломатия","newspaper":"Газеты","lamp":"Настройки"}
  for k in names:
   var card=button(tiles,names[k],func():hud();room.focus(k))
-  var icon={"smartphone":"mobile","globe":"globe","lamp":"lamp"}.get(k,k)
-  if icon=="mobile":icon="telephone"
-  card.icon=load(DIR+"press_"+icon+".png")
+  var icon=k
+  card.icon=load(DIR+"users.svg") if k=="smartphone" else load(DIR+"press_"+icon+".png")
   card.expand_icon=true
   card.add_theme_constant_override("icon_max_width",96)
   card.custom_minimum_size.y=103
@@ -685,6 +684,11 @@ func _process(delta:float):
   w.advance(minf(delta,0.25)*w.s.speed*120.0/config.day_seconds)
   if w.s.end!="":ending()
   else:update_clock()
+func exit_game():
+ ambient.stop()
+ effects.stop()
+ await get_tree().create_timer(0.18).timeout
+ get_tree().quit()
 func _exit_tree():
  ai.cancel()
  effects.stop()

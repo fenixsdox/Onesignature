@@ -92,7 +92,7 @@ func run():
  game.w.finish("Смена руководства")
  game.ending()
  await snap("end")
- print("Host frame samples ", game.frame_times.size()," median-like mean ms ",game.frame_times.reduce(func(a,b):return a+b,0.0)/maxi(1,game.frame_times.size()))
+ print("Host frame samples ", game.frame_times.size()," mean ms ",game.frame_times.reduce(func(a,b):return a+b,0.0)/maxi(1,game.frame_times.size()))
  game.queue_free()
  for i in 5:await process_frame
  quit()
