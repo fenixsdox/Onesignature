@@ -1,0 +1,5 @@
+A input 212 tokens 29 TTFT_seconds 2.27548 compute_s 4.33339 t/s 13.61 wall_s + raw 5.43463	{"meaning":"Открыть вечерние читальные залы в малых городах","status":"valid"}
+B input 609 tokens 84 TTFT_seconds 7.18133 compute_s 13.1594 t/s 13.88 wall_s + raw 13.1929	{"feasibility":"possible","cause":"увеличение числа читальных залов в малых городах","metric":"education","op":"delta","value":5.0,"delay":15,"days":15,"cost":5.0,"assumption":"увеличение числа читальных залов в малых городах не влияет на уровень образования"}
+C input 334 tokens 66 TTFT_seconds 4.29516 compute_s 8.49274 t/s 15.49 wall_s + raw 8.55879	{"actor":"workers","reason":"Повышение уровня образования в малых городах через читальные залы увеличивает квалификацию населения и способствует экономическому росту.","support":5,"procedure":"vote","relation":"none","reference":""}
+E input 196 tokens 66 TTFT_seconds 2.18717 compute_s 6.59348 t/s 14.75 wall_s + raw 6.63204	{"headline":"Вечерние читальные залы открываются в малых городах","body":"Голос истины поддерживает идею открытия вечерних читальных залов в малых городах, чтобы сохранить культурную жизнь и доступность чт"}
+Host peak RSS KiB 2333964

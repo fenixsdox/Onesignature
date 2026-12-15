@@ -4,7 +4,7 @@ trees={'book_encyclopedia_set_01':('Книги','John Malcolm'),'desk_lamp_arm_0
 poly={'alternate':('Стол','Quaternius','V86Go2rlnq'),'pen':('Перо','scaranto','mvIEvKJnmZ'),'land':('Проводной телефон','dook','YxfMuchpUF'),'mobile':('Смартфон','smallbigsquare','4DRZmTs3jq'),'folder':('Папка','reyshapes','emdPCRNhTX'),'globe':('Глобус','CreativeTrio','Y4Dof9b2p5'),'mug':('Кружка','Kenney','fis2ugeLbn')}
 tris={l.split()[0]:int(l.split()[1]) for l in open('qa/import.log') if ' [P:' in l}
 with open('ASSET_MANIFEST.csv','w',encoding='utf-8-sig',newline='') as f:
- out=csv.writer(f)
+ out=csv.writer(f,lineterminator='\n')
  out.writerow('id,role,url,author,license,version,sha256,path,triangles,textures,decision,bytes'.split(','))
  for p in sorted(Path('assets').rglob('*')):
   if not p.is_file() or p.suffix in ['.import','.uid','.json']:continue
@@ -18,6 +18,9 @@ with open('ASSET_MANIFEST.csv','w',encoding='utf-8-sig',newline='') as f:
    url='https://polyhaven.com/a/'+base
    textures='JPEG 1K, textures/'+base+'*'
    if base=='desk_lamp_arm_01':decision='зелёный материал корпуса заменяет исходный PBR'
+  elif name=='visitor' or name.startswith('portrait'):
+   role,author,url='Посетители и портреты','Quaternius','https://poly.pizza/m/JFrLIKqvCH'
+   decision='Business Man. Три клипа, смена цветов, портреты отрисованы в Godot'
   elif base in poly:
    role,author,code=poly[base]
    url='https://poly.pizza/m/'+code
@@ -42,8 +45,9 @@ with open('ASSET_MANIFEST.csv','w',encoding='utf-8-sig',newline='') as f:
    role,author,url,lic='Звук','One Signature','res://scripts/audio.py','Project V2'
   elif name in ['de','ru','us','cn']:
    role,author,url,lic='Флаг','lipis et al.','https://github.com/lipis/flag-icons/blob/main/flags/4x3/'+name+'.svg','MIT'
+   if name in ["us","cn"]:decision="Адаптация полотна, SVG-маркеры США развёрнуты в 50 контуров"
   elif p.suffix=='.svg':
    role,author,url,lic='Иконка','Lucide contributors','https://github.com/lucide-icons/lucide/blob/main/icons/'+name+'.svg','ISC + MIT'
    if name in ['newspaper','pen','phone','chart-column']:decision='резерв'
   else:raise ValueError(p)
-  out.writerow([p.name,role,url,author,lic,'V3 snapshot / exact SHA',hashlib.sha256(p.read_bytes()).hexdigest(),p,tris.get(p.name,''),textures,decision,p.stat().st_size])
+  out.writerow([p.name,role,url,author,lic,'V4' if name=='visitor' or name.startswith('portrait') else 'V3 snapshot / exact SHA',hashlib.sha256(p.read_bytes()).hexdigest(),p,tris.get(p.name,''),textures,decision,p.stat().st_size])

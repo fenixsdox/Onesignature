@@ -1,0 +1,33 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Godot, OU=Godot Engine, O=Stichting Godot, C=NL
+Signer #1 certificate SHA-256 digest: 143629744ff177d00a2d5f0a54fd5850389e02cae3e310648a498790d1ac4f87
+Signer #1 certificate SHA-1 digest: 59040cb58f568919f20451c9e1a8b324deff983c
+Signer #1 certificate MD5 digest: 293a57ead89d0e6a66058fb067ca1dae
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: aabd31f22d8c380f617a4b885f87d6c3373e841699e204aec8e616d7c86dcaeb
+Signer #1 public key SHA-1 digest: 01d0ac0ddc32da4a1197396a63a349dc20bf5c86
+Signer #1 public key MD5 digest: 26490c9df1b13e92ef2a99b9604c924f
+zipalign -P 16 OK
+package: name='game.onesignature.living' versionCode='5' versionName='4.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+native-code: 'arm64-v8a'
+000000000023f0f0 T Java_game_LocalAI_cancel
+000000000023f150 T Java_game_LocalAI_infer
+000000000023f114 T Java_game_LocalAI_release
+000000000023f104 T Java_game_LocalAI_reset
+9034db38736a16e0e9a4022095c8435d51afd863f0b7fe071f79f3dc171d3fe5  build/OneSignature.apk
+lib/arm64-v8a/libc++_shared.so 1374336
+lib/arm64-v8a/libgodot_android.so 76181608
+lib/arm64-v8a/libsignature.so 6993144
+APK bytes 1162574437
+Packaged GGUF matches LFS. No development directories.
+Plugin registered, class included, INTERNET absent.

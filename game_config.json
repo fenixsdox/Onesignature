@@ -19,7 +19,7 @@
   ],
   "mode": "realism",
   "sandbox": false,
-  "day_seconds": 120,
+  "day_seconds": 30,
   "speeds": [
     0,
     1,
@@ -27,7 +27,7 @@
     5,
     10
   ],
-  "pause_during_ai": true,
+  "pause_during_ai": false,
   "lighting": "static",
   "camera": "seated_touch",
   "hands": "interaction_only",

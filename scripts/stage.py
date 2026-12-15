@@ -12,7 +12,7 @@ with zipfile.ZipFile('.deps/game.zip') as z:
   z.extract(name,assets)
 assert (assets/'project.binary').is_file()
 for f in (root/'res').glob('values*/godot_project_name_string.xml'):
- f.write_text('<resources><string name="godot_project_name_string">One Signature AI</string></resources>')
+ f.write_text('<resources><string name="godot_project_name_string">One Signature IV</string></resources>')
 f=src/'AndroidManifest.xml'
 s=f.read_text()
 if 'game.LocalAI' not in s:

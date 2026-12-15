@@ -1,0 +1,300 @@
+{"group": "negative", "text": "Не закрывать биржу труда в конце лета", "country": "US", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-6 гарантии для жителей", "country": "DE", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-9 гарантии для жителей", "country": "DE", "split": "dev"}
+{"group": "negative", "text": "Не закрывать канатную дорогу для жителей столицы", "country": "CN", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать линию электропередачи для соседних районов", "country": "RU", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 19 числа", "country": "US", "split": "dev"}
+{"group": "noise", "text": "qдггбгчqьxhънщ", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "мтуюлъъдсэмсглйпзьтжъж", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 8 числа", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить сеть пешеходных маршрутов и выделить 1 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать почтовую службу в этом году", "country": "RU", "split": "dev"}
+{"group": "negative", "text": "Не закрывать общественную столовую для жителей столицы", "country": "CN", "split": "dev"}
+{"group": "negative", "text": "Не закрывать сеть пешеходных маршрутов по пятницам", "country": "DE", "split": "dev"}
+{"group": "impossible", "text": "Переместить картинную галерею на поверхность Солнца без оборудования", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 11 числа", "country": "US", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-15 гарантии для жителей", "country": "RU", "split": "dev"}
+{"group": "ordinary", "text": "Организовать школу верховой езды в этом году", "country": "US", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-27 и ликвидировать канатную дорогу", "country": "US", "split": "holdout"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 24 числа", "country": "DE", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать станцию спасателей для соседних районов", "country": "US", "split": "dev"}
+{"group": "unusual", "text": "Включить студию анимации в ежегодный фестиваль бумажных журавлей", "country": "RU", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-11 и ликвидировать студию анимации", "country": "DE", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-1 гарантии для жителей", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "иосужьчьймпэвовффъуцши", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить службу эвакуации на поверхность Солнца без оборудования", "country": "RU", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать поисковую экспедицию через полгода", "country": "CN", "split": "dev"}
+{"group": "compound", "text": "Сохранить общественную столовую и выделить 13 млн на персонал", "country": "DE", "split": "dev"}
+{"group": "ordinary", "text": "Поддержать студенческую стипендию для соседних районов", "country": "DE", "split": "holdout"}
+{"group": "compound", "text": "Сохранить плавучую сцену и выделить 28 млн на персонал", "country": "DE", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать инспекцию на вокзале в конце лета", "country": "US", "split": "dev"}
+{"group": "noise", "text": "tньдвxjъhggvнz", "country": "US", "split": "holdout"}
+{"group": "compound", "text": "Сохранить почтовую службу и выделить 17 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-12 гарантии для жителей", "country": "RU", "split": "dev"}
+{"group": "impossible", "text": "Переместить школу верховой езды на поверхность Солнца без оборудования", "country": "RU", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 27 числа", "country": "CN", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-19 гарантии для жителей", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "пиивющчйфдохетжщэлнчде", "country": "RU", "split": "holdout"}
+{"group": "noise", "text": "бzxtjщьбвгкдzg", "country": "DE", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать службу эвакуации через полгода", "country": "US", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-17 и ликвидировать почтовую службу", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить жилую коммуну на поверхность Солнца без оборудования", "country": "RU", "split": "holdout"}
+{"group": "ordinary", "text": "Профинансировать почтовую службу в этом году", "country": "DE", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-22 и ликвидировать спортивную базу", "country": "RU", "split": "holdout"}
+{"group": "noise", "text": "гъогьфтжювфвцбфйьйыдсц", "country": "RU", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-23 и ликвидировать службу защиты животных", "country": "CN", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-5 и ликвидировать лабораторию экологии", "country": "CN", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-23 гарантии для жителей", "country": "US", "split": "holdout"}
+{"group": "ordinary", "text": "Организовать систему переработки отходов в этом году", "country": "CN", "split": "holdout"}
+{"group": "impossible", "text": "Переместить поисковую экспедицию на поверхность Солнца без оборудования", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "vчнъбtввvtjькj", "country": "US", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-28 гарантии для жителей", "country": "CN", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать биржу труда в конце лета", "country": "DE", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-2 гарантии для жителей", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "иыгзъмсиюьоъгцыцьяврсю", "country": "CN", "split": "dev"}
+{"group": "noise", "text": "рщtgвzчьjнxгъt", "country": "CN", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать ремонтную мастерскую с января", "country": "US", "split": "dev"}
+{"group": "noise", "text": "цьюзщкяснвхжлаяввпкукб", "country": "CN", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 21 числа", "country": "DE", "split": "dev"}
+{"group": "unusual", "text": "Включить морскую академию в ежегодный фестиваль звуков дождя", "country": "CN", "split": "dev"}
+{"group": "impossible", "text": "Переместить инспекцию на вокзале на поверхность Солнца без оборудования", "country": "RU", "split": "dev"}
+{"group": "compound", "text": "Сохранить ремонтную мастерскую и выделить 15 млн на персонал", "country": "DE", "split": "dev"}
+{"group": "impossible", "text": "Переместить линию электропередачи на поверхность Солнца без оборудования", "country": "DE", "split": "dev"}
+{"group": "unusual", "text": "Включить канатную дорогу в ежегодный фестиваль бумажных журавлей", "country": "CN", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать помощь безработным для жителей столицы", "country": "RU", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-25 гарантии для жителей", "country": "US", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать плавучую сцену в этом году", "country": "RU", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-29 гарантии для жителей", "country": "RU", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-17 гарантии для жителей", "country": "DE", "split": "dev"}
+{"group": "negative", "text": "Не закрывать антарктическую станцию с января", "country": "US", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать плавучую сцену в этом году", "country": "US", "split": "holdout"}
+{"group": "impossible", "text": "Переместить биржу труда на поверхность Солнца без оборудования", "country": "DE", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 20 числа", "country": "DE", "split": "dev"}
+{"group": "unusual", "text": "Включить общественную столовую в ежегодный фестиваль смеха", "country": "RU", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-24 гарантии для жителей", "country": "RU", "split": "holdout"}
+{"group": "noise", "text": "лтлжмбицумфщидьфбькзгс", "country": "RU", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать канатную дорогу для жителей столицы", "country": "CN", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-18 и ликвидировать морскую академию", "country": "DE", "split": "dev"}
+{"group": "impossible", "text": "Переместить программу поддержки волонтёров на поверхность Солнца без оборудования", "country": "DE", "split": "dev"}
+{"group": "unusual", "text": "Включить ремонтную мастерскую в ежегодный фестиваль смеха", "country": "DE", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать картинную галерею с января", "country": "CN", "split": "dev"}
+{"group": "noise", "text": "ечйсябегцхпуоукыбюпенв", "country": "RU", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-5 гарантии для жителей", "country": "CN", "split": "dev"}
+{"group": "noise", "text": "ррджкдьщппсфмтрыелпыып", "country": "US", "split": "dev"}
+{"group": "negative", "text": "Не закрывать студенческую стипендию для соседних районов", "country": "RU", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать службу защиты животных для соседних районов", "country": "CN", "split": "holdout"}
+{"group": "noise", "text": "gчщгьgръzvдtгр", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить службу защиты животных на поверхность Солнца без оборудования", "country": "DE", "split": "holdout"}
+{"group": "noise", "text": "рииохъуыьшчгмгфхжчрвяо", "country": "RU", "split": "dev"}
+{"group": "noise", "text": "таябрщбжмеюрзъячюшщмей", "country": "DE", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-4 гарантии для жителей", "country": "RU", "split": "dev"}
+{"group": "impossible", "text": "Переместить помощь безработным на поверхность Солнца без оборудования", "country": "CN", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-14 гарантии для жителей", "country": "RU", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать ферму на крыше через полгода", "country": "US", "split": "holdout"}
+{"group": "ordinary", "text": "Поддержать канатную дорогу для жителей столицы", "country": "DE", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-1 и ликвидировать сеть пешеходных маршрутов", "country": "US", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-19 и ликвидировать картинную галерею", "country": "CN", "split": "dev"}
+{"group": "negative", "text": "Не закрывать поисковую экспедицию через полгода", "country": "RU", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать центр семейной помощи с января", "country": "RU", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-27 гарантии для жителей", "country": "US", "split": "holdout"}
+{"group": "compound", "text": "Сохранить службу эвакуации и выделить 30 млн на персонал", "country": "DE", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-29 и ликвидировать жилую коммуну", "country": "US", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать фабрику тканей с января", "country": "RU", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-21 и ликвидировать биржу труда", "country": "CN", "split": "dev"}
+{"group": "negative", "text": "Не закрывать линию электропередачи для соседних районов", "country": "US", "split": "dev"}
+{"group": "ordinary", "text": "Поддержать антарктическую станцию с января", "country": "DE", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-24 и ликвидировать студенческую стипендию", "country": "RU", "split": "holdout"}
+{"group": "compound", "text": "Сохранить канатную дорогу и выделить 27 млн на персонал", "country": "RU", "split": "holdout"}
+{"group": "unusual", "text": "Включить фабрику тканей в ежегодный фестиваль бумажных журавлей", "country": "RU", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 16 числа", "country": "US", "split": "dev"}
+{"group": "ordinary", "text": "Организовать картинную галерею с января", "country": "RU", "split": "dev"}
+{"group": "negative", "text": "Не закрывать студию анимации для соседних районов", "country": "US", "split": "dev"}
+{"group": "noise", "text": "ъалъмэтахсззяббщагфюые", "country": "RU", "split": "dev"}
+{"group": "unusual", "text": "Включить систему переработки отходов в ежегодный фестиваль смеха", "country": "RU", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать программу поддержки волонтёров в этом году", "country": "DE", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-21 гарантии для жителей", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать школу верховой езды в этом году", "country": "DE", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать общественную столовую для жителей столицы", "country": "CN", "split": "dev"}
+{"group": "ordinary", "text": "Поддержать поисковую экспедицию через полгода", "country": "RU", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-2 и ликвидировать центр семейной помощи", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 14 числа", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 13 числа", "country": "RU", "split": "dev"}
+{"group": "impossible", "text": "Переместить почтовую службу на поверхность Солнца без оборудования", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить службу переводчиков на поверхность Солнца без оборудования", "country": "CN", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 2 числа", "country": "CN", "split": "dev"}
+{"group": "negative", "text": "Не закрывать картинную галерею с января", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 10 числа", "country": "CN", "split": "dev"}
+{"group": "compound", "text": "Сохранить систему переработки отходов и выделить 25 млн на персонал", "country": "CN", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-15 и ликвидировать ремонтную мастерскую", "country": "DE", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-26 и ликвидировать ферму на крыше", "country": "RU", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-8 и ликвидировать городскую клинику", "country": "CN", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать программу поддержки волонтёров в этом году", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить фабрику тканей на поверхность Солнца без оборудования", "country": "US", "split": "dev"}
+{"group": "unusual", "text": "Включить студенческую стипендию в ежегодный фестиваль облаков", "country": "US", "split": "holdout"}
+{"group": "compound", "text": "Сохранить фабрику тканей и выделить 14 млн на персонал", "country": "US", "split": "dev"}
+{"group": "compound", "text": "Сохранить школу верховой езды и выделить 6 млн на персонал", "country": "RU", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 5 числа", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать службу защиты животных для соседних районов", "country": "RU", "split": "holdout"}
+{"group": "compound", "text": "Сохранить службу переводчиков и выделить 3 млн на персонал", "country": "RU", "split": "dev"}
+{"group": "unusual", "text": "Включить антарктическую станцию в ежегодный фестиваль говорящих шляп", "country": "CN", "split": "dev"}
+{"group": "ordinary", "text": "Организовать станцию спасателей для соседних районов", "country": "RU", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 25 числа", "country": "US", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать студию анимации для соседних районов", "country": "RU", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать городскую клинику с января", "country": "US", "split": "dev"}
+{"group": "unusual", "text": "Включить службу эвакуации в ежегодный фестиваль облаков", "country": "US", "split": "holdout"}
+{"group": "compound", "text": "Сохранить биржу труда и выделить 21 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "compound", "text": "Сохранить поисковую экспедицию и выделить 20 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-20 и ликвидировать поисковую экспедицию", "country": "CN", "split": "dev"}
+{"group": "impossible", "text": "Переместить морскую академию на поверхность Солнца без оборудования", "country": "RU", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать спортивную базу для соседних районов", "country": "DE", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать помощь безработным для жителей столицы", "country": "US", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать помощь безработным для жителей столицы", "country": "RU", "split": "dev"}
+{"group": "unusual", "text": "Включить ферму на крыше в ежегодный фестиваль смеха", "country": "DE", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-26 гарантии для жителей", "country": "US", "split": "holdout"}
+{"group": "ordinary", "text": "Организовать биржу труда в конце лета", "country": "US", "split": "dev"}
+{"group": "ordinary", "text": "Поддержать линию электропередачи для соседних районов", "country": "CN", "split": "dev"}
+{"group": "negative", "text": "Не закрывать жилую коммуну в этом году", "country": "RU", "split": "holdout"}
+{"group": "impossible", "text": "Переместить сеть пешеходных маршрутов на поверхность Солнца без оборудования", "country": "CN", "split": "dev"}
+{"group": "compound", "text": "Сохранить программу поддержки волонтёров и выделить 10 млн на персонал", "country": "US", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-16 и ликвидировать станцию спасателей", "country": "RU", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 18 числа", "country": "RU", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-3 и ликвидировать службу переводчиков", "country": "CN", "split": "dev"}
+{"group": "negative", "text": "Не закрывать ферму на крыше через полгода", "country": "RU", "split": "holdout"}
+{"group": "unusual", "text": "Включить городскую клинику в ежегодный фестиваль бумажных журавлей", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить городскую клинику и выделить 8 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 15 числа", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить морскую академию и выделить 18 млн на персонал", "country": "RU", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-20 гарантии для жителей", "country": "CN", "split": "dev"}
+{"group": "unusual", "text": "Включить лабораторию экологии в ежегодный фестиваль смеха", "country": "RU", "split": "dev"}
+{"group": "unusual", "text": "Включить станцию спасателей в ежегодный фестиваль облаков", "country": "DE", "split": "dev"}
+{"group": "unusual", "text": "Включить жилую коммуну в ежегодный фестиваль говорящих шляп", "country": "DE", "split": "holdout"}
+{"group": "impossible", "text": "Переместить центр семейной помощи на поверхность Солнца без оборудования", "country": "RU", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-11 гарантии для жителей", "country": "CN", "split": "dev"}
+{"group": "noise", "text": "нgбчгzgvxдщjgj", "country": "CN", "split": "dev"}
+{"group": "unusual", "text": "Включить линию электропередачи в ежегодный фестиваль говорящих шляп", "country": "CN", "split": "dev"}
+{"group": "noise", "text": "гдмфпэтълвюъдцкьзгщмод", "country": "US", "split": "dev"}
+{"group": "ordinary", "text": "Организовать морскую академию для соседних районов", "country": "DE", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 26 числа", "country": "US", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-12 и ликвидировать помощь безработным", "country": "DE", "split": "dev"}
+{"group": "ordinary", "text": "Организовать фабрику тканей с января", "country": "DE", "split": "dev"}
+{"group": "unusual", "text": "Включить службу защиты животных в ежегодный фестиваль смеха", "country": "US", "split": "holdout"}
+{"group": "unusual", "text": "Включить плавучую сцену в ежегодный фестиваль звуков дождя", "country": "CN", "split": "holdout"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 22 числа", "country": "RU", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-4 и ликвидировать инспекцию на вокзале", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 28 числа", "country": "DE", "split": "holdout"}
+{"group": "ordinary", "text": "Профинансировать студию анимации для соседних районов", "country": "RU", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-9 и ликвидировать линию электропередачи", "country": "CN", "split": "dev"}
+{"group": "noise", "text": "ичдзынжчфрбябюжыьпножш", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить городскую клинику на поверхность Солнца без оборудования", "country": "US", "split": "dev"}
+{"group": "unusual", "text": "Включить сеть пешеходных маршрутов в ежегодный фестиваль говорящих шляп", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать морскую академию для соседних районов", "country": "RU", "split": "dev"}
+{"group": "impossible", "text": "Переместить лабораторию экологии на поверхность Солнца без оборудования", "country": "CN", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 1 числа", "country": "US", "split": "dev"}
+{"group": "unusual", "text": "Включить почтовую службу в ежегодный фестиваль звуков дождя", "country": "DE", "split": "dev"}
+{"group": "negative", "text": "Не закрывать спортивную базу для соседних районов", "country": "US", "split": "holdout"}
+{"group": "impossible", "text": "Переместить спортивную базу на поверхность Солнца без оборудования", "country": "DE", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-8 гарантии для жителей", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать плавучую сцену в этом году", "country": "DE", "split": "holdout"}
+{"group": "unusual", "text": "Включить программу поддержки волонтёров в ежегодный фестиваль звуков дождя", "country": "DE", "split": "dev"}
+{"group": "ordinary", "text": "Организовать сеть пешеходных маршрутов по пятницам", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать жилую коммуну в этом году", "country": "RU", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-22 гарантии для жителей", "country": "CN", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-16 гарантии для жителей", "country": "RU", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать службу защиты животных для соседних районов", "country": "CN", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать систему переработки отходов в этом году", "country": "US", "split": "holdout"}
+{"group": "noise", "text": "gввкквгнvъдгjъ", "country": "DE", "split": "dev"}
+{"group": "negative", "text": "Не закрывать лабораторию экологии по пятницам", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить центр семейной помощи и выделить 2 млн на персонал", "country": "RU", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать центр семейной помощи с января", "country": "CN", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-3 гарантии для жителей", "country": "CN", "split": "dev"}
+{"group": "compound", "text": "Сохранить станцию спасателей и выделить 16 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "unusual", "text": "Включить поисковую экспедицию в ежегодный фестиваль говорящих шляп", "country": "DE", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать лабораторию экологии по пятницам", "country": "US", "split": "dev"}
+{"group": "noise", "text": "нhррщкgtърvгчч", "country": "CN", "split": "dev"}
+{"group": "compound", "text": "Сохранить жилую коммуну и выделить 29 млн на персонал", "country": "CN", "split": "holdout"}
+{"group": "impossible", "text": "Переместить ферму на крыше на поверхность Солнца без оборудования", "country": "US", "split": "holdout"}
+{"group": "unusual", "text": "Включить спортивную базу в ежегодный фестиваль бумажных журавлей", "country": "CN", "split": "holdout"}
+{"group": "impossible", "text": "Переместить станцию спасателей на поверхность Солнца без оборудования", "country": "RU", "split": "dev"}
+{"group": "impossible", "text": "Переместить канатную дорогу на поверхность Солнца без оборудования", "country": "RU", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-10 гарантии для жителей", "country": "US", "split": "dev"}
+{"group": "compound", "text": "Сохранить службу защиты животных и выделить 23 млн на персонал", "country": "RU", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать городскую клинику с января", "country": "RU", "split": "dev"}
+{"group": "compound", "text": "Сохранить картинную галерею и выделить 19 млн на персонал", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "фцнришжжлкынялъюзбьорг", "country": "RU", "split": "dev"}
+{"group": "ordinary", "text": "Поддержать ферму на крыше через полгода", "country": "US", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-13 гарантии для жителей", "country": "RU", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-30 и ликвидировать службу эвакуации", "country": "CN", "split": "holdout"}
+{"group": "compound", "text": "Сохранить спортивную базу и выделить 22 млн на персонал", "country": "DE", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-14 и ликвидировать фабрику тканей", "country": "US", "split": "dev"}
+{"group": "unusual", "text": "Включить помощь безработным в ежегодный фестиваль смеха", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить студию анимации и выделить 11 млн на персонал", "country": "DE", "split": "dev"}
+{"group": "impossible", "text": "Переместить антарктическую станцию на поверхность Солнца без оборудования", "country": "CN", "split": "dev"}
+{"group": "unusual", "text": "Включить центр семейной помощи в ежегодный фестиваль звуков дождя", "country": "CN", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-25 и ликвидировать систему переработки отходов", "country": "US", "split": "holdout"}
+{"group": "unusual", "text": "Включить картинную галерею в ежегодный фестиваль звуков дождя", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить помощь безработным и выделить 12 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "ordinary", "text": "Поддержать службу эвакуации через полгода", "country": "DE", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать общественную столовую для жителей столицы", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить инспекцию на вокзале и выделить 4 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 3 числа", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Применить это с 30 числа", "country": "US", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать морскую академию для соседних районов", "country": "US", "split": "dev"}
+{"group": "negative", "text": "Не закрывать систему переработки отходов в этом году", "country": "US", "split": "holdout"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 17 числа", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать службу эвакуации через полгода", "country": "DE", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать ремонтную мастерскую с января", "country": "CN", "split": "dev"}
+{"group": "unusual", "text": "Включить биржу труда в ежегодный фестиваль говорящих шляп", "country": "US", "split": "dev"}
+{"group": "noise", "text": "дбръбнбъxккчщд", "country": "RU", "split": "holdout"}
+{"group": "ordinary", "text": "Организовать жилую коммуну в этом году", "country": "CN", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать службу переводчиков по пятницам", "country": "RU", "split": "dev"}
+{"group": "compound", "text": "Сохранить лабораторию экологии и выделить 5 млн на персонал", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "чzjqнъквzдtъдч", "country": "CN", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать лабораторию экологии по пятницам", "country": "RU", "split": "dev"}
+{"group": "ordinary", "text": "Организовать программу поддержки волонтёров в этом году", "country": "CN", "split": "dev"}
+{"group": "impossible", "text": "Переместить студию анимации на поверхность Солнца без оборудования", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 9 числа", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить общественную столовую на поверхность Солнца без оборудования", "country": "CN", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать станцию спасателей для соседних районов", "country": "RU", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-10 и ликвидировать программу поддержки волонтёров", "country": "DE", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-30 гарантии для жителей", "country": "RU", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-28 и ликвидировать плавучую сцену", "country": "CN", "split": "holdout"}
+{"group": "conflict", "text": "Отменить D-13 и ликвидировать общественную столовую", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить ремонтную мастерскую на поверхность Солнца без оборудования", "country": "CN", "split": "dev"}
+{"group": "compound", "text": "Сохранить ферму на крыше и выделить 26 млн на персонал", "country": "DE", "split": "holdout"}
+{"group": "noise", "text": "бчвнъбгьььнxьр", "country": "CN", "split": "holdout"}
+{"group": "unusual", "text": "Включить службу переводчиков в ежегодный фестиваль смеха", "country": "US", "split": "dev"}
+{"group": "unusual", "text": "Включить школу верховой езды в ежегодный фестиваль бумажных журавлей", "country": "CN", "split": "dev"}
+{"group": "negative", "text": "Не закрывать инспекцию на вокзале в конце лета", "country": "US", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-7 и ликвидировать антарктическую станцию", "country": "DE", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать инспекцию на вокзале в конце лета", "country": "US", "split": "dev"}
+{"group": "reference", "text": "Добавить в D-18 гарантии для жителей", "country": "RU", "split": "dev"}
+{"group": "unusual", "text": "Включить инспекцию на вокзале в ежегодный фестиваль говорящих шляп", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать сеть пешеходных маршрутов по пятницам", "country": "US", "split": "dev"}
+{"group": "noise", "text": "qjчьгкьньztвън", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить плавучую сцену на поверхность Солнца без оборудования", "country": "US", "split": "holdout"}
+{"group": "ordinary", "text": "Поддержать ремонтную мастерскую с января", "country": "RU", "split": "dev"}
+{"group": "negative", "text": "Не закрывать школу верховой езды в этом году", "country": "US", "split": "dev"}
+{"group": "compound", "text": "Сохранить студенческую стипендию и выделить 24 млн на персонал", "country": "RU", "split": "holdout"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 6 числа", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать фабрику тканей с января", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 4 числа", "country": "DE", "split": "dev"}
+{"group": "noise", "text": "щzjщбрqвщzъщщь", "country": "US", "split": "dev"}
+{"group": "impossible", "text": "Переместить систему переработки отходов на поверхность Солнца без оборудования", "country": "RU", "split": "holdout"}
+{"group": "reference", "text": "Добавить в D-7 гарантии для жителей", "country": "CN", "split": "dev"}
+{"group": "conflict", "text": "Отменить D-6 и ликвидировать школу верховой езды", "country": "DE", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 29 числа", "country": "RU", "split": "holdout"}
+{"group": "typos", "text": "Профинансирвать студенческую стипендию для соседних районов", "country": "RU", "split": "holdout"}
+{"group": "ambiguous", "text": "Применить это с 12 числа", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить антарктическую станцию и выделить 7 млн на персонал", "country": "DE", "split": "dev"}
+{"group": "ambiguous", "text": "Оставить всё по-старому с 23 числа", "country": "RU", "split": "holdout"}
+{"group": "noise", "text": "кvрqнщtvhьqщvъ", "country": "DE", "split": "dev"}
+{"group": "negative", "text": "Не закрывать службу переводчиков по пятницам", "country": "RU", "split": "dev"}
+{"group": "ordinary", "text": "Профинансировать городскую клинику с января", "country": "US", "split": "dev"}
+{"group": "typos", "text": "Профинансирвать антарктическую станцию с января", "country": "US", "split": "dev"}
+{"group": "negative", "text": "Не закрывать центр семейной помощи с января", "country": "US", "split": "dev"}
+{"group": "ambiguous", "text": "Уточнить его параметры с 7 числа", "country": "DE", "split": "dev"}
+{"group": "compound", "text": "Сохранить линию электропередачи и выделить 9 млн на персонал", "country": "CN", "split": "dev"}
+{"group": "impossible", "text": "Переместить студенческую стипендию на поверхность Солнца без оборудования", "country": "RU", "split": "holdout"}
+{"group": "negative", "text": "Не закрывать почтовую службу в этом году", "country": "RU", "split": "dev"}
+{"group": "ordinary", "text": "Поддержать спортивную базу для соседних районов", "country": "DE", "split": "holdout"}
+{"group": "ordinary", "text": "Поддержать службу переводчиков по пятницам", "country": "RU", "split": "dev"}

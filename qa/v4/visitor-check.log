@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Suit_Legs [P: (-0.001811, -0.001562, 0.00141), S: (0.003621, 0.002216, 0.008975)] 1
+Suit
+Suit_Feet [P: (-0.001916, -0.002867, -0.000013), S: (0.003831, 0.002877, 0.001702)] 1
+Black
+Suit_Body [P: (-0.008377, -0.001936, 0.010136), S: (0.016755, 0.002533, 0.005385)] 4
+Suit
+White
+Tie
+Skin
+Suit_Head [P: (-0.001155, -0.001751, 0.015012), S: (0.002258, 0.002599, 0.003544)] 4
+Skin
+Hair
+Eyebrows
+Eye
+["Idle_Neutral", "Interact", "Wave"]

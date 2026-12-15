@@ -1,0 +1,38 @@
+Warning: getifaddrs returns Operation not permitted
+Warning: getifaddrs returns Operation not permitted
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+menu menu
+Новая игра (396.8, 368.36)
+country new
+Вступить в должность (800.0, 558.4)
+desk hud
+monitor(800.0, 197.9116)
+lamp(473.2417, 218.4861)
+globe(1191.794, 210.3491)
+telephone(1133.725, 320.2973)
+smartphone(494.978, 467.6618)
+folder(1165.195, 483.314)
+newspaper(500.2891, 366.0821)
+decree(800.0, 432.6401)
+pen(928.5002, 443.6053)
+TAP decree -> decree true
+decree decree
+keyboard decree
+draft decree
+Подписать (1055.5, 457.8)
+sign signing
+submitted hud
+RETURN hud ms 11741 clock 4.29348933333333
+×2 (1040.5, 55.5)
+Связь (1295.5, 55.5)
+during phone
+Назад (1154.0, 101.0)
+progress hud
+TRACE {"error":"","input":"{\"country\":\"RU\",\"law\":\"Открыть ночные читальные залы в малых городах\"}","ms":58762,"raw":"{\"meaning\":\"Открыть ночные читальные залы в малых городах\",\"status\":\"valid\"}","retry":false,"stage":"A"}
+TRACE {"error":"Ожидается объект JSON","input":"{\"cost_limit\":13.0,\"day\":1,\"law\":\"Открыть ночные читальные залы в малых городах\",\"laws\":[],\"meaning\":\"Открыть ночные читальные залы в малых городах\",\"metrics\":{\"approval\":60.0,\"births\":12.0,\"construction\":47.0,\"corruption\":32.0,\"crime\":18.0,\"crisis\":10.0,\"deaths\":10.0,\"debt\":50.0,\"education\":65.0,\"efficiency\":65.0,\"energy\":53.0,\"freedom\":65.0,\"gdp_index\":100.0,\"government\":58.0,\"happiness\":62.0,\"health\":65.0,\"inflation\":5.0,\"institutions\":68.0,\"intelligence\":70.0,\"investment\":45.0,\"justice\":61.0,\"living\":65.0,\"migration\":50.0,\"military\":65.0,\"opposition\":39.0,\"parliament\":56.0,\"police\":62.0,\"population_index\":100.0,\"protest\":12.0,\"reputation\":55.0,\"security\":65.0,\"separatism\":7.0,\"services\":54.0,\"speech\":65.0,\"spending\":20.0,\"stability\":70.0,\"tax_rate\":20.0,\"trade\":50.0,\"transport\":50.0,\"treasury\":13.0,\"unemployment\":5.0}}","ms":110062,"raw":"STOP","retry":false,"stage":"B"}
+automatic hud
+AFTER hud 2 clock 110.869168 result failed Технический сбой модели. Повторите запрос. Эффекты не применены.

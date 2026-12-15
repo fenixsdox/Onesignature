@@ -37,7 +37,9 @@ static func precheck(raw:String)->String:
  var letters=RegEx.create_from_string("[а-яёa-z]").search_all(s)
  var vowels=RegEx.create_from_string("[аеёиоуыэюяaeiouy]").search_all(s)
  if letters.size()>=5 and (vowels.is_empty() or RegEx.create_from_string("(.)\\1{5}").search(s)):return "invalid"
- if s.split(" ",false).size()==1 and s.ends_with("ть"):return "unclear"
+ if s.split(" ",false).size()==1:
+  if RegEx.create_from_string("[бвгджзйклмнпрстфхцчшщъь]{6}|[ъь]{2}|[ыъь][ыъь]").search(s):return "invalid"
+  if s.ends_with("ть") or letters.size()>12:return "unclear"
  return ""
 static func unresolved(raw):
  # Deictic objects require a referent. Avoid guessing a target in an empty registry.
@@ -45,7 +47,7 @@ static func unresolved(raw):
  if words.is_empty():return false
  var pronouns=["это","то","так","её","его","их","ему","им","ней","ними","этого","этим","там"]
  if words[0] in pronouns:return true
- if words.size()>1 and words[0].ends_with("ть") and words[1] in pronouns and (words.size()==2 or words[2].length()<=3):return true
+ if words.size()>1 and words[0].ends_with("ть") and words[1] in pronouns and words[1] not in ["то","так"]:return true
  return false
 
 # A single explicitly named registry field with units is an invariant, not a sampled quantity.
@@ -72,3 +74,23 @@ static func binding_error(raw,b):
  for k in v:
   if v[k]!=b[k]:return "Проверьте показатель, величину и единицы исходного поручения."
  return ""
+
+# Cost from the planner is a score. A point is one thousandth of a GDP index point.
+# Explicit USD amounts, where unambiguous, override the discretionary estimate.
+static func cost_in_index(raw,score,base_gdp):
+ var pattern=RegEx.create_from_string("([0-9]+(?:[.,][0-9]+)?)\\s*(трлн|млрд|млн|тыс|миллион[а-я]*|миллиард[а-я]*)?\\s*(доллар[а-я]*|usd|\\$)")
+ var amounts=pattern.search_all(raw.to_lower())
+ if amounts.size()==1 and RegEx.create_from_string("выдел|направ|потрат|из казны|из бюджета|финансир").search(raw.to_lower()):
+  var match_amount=amounts[0]
+  var unit=match_amount.get_string(2)
+  var factor=1.0e-9
+  if unit.begins_with("миллиард") or unit=="млрд":factor=1.0
+  elif unit.begins_with("миллион") or unit=="млн":factor=0.001
+  elif unit=="трлн":factor=1000
+  elif unit=="тыс":factor=0.000001
+  return match_amount.get_string(1).replace(",",".").to_float()*factor*100/base_gdp
+ return clampf(score,0,10)*0.001
+static func contradiction(b):
+ if b.op!="target" and is_zero_approx(b.value):return false
+ var phrase=(b.cause+" "+b.assumption).to_lower()
+ return RegEx.create_from_string("не (?:повлияет|влияет|оказывает влияния|связан|изменит|будет влиять)|нет (?:прямой )?связи|влияни[ея] отсутствует").search(phrase)!=null

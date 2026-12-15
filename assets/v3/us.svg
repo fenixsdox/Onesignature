@@ -1,9 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-us" viewBox="0 0 640 480">
-  <path fill="#bd3d44" d="M0 0h640v480H0"/>
-  <path stroke="#fff" stroke-width="37" d="M0 55.3h640M0 129h640M0 203h640M0 277h640M0 351h640M0 425h640"/>
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-us" viewBox="0 0 912 480">
+  <path fill="#bd3d44" d="M0 0h912v480H0"/>
+  <path stroke="#fff" stroke-width="37" d="M0 55.3h912M0 129h912M0 203h912M0 277h912M0 351h912M0 425h912"/>
   <path fill="#192f5d" d="M0 0h364.8v258.5H0"/>
-  <marker id="us-a" markerHeight="30" markerWidth="30">
-    <path fill="#fff" d="m14 0 9 27L0 10h28L5 27z"/>
-  </marker>
-  <path fill="none" marker-mid="url(#us-a)" d="m0 0 16 11h61 61 61 61 60L47 37h61 61 60 61L16 63h61 61 61 61 60L47 89h61 61 60 61L16 115h61 61 61 61 60L47 141h61 61 60 61L16 166h61 61 61 61 60L47 192h61 61 60 61L16 218h61 61 61 61 60z"/>
+  <path fill="#fff" transform="translate(16.400 11.850)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(77.200 11.850)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(138.000 11.850)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(198.800 11.850)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(259.600 11.850)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(320.400 11.850)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(46.800 37.700)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(107.600 37.700)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(168.400 37.700)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(229.200 37.700)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(290.000 37.700)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(16.400 63.550)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(77.200 63.550)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(138.000 63.550)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(198.800 63.550)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(259.600 63.550)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(320.400 63.550)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(46.800 89.400)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(107.600 89.400)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(168.400 89.400)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(229.200 89.400)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(290.000 89.400)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(16.400 115.250)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(77.200 115.250)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(138.000 115.250)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(198.800 115.250)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(259.600 115.250)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(320.400 115.250)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(46.800 141.100)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(107.600 141.100)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(168.400 141.100)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(229.200 141.100)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(290.000 141.100)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(16.400 166.950)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(77.200 166.950)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(138.000 166.950)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(198.800 166.950)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(259.600 166.950)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(320.400 166.950)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(46.800 192.800)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(107.600 192.800)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(168.400 192.800)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(229.200 192.800)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(290.000 192.800)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(16.400 218.650)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(77.200 218.650)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(138.000 218.650)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(198.800 218.650)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(259.600 218.650)" d="m14 0 9 27L0 10h28L5 27z"/>
+<path fill="#fff" transform="translate(320.400 218.650)" d="m14 0 9 27L0 10h28L5 27z"/>
 </svg>

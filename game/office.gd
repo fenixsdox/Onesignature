@@ -18,7 +18,8 @@ var lamp=OmniLight3D.new()
 var light=DirectionalLight3D.new()
 var display:Label3D
 var nib:Node3D
-var objects={}
+var guest=preload("res://game/visitor.gd").new()
+const RATIOS={"RU":1.5,"DE":5.0/3,"CN":1.5,"US":1.9}
 func material(color,tex="",metal=0.0):
  var mat=StandardMaterial3D.new()
  mat.albedo_color=Color(color)
@@ -116,7 +117,7 @@ func _ready():
  add_child(light)
  light.rotation_degrees=Vector3(-56,32,0)
  light.light_color=Color("fff1da")
- light.light_energy=0.47
+ light.light_energy=0.37
  light.shadow_enabled=true
  light.directional_shadow_max_distance=5.0
  light.shadow_bias=0.035
@@ -124,7 +125,7 @@ func _ready():
  lamp.position=Vector3(-0.49,0.30,-0.05)
  lamp.light_color=Color("ffcc80")
  lamp.omni_range=0.88
- lamp.light_energy=0.26
+ lamp.light_energy=0.094
  var wood="Wood049_1K-JPG_Color.jpg"
  slab(Vector3(0,-0.83,0),Vector3(9,0.1,9),"684334",wood)
  for side in [-1,0,1]:
@@ -144,7 +145,7 @@ func _ready():
  for i in 3:slab(Vector3(0,0.007+i*0.002,0.155),Vector3(0.92-i*0.026,0.003,0.715-i*0.026),["10261f","c5a769","174939"][i])
  model("computerScreen.fbx",Vector3(0,0.008,-0.39),Vector3(0.55,0.352,0.16),Vector3.ZERO,"151f22")
  slab(Vector3(0,0.225,-0.304),Vector3(0.488,0.231,0.009),"13252b")
- display=lettering(self,Vector3(0,0.231,-0.297),"С В О Д К А   /   01\n─────────────\nБюджет     •     Рейтинг",0.00066,"d3eee3",true)
+ display=lettering(self,Vector3(0,0.231,-0.297),"С В О Д К А   /   01\n─────────────\nБюджет     •     Рейтинг",0.00052,"d3eee3",true)
  tag("monitor",Vector3(0,0.2,-0.36),Vector3(0.55,0.33,0.15))
  model("desk_lamp_arm_01.gltf",Vector3(-0.72,0.008,-0.27),0.51,Vector3(0,-75,0),"215747")
  tag("lamp",Vector3(-0.72,0.21,-0.27),Vector3(0.21,0.41,0.22))
@@ -153,25 +154,32 @@ func _ready():
  tag("globe",Vector3(0.9,0.18,-0.34),Vector3(0.25,0.36,0.22))
  model("land.glb",Vector3(0.695,0.01,-0.04),0.325,Vector3(0,-20,0),"263336")
  tag("telephone",Vector3(0.695,0.123,-0.04),Vector3(0.34,0.23,0.26))
- model("mobile.glb",Vector3(0.56,0.012,0.263),0.245,Vector3(0,-8,0))
- var screen=slab(Vector3(0.56,0.030,0.263),Vector3(0.093,0.002,0.189),"19575c")
+ model("mobile.glb",Vector3(-0.58,0.012,0.263),0.245,Vector3(0,-8,0))
+ var screen=slab(Vector3(-0.58,0.030,0.263),Vector3(0.093,0.002,0.189),"19575c")
  screen.rotation_degrees.y=-8
- lettering(self,Vector3(0.56,0.032,0.25),"H",0.00145,"e8e8d2").rotation_degrees.y=-8
- tag("smartphone",Vector3(0.56,0.03,0.263),Vector3(0.14,0.05,0.245))
- model("mug.glb",Vector3(0.825,0.01,0.335),0.155)
- model("folder.glb",Vector3(-0.68,0.012,0.33),Vector3(0.355,0.034,0.29),Vector3(-90,7,0),"822820")
- lettering(self,Vector3(-0.68,0.05,0.33),"Д О К Л А Д Ы",0.00049,"efc57b").rotation_degrees.y=7
- tag("folder",Vector3(-0.68,0.035,0.33),Vector3(0.37,0.055,0.3))
+ lettering(self,Vector3(-0.58,0.032,0.25),"H",0.00145,"e8e8d2").rotation_degrees.y=-8
+ tag("smartphone",Vector3(-0.58,0.03,0.263),Vector3(0.14,0.05,0.245))
+ model("mug.glb",Vector3(-0.855,0.01,0.322),0.155)
+ model("folder.glb",Vector3(0.68,0.012,0.301),Vector3(0.355,0.034,0.29),Vector3(-90,7,0),"822820")
+ lettering(self,Vector3(0.68,0.05,0.301),"Д О К Л А Д Ы",0.00049,"efc57b").rotation_degrees.y=7
+ tag("folder",Vector3(0.68,0.035,0.301),Vector3(0.37,0.055,0.3))
  paper(Vector3(-0.64,0.018,0.004),Vector2(0.31,0.30),-8,"Голос истины","ЕЖЕДНЕВНАЯ ГАЗЕТА")
  tag("newspaper",Vector3(-0.64,0.03,0.005),Vector3(0.31,0.04,0.29))
  paper(Vector3(0,0.018,0.177),Vector2(0.328,0.437),-3,"У К А З","ГЛАВА ГОСУДАРСТВА")
  tag("decree",Vector3(0,0.025,0.177),Vector3(0.335,0.04,0.44))
  nib=model("pen.glb",Vector3(0.25,0.018,0.21),0.225,Vector3(-90,-15,0),"b88747")
  tag("pen",Vector3(0.25,0.034,0.21),Vector3(0.1,0.04,0.24))
- rod(Vector3(-0.51,0.25,-0.469),0.006,0.5,GOLD)
- rod(Vector3(-0.51,0.022,-0.469),0.064,0.032,GOLD)
- flag=slab(Vector3(-0.396,0.388,-0.47),Vector3(0.224,0.162,0.005),"ffffff")
+ rod(Vector3(-0.525,0.173,-0.334),0.005,0.346,GOLD)
+ rod(Vector3(-0.525,0.022,-0.334),0.064,0.032,GOLD)
+ flag=slab(Vector3(-0.411,0.257,-0.334),Vector3(0.224,0.162,0.005),"ffffff")
+ flag.mesh=QuadMesh.new()
+ flag.mesh.size=Vector2(0.224,0.15)
+ flag.rotation_degrees.x=-22
+ rod(Vector3(-0.525,0.349,-0.334),0.011,0.018,GOLD)
  change_flag("RU")
+ add_child(guest)
+ guest.position=Vector3(-0.54,-0.78,-1.34)
+ guest.visible=false
  hand=model("Hand_low_R.gltf",Vector3.ZERO,0.24,Vector3(0,0,0),"ae7551")
  var sk=hand.find_children("*","Skeleton3D",true,false)[0]
  var anim=load(DIR+"grip.res")
@@ -183,8 +191,24 @@ func _ready():
  rod(Vector3(0,0.057,0.045),0.054,0.029,PAPER,hand).rotation.x=PI/2
  reset()
 func change_flag(id:String):
+ flag.mesh.size.y=flag.mesh.size.x/RATIOS[id]
  flag.material_override=material("ffffff",id.to_lower()+".svg")
+ flag.material_override.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+ flag.material_override.cull_mode=BaseMaterial3D.CULL_DISABLED
+func audience(person):
+ reset()
+ guest.visible=true
+ guest.dress(person)
+ camera.position=Vector3(-0.41,0.66,0.44)
+ camera.fov=39
+ camera.look_at(Vector3(0.018,0.49,-1.28))
+ guest.rotation_degrees.y=9
+ var player=guest.find_children("*","AnimationPlayer",true,false)[0]
+ if not reduced:
+  player.play("Interact")
+  player.queue("Idle_Neutral")
 func reset():
+ guest.visible=false
  if tween:tween.kill()
  camera.position=seat
  camera.rotation_degrees=Vector3(-48,0,0)
@@ -251,7 +275,7 @@ func sign():
  var prev=path[0]
  for i in path.size():
   var p=path[i]
-  var sec=0.28 if i==0 or i==6 else 0.095
+  var sec=0.14 if i==0 or i==6 else 0.066
   t.tween_property(nib,"position",p,sec)
   t.parallel().tween_property(nib,"rotation_degrees:x",0 if i==6 else 55,sec)
   t.parallel().tween_property(hand,"position",p+Vector3(0.03,-0.002,0.042),sec)
@@ -264,3 +288,5 @@ func sign():
   prev=p
  await t.finished
  hand.visible=false
+func tween_running():
+ return tween and tween.is_valid() and tween.is_running()

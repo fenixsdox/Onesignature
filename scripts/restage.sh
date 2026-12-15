@@ -12,7 +12,7 @@ fi
 cmp native/LocalAI.kt .deps/android/src/main/java/game/LocalAI.kt
 cmp .deps/arm/libsignature.so .deps/android/libs/debug/arm64-v8a/libsignature.so
 "$bt/aapt" dump badging "$base" > logs/base.badging
-grep -q "name='game.onesignature.world'" logs/base.badging
+grep -q "name='game.onesignature.living'" logs/base.badging
 godot --headless --import >logs/import.txt 2>&1
 godot --headless --export-pack Android .deps/game.zip >logs/export.txt 2>&1
 python3 scripts/stage.py

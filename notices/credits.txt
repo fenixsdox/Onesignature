@@ -2,3 +2,6 @@ One Signature · Модели V3 из Poly Pizza, OpenGameArt, Godot XR Tools и
 Qwen3-1.7B © Qwen Team, Apache License 2.0. GGUF Q4_K_M от Unsloth. Веса без изменений.
 https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/tree/d7f544eead698dbd1f15126ef60b45a1e1933222
 https://github.com/ggml-org/llama.cpp/tree/v1.1.1
+
+V4 · Business Man by Quaternius · CC0 1.0 · https://poly.pizza/m/JFrLIKqvCH
+Trimmed motion library, suit and hair variants, portraits rendered in Godot.

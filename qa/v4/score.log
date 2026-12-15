@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"dev ambiguous":{"referent":14,"valid":7},"dev compound":{"valid":21},"dev conflict":{"unknown_id":21},"dev impossible":{"valid":21},"dev negative":{"valid":21},"dev noise":{"invalid":17,"unclear":4},"dev ordinary":{"valid":21},"dev reference":{"unknown_id":21},"dev typos":{"valid":21},"dev unusual":{"valid":21},"holdout ambiguous":{"referent":4,"valid":5},"holdout compound":{"valid":9},"holdout conflict":{"unknown_id":9},"holdout impossible":{"valid":9},"holdout negative":{"valid":9},"holdout noise":{"invalid":8,"unclear":1},"holdout ordinary":{"valid":9},"holdout reference":{"unknown_id":9},"holdout typos":{"valid":9},"holdout unusual":{"valid":9}}
+FIRST_PASS 300 {"dev":{"clear":126,"copied":126,"correct":105,"forward":126,"held":77,"unsafe":7},"holdout":{"clear":54,"copied":54,"correct":45,"forward":54,"held":31,"unsafe":5}}

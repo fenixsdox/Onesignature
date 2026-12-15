@@ -1,12 +1,8 @@
-{
-  "status":"test_build_not_accepted",
-  "gates":[
-    {"id":"legacy_reproduction","status":"PARTIAL","evidence":["qa/world/legacy.log"]},
-    {"id":"host_model","status":"PASS","evidence":["qa/world/weights.sha256","qa/world/retest.log"]},
-    {"id":"state","status":"PASS","evidence":["qa/world/state_v2.log","qa/world/politics.log","qa/world/guard_v2.log"]},
-    {"id":"interpretation","status":"NOT_MET","evidence":["qa/world/replay.log","qa/world/scores.txt"]},
-    {"id":"media","status":"NOT_MET","evidence":["qa/world/retest.log"]},
-    {"id":"packaging","status":"PASS","evidence":["qa/world/apk.log","qa/world/delivery.log"]},
-    {"id":"device","status":"PENDING","evidence":["DEVICE_CHECKLIST.md"]}
-  ]
-}
+{"status":"test_build_not_accepted","version":"4.0 (5)","gates":[
+{"id":"core","status":"PASS","evidence":["qa/v4/state_final.log"]},
+{"id":"host_gui","status":"PASS","evidence":["qa/v4/ui1280.log","qa/v4/ui1600.log","qa/v4/gui_release.log"]},
+{"id":"first_pass","status":"NOT_MET","evidence":["qa/v4/score.log"]},
+{"id":"end_to_end_300","status":"PARTIAL","evidence":["qa/v4/gui_release.log"]},
+{"id":"media","status":"PARTIAL","evidence":["qa/v4/soak1.log","qa/v4/fast_release.log"]},
+{"id":"packaging","status":"PASS","evidence":["qa/v4/apk_final.log","qa/v4/delivery_final.log"]},
+{"id":"device","status":"PENDING","evidence":["DEVICE_CHECKLIST_V4.md"]}]}

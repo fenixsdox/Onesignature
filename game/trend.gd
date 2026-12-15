@@ -11,7 +11,7 @@ func _draw():
  for i in 3:
   var y=21+48*i
   draw_line(Vector2(left,y),Vector2(right,y),Color("385758"),1)
-  draw_string(face,Vector2(0,y+6),"%.2f"%(high-span*i/2),HORIZONTAL_ALIGNMENT_LEFT,91,16,Color("d4dacf"))
+  draw_string(face,Vector2(0,y+6),("%.2f"%(high-span*i/2)).replace(".",","),HORIZONTAL_ALIGNMENT_LEFT,91,16,Color("d4dacf"))
  var pts=PackedVector2Array()
  for i in series.size():
   pts.append(Vector2(lerpf(left,right,float(i)/(series.size()-1)),21+96*(high-series[i])/span))

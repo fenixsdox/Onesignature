@@ -11,7 +11,7 @@ for name in ['OneSignature_Import','OneSignature']:
  certs.add(next(l for l in signing.splitlines() if 'certificate SHA-256' in l))
  subprocess.run([bt/'zipalign','-c','-P','16','4',path],check=True)
  info=subprocess.check_output([bt/'aapt','dump','badging',path],text=True)
- assert "game.onesignature.world" in info and 'android.permission.INTERNET' not in info
+ assert "game.onesignature.living" in info and 'android.permission.INTERNET' not in info
  with zipfile.ZipFile(path) as a:
   assert len(a.namelist())==len(set(a.namelist()))
   assert ('assets/weights.gguf' in a.namelist())==(name=="OneSignature")

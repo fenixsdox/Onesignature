@@ -1,13 +1,1 @@
-{
-  "milestone": "M5",
-  "build": "3.1 (4)",
-  "status": "test_only",
-  "remaining": [
-    "Независимая разметка и новые неиспользованные контрольные случаи",
-    "Различение физических ограничений, неизвестных ссылок и неполного задания",
-    "Проверка направления, масштаба и причинной связи при нескольких решениях",
-    "Устранение обрывов и домыслов в редакционных выводах",
-    "Проверка 30-минутной сессии, автономного запуска и производительности POCO X7 Pro",
-    "Художественная проверка V3 на телефоне"
-  ]
-}
+{"milestone":"M4","build":"4.0 (5)","status":"test_only","completed":["M0","M1","M2","M3","M4 packaging"],"remaining":["independent end-to-end law evaluation","ambiguity and feasibility","editorial quality and throughput at 10x","device QA on POCO X7 Pro"]}

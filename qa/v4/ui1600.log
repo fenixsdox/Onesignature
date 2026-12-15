@@ -1,0 +1,83 @@
+Warning: getifaddrs returns Operation not permitted
+Warning: getifaddrs returns Operation not permitted
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+menu menu
+Новая игра (396.8, 368.36)
+country new
+Вступить в должность (800.0, 558.4)
+desk hud
+monitor(800.0, 197.9116)
+lamp(473.2417, 218.4861)
+globe(1191.794, 210.3491)
+telephone(1133.725, 320.2973)
+smartphone(494.978, 467.6618)
+folder(1165.195, 483.314)
+newspaper(500.2891, 366.0821)
+decree(800.0, 432.6401)
+pen(928.5002, 443.6053)
+TAP monitor -> pc true
+TAP folder -> reports true
+TAP telephone -> phone true
+TAP smartphone -> social true
+TAP newspaper -> press true
+TAP lamp -> settings true
+TAP globe -> world true
+grab hud
+TAP pen -> decree true
+TAP decree -> decree true
+decree decree
+keyboard decree
+draft decree
+Подписать (1055.5, 457.8)
+sign signing
+submitted hud
+RETURN hud ms 8150 clock 0.0
+flag_RU hud
+front_RU hud
+back_RU hud
+flag_DE hud
+front_DE hud
+back_DE hud
+flag_CN hud
+front_CN hud
+back_CN hud
+flag_US hud
+front_US hud
+back_US hud
+FIXTURES visual layout only
+inbox phone
+initiative proposal
+meeting meeting
+brief report
+archive archive
+orders orders
+details details
+ministers ministers
+actors actors
+guide guide
+settings settings
+diagnostics diagnostics
+about about
+licenses licenses
+pause_menu pause
+computer pc
+reports reports
+laws laws
+history history
+world world
+phone phone
+press feed
+slots slots
+truth feed
+truth_end feed
+whats feed
+whats_end feed
+herter social
+herter_end social
+country_details state
+end ending
+Host frame samples 0 mean ms 0.0

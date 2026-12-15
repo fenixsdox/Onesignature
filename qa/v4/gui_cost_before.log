@@ -1,0 +1,41 @@
+Warning: getifaddrs returns Operation not permitted
+Warning: getifaddrs returns Operation not permitted
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+menu menu
+Новая игра (396.8, 368.36)
+country new
+Вступить в должность (800.0, 558.4)
+desk hud
+monitor(800.0, 197.9116)
+lamp(473.2417, 218.4861)
+globe(1191.794, 210.3491)
+telephone(1133.725, 320.2973)
+smartphone(494.978, 467.6618)
+folder(1165.195, 483.314)
+newspaper(500.2891, 366.0821)
+decree(800.0, 432.6401)
+pen(928.5002, 443.6053)
+TAP decree -> decree true
+decree decree
+keyboard decree
+draft decree
+Подписать (1055.5, 457.8)
+sign signing
+submitted hud
+RETURN hud ms 4428 clock 4.266416
+×2 (1040.5, 55.5)
+Связь (1295.5, 55.5)
+TRACE {"error":"","input":"{\"country\":\"RU\",\"law\":\"Открыть ночные читальные залы в малых городах\"}","ms":5972,"raw":"{\"meaning\":\"Открыть ночные читальные залы в малых городах\",\"status\":\"valid\"}","retry":false,"stage":"A"}
+during phone
+Назад (1154.0, 101.0)
+progress hud
+TRACE {"error":"","input":"{\"cost_limit\":13.0,\"day\":1,\"law\":\"Открыть ночные читальные залы в малых городах\",\"laws\":[],\"meaning\":\"Открыть ночные читальные залы в малых городах\",\"metrics\":{\"approval\":60.0,\"births\":12.0,\"construction\":47.0,\"corruption\":32.0,\"crime\":18.0,\"crisis\":10.0,\"deaths\":10.0,\"debt\":50.0,\"education\":65.0,\"efficiency\":65.0,\"energy\":53.0,\"freedom\":65.0,\"gdp_index\":100.0,\"government\":58.0,\"happiness\":62.0,\"health\":65.0,\"inflation\":5.0,\"institutions\":68.0,\"intelligence\":70.0,\"investment\":45.0,\"justice\":61.0,\"living\":65.0,\"migration\":50.0,\"military\":65.0,\"opposition\":39.0,\"parliament\":56.0,\"police\":62.0,\"population_index\":100.0,\"protest\":12.0,\"reputation\":55.0,\"security\":65.0,\"separatism\":7.0,\"services\":54.0,\"speech\":65.0,\"spending\":20.0,\"stability\":70.0,\"tax_rate\":20.0,\"trade\":50.0,\"transport\":50.0,\"treasury\":13.0,\"unemployment\":5.0}}","ms":14484,"raw":"{\"feasibility\":\"possible\",\"cause\":\"открытие ночных читальных залов в малых городах\",\"metric\":\"births\",\"op\":\"delta\",\"value\":1.0,\"delay\":10,\"days\":1,\"cost\":13.0,\"assumption\":\"открытие ночных читальных залов в малых городах не влияет на уровень рождаемости\"}","retry":false,"stage":"B"}
+TRACE {"error":"","input":"{\"actors\":{\"families\":[\"Семьи\",56,[\"services\",\"crime\"],0],\"government\":[\"Кабинет\",57,[\"efficiency\",\"debt\"],0],\"opposition\":[\"Оппозиция\",67,[\"freedom\",\"government\"],0],\"workers\":[\"Работники\",54,[\"living\",\"unemployment\"],0]},\"country\":\"RU\",\"forecast\":[\"открытие ночных читальных залов в малых городах\",\"открытие ночных читальных залов в малых городах не влияет на уровень рождаемости\",\"births\",1.0],\"house\":\"Государственная дума\",\"law\":\"Открыть ночные читальные залы в малых городах\",\"legal\":0.45,\"references\":{},\"status\":\"valid\"}","ms":9121,"raw":"{\"actor\":\"workers\",\"reason\":\"Предложение о создании ночных читальных залов в малых городах может повысить уровень занятости среди работников, так как это создаст дополнит\",\"support\":5,\"procedure\":\"vote\",\"relation\":\"none\",\"reference\":\"\"}","retry":false,"stage":"C"}
+TRACE {"error":"","input":"{\"fact\":\"Открыть ночные читальные залы в малых городах\",\"rule\":\"Краткое мнение об этой мере, до десяти слов.\",\"source\":\"Голос истины\",\"status\":\"Подписано. Не утверждай, что уже есть результат.\",\"voice\":\"Поддержка\"}","ms":6210,"raw":"{\"headline\":\"Ночные читальные залы в малых городах открыты\",\"body\":\"Открытие ночных читальных залов в малых городах показывает интерес к культуре и образованию.\"}","retry":false,"stage":"E"}
+automatic feed
+AFTER feed 2 clock 12.831728 result active Выпуск готов
+shifts feed
