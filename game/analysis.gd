@@ -3,6 +3,11 @@ var plugin=Engine.get_singleton("LocalAI") if Engine.has_singleton("LocalAI") el
 var pid=-1
 var response_path=ProjectSettings.globalize_path("user://inference.out")
 var pending=false
+var records=[]
+var serial=0
+func record(line):
+ records.push_front("#%d   %s"%[serial,line])
+ if records.size()>45:records.pop_back()
 var started=0
 const Meaning=preload("res://game/meaning.gd")
 var options=[]
@@ -21,6 +26,7 @@ func prepare(w,raw:String)->String:
  if raw.strip_edges().is_empty() or raw.length()>1000:return "Введите от 1 до 1000 знаков"
  if "<|" in raw or "system:" in raw.to_lower():return "Служебные команды недопустимы"
  answer=""
+ serial+=1
  draft=raw
  revision=w.s.revision
  retry=false
@@ -55,6 +61,7 @@ func launch()->String:
  return ""
 func cancel():
  if pending:
+  record("Отмена")
   if plugin:plugin.abortRequest()
   elif pid>0 and OS.is_process_running(pid):OS.kill(pid)
  pending=false
@@ -78,6 +85,7 @@ func poll(w)->String:
  if OS.is_debug_build() and OS.has_feature("editor") and "--test-output" in OS.get_cmdline_user_args():print("RAW ",r)
  elapsed=Time.get_ticks_msec()-started
  last_raw=r
+ record("%d мс · %s · %s"%[elapsed,"повтор" if retry else "ответ",r.left(28)])
  if not retry:first_raw=r
  var topic=JSON.parse_string(r)
  var a=Meaning.normalize(w,draft,topic)

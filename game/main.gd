@@ -56,6 +56,9 @@ func _ready():
  layer.add_child(ui)
  ui.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
  ui.mouse_filter=Control.MOUSE_FILTER_IGNORE
+ if OS.get_name()=="Android":
+  get_viewport().size_changed.connect(safe_insets)
+  safe_insets.call_deferred()
  add_child(effects)
  add_child(ambient)
  ambient.stream=load("res://assets/room.wav")
@@ -65,6 +68,14 @@ func _ready():
  for k in prefs:prefs[k]=cfg.get_value("game",k,prefs[k])
  apply_settings()
  menu()
+func safe_insets():
+ var r=DisplayServer.get_display_safe_area()
+ var win=DisplayServer.window_get_size()
+ if r.size.x<1 or win.x<1:return
+ ui.anchor_left=clampf(float(r.position.x)/win.x,0,0.12)
+ ui.anchor_right=clampf(float(r.end.x)/win.x,0.88,1)
+ ui.anchor_top=clampf(float(r.position.y)/win.y,0,0.1)
+ ui.anchor_bottom=clampf(float(r.end.y)/win.y,0.90,1)
 func apply_settings():
  Engine.max_fps=prefs.fps
  room.sensitivity=prefs.sensitivity
@@ -133,6 +144,7 @@ func button(parent:Node,caption:String,fn:Callable,primary=false)->Button:
  parent.add_child(b)
  return b
 func clear(next:String):
+ if is_instance_valid(active_input) and active_input.has_focus():active_input.release_focus()
  active_input=null
  page=next
  room.active=next=="hud"
@@ -254,7 +266,7 @@ func new_game():
   b.expand_icon=true
   b.add_theme_constant_override("icon_max_width",76)
   b.add_theme_font_size_override("font_size",18)
- text(cell,World.HOUSE[selected]+"    /    "+World.read_data("countries/"+selected).currency,18,GOLD)
+ text(cell,World.HOUSE[selected]+"    /    "+World.read_data("countries/"+selected).currency+"    /    Срок полномочий в игре — "+str(int(World.read_data("countries/"+selected).term_years))+" г.",18,GOLD)
  text(cell,"Имя главы государства")
  var edit=LineEdit.new()
  active_input=edit
@@ -285,7 +297,7 @@ func slots():
  for id in ["auto","1","2","3"]:
   var data=Store.read_slot(id)
   var label="Автосохранение" if id=="auto" else "Слот "+id
-  text(cell,label+"   ·   "+("Пусто" if data.is_empty() else "%s · %s · День %d"%[World.NAMES[data.country],data.leader,data.day]))
+  text(cell,label+"   ·   "+("Пусто" if data.is_empty() else "%s · %s · День %d"%[World.NAMES[data.country],data.leader,data.day]+"   ·   %02d:%02d"%[int(data.clock/5),int(data.clock*12)%60]))
   var h=row(cell)
   button(h,"Загрузить",func():resume_slot(id)).disabled=data.is_empty()
   if playing and id!="auto":
@@ -305,6 +317,9 @@ func diagnostics():
  var frames=frame_times.duplicate()
  frames.sort()
  var message="Godot %s  /  %s\n%d FPS    ·    p95 %.1f мс\nАнализ %d мс    ·    %s\n%s"%[Engine.get_version_info().string,OS.get_name(),Engine.get_frames_per_second(),frames[int(frames.size()*0.95)] if frames else 0,ai.elapsed,"ARM64" if OS.get_name()=="Android" else "Host",latest]
+ if ai.plugin and ai.plugin.has_method("timings"):message+="\n"+ai.plugin.timings()
+ message+="\nQwen3 0.6B Q4_K_M · ac2d9771  /  V3.0"
+ for record in ai.records:message+="\n"+record
  text(cell,message,19)
  button(cell,"Поделиться отчётом",func():
   if ai.plugin and ai.plugin.has_method("shareReport"):ai.plugin.shareReport(message)
@@ -357,6 +372,8 @@ func hud():
   var b=button(h,"II" if speed==0 else "×"+str(speed),func():w.s.speed=speed;hud(),speed==w.s.speed)
   b.size_flags_horizontal=Control.SIZE_SHRINK_END
   b.custom_minimum_size.x=73
+ var info=button(h,"?",guide)
+ info.size_flags_horizontal=Control.SIZE_SHRINK_END
  var menu_button=button(h,"Меню",pause_menu)
  menu_button.size_flags_horizontal=Control.SIZE_SHRINK_END
  room.display.text="С В О Д К А   /   "+w.s.country+"\n─────────────\nРейтинг  %.0f%%    •    Казна  %.0f"%[w.s.metrics.approval,w.s.metrics.treasury]
@@ -374,6 +391,21 @@ func hud():
  action.anchor_top=0.89
  action.anchor_bottom=0.973
  update_clock()
+func guide():
+ screen("guide","Предметы кабинета",hud)
+ var tiles=GridContainer.new()
+ tiles.columns=3
+ cell.add_child(tiles)
+ var names={"decree":"Указ","pen":"Перо","monitor":"Монитор","folder":"Доклады","telephone":"Связь","smartphone":"Herter","globe":"Дипломатия","newspaper":"Газеты","lamp":"Настройки"}
+ for k in names:
+  var card=button(tiles,names[k],func():hud();room.focus(k))
+  var icon={"smartphone":"mobile","globe":"globe","lamp":"lamp"}.get(k,k)
+  if icon=="mobile":icon="telephone"
+  card.icon=load(DIR+"press_"+icon+".png")
+  card.expand_icon=true
+  card.add_theme_constant_override("icon_max_width",96)
+  card.custom_minimum_size.y=103
+ text(cell,"Коснитесь предмета на столе или выберите его здесь. Проведите пальцем, чтобы осмотреть кабинет.",18,GOLD)
 func update_clock():
  status.text="%s   ·   %s   ·   %.1f%%   ·   %.1f %s"%[w.profile.name,w.stamp(),w.s.metrics.approval,w.s.metrics.treasury,w.profile.currency]
  title_status.text="Ошибка автосохранения" if w.save_error else w.s.history[0].text
@@ -420,7 +452,7 @@ func decree(note:String=""):
   text(cell,"КАНЦЕЛЯРИЯ    /    ЧТЕНИЕ ДОКУМЕНТА",16,GOLD)
   text(cell,draft,22)
   status=text(cell,"Чтение документа…",24)
-  text(cell,"Решение ещё не подписано. Игровое время остановлено.",18)
+  text(cell,"Подписи пока нет. Можно остановить проверку и вернуться к черновику.",18)
   button(cell,"Отменить анализ",cancel_analysis),true)
 func cancel_analysis():
  ai.cancel()
@@ -441,6 +473,7 @@ func preview():
  text(cell,"Подпись передаст перечисленные действия на правовую проверку. Если смысл искажён, вернитесь к тексту.",19)
  button(cell,"Подписать",func():
   var result=w.commit(draft,ai.answer,ai.revision)
+  ai.record("Подпись · "+result.left(85)+" · ревизия "+str(w.s.revision))
   ai.answer=""
   draft=""
   sound("pen")
@@ -542,8 +575,26 @@ func world():
   text(h,World.NAMES[id]+"  ·  "+id)
   text(h,"%+d"%f.relations,22,GOLD)
   text(h,MODE[f.mode])
-  var b=button(h,"К указу",func():draft=World.NAMES[id]+"  "+id+" ";decree())
+  var b=button(h,"Подробнее",func():country_details(id))
   b.size_flags_horizontal=Control.SIZE_SHRINK_END
+func country_details(id):
+ var f=w.s.diplomacy[id]
+ screen("state",World.NAMES[id]+"    /    "+id,world)
+ text(cell,MODE[f.mode]+"    •    Отношения   %+d"%f.relations,26,GOLD)
+ text(cell,"Любое решение требует отдельной подписи. Военное противостояние меняет бюджет, здоровье населения и стабильность.",20)
+ var actions=GridContainer.new()
+ actions.columns=2
+ cell.add_child(actions)
+ for verb in ["Торговый договор","Заключить союз","Ввести санкции","Заключить мир","Объявить войну"]:
+  button(actions,verb,func():draft=verb+" "+id;decree())
+ text(cell,"История отношений",24,GOLD)
+ var seen=0
+ for d in w.s.decrees:
+  for a in d.actions:
+   if a.target_id==id:
+    text(cell,d.id+"   /   "+w.describe(a)+"   ·   "+World.STATUS[d.status])
+    seen+=1
+ if not seen:text(cell,"Решений по этой стране пока нет.")
 func press():
  screen("press","Сегодня в печати",hud,true)
  for o in ["truth","whats"]:
@@ -597,6 +648,7 @@ func ending():
  screen("ending",w.s.end,menu)
  text(cell,"%s   ·   %s   ·   %d дней у власти"%[w.profile.name,w.s.leader,w.s.day],24)
  text(cell,"Подписано указов — %d. Поддержка — %.1f%%. Стабильность — %.1f."%[w.s.decrees.size(),w.s.metrics.approval,w.s.metrics.stability])
+ for d in w.s.decrees.slice(0,3):text(cell,d.id+"   /   "+d.raw_text.left(74)+"   ·   "+World.STATUS[d.status],19,GOLD)
  button(cell,"Хронология",history)
  button(cell,"Новая игра",func():playing=false;leader="";new_game(),true)
  button(cell,"Главное меню",menu)
@@ -628,7 +680,7 @@ func _process(delta:float):
   status.text="Время остановлено   ·   Анализ %d с"%int((Time.get_ticks_msec()-ai.started)/1000.0)
   var result=ai.poll(w)
   if result=="review":preview()
-  elif result!="":latest=result;decree(result)
+  elif result!="":latest=result;ai.record(result.left(70));decree(result)
  elif page=="hud" and playing:
   w.advance(minf(delta,0.25)*w.s.speed*120.0/config.day_seconds)
   if w.s.end!="":ending()

@@ -24,6 +24,11 @@ static func save(slot:String,s:Dictionary)->bool:
  var dir=ProjectSettings.globalize_path(ROOT)
  DirAccess.make_dir_recursive_absolute(dir)
  var path=dir.path_join(slot+".json")
+ if FileAccess.file_exists(path):
+  var header=JSON.parse_string(FileAccess.get_file_as_string(path))
+  if header is Dictionary and header.get("body") is String and header.body.sha256_text()==header.get("hash"):
+   var value=bytes_to_var(Marshalls.base64_to_raw(header.body)) if header.get("binary",false) else JSON.parse_string(header.body)
+   if not value is Dictionary or value.get("schema_version")!=1:return false
  var f=FileAccess.open(path+".tmp",FileAccess.WRITE)
  if not f:return false
  var body=Marshalls.raw_to_base64(var_to_bytes(s))

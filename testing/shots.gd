@@ -58,7 +58,7 @@ func run():
   await create_timer(0.52).timeout
   var target={"decree":"decree","pen":"decree","monitor":"pc","folder":"reports","telephone":"phone","smartphone":"social","newspaper":"press","lamp":"settings","globe":"world"}
   print("TAP ",key," -> ",game.page," ",game.page==target[key])
-  if game.page!=target[key]:printerr("FAIL TAP ",key)
+  if game.page!=target[key]:printerr("FAIL TAP ",key);quit(2);return
  await snap("decree")
  game.active_input.grab_focus()
  game.active_input.insert_text_at_caret("Поднять пенсии на 10%")
@@ -80,16 +80,19 @@ func run():
  await snap("result")
  await click("К столу")
  game.w.advance(120*9)
- game.w.persist()
- for fn in ["settings","diagnostics","about","licenses","pause_menu","computer","reports","laws","history","world","phone","press","slots"]:
+ game.write_slot("1")
+ for fn in ["guide","settings","diagnostics","about","licenses","pause_menu","computer","reports","laws","history","world","phone","press","slots"]:
   game.call(fn)
   await snap(fn)
  for o in ["truth","whats","herter"]:
   game.feed(o)
   await snap(o)
+ game.country_details("JP")
+ await snap("country_details")
  game.w.finish("Смена руководства")
  game.ending()
  await snap("end")
+ print("Host frame samples ", game.frame_times.size()," median-like mean ms ",game.frame_times.reduce(func(a,b):return a+b,0.0)/maxi(1,game.frame_times.size()))
  game.queue_free()
  for i in 5:await process_frame
  quit()

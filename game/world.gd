@@ -54,10 +54,17 @@ func publish(outlet:String,event:Dictionary):
  if outlet=="herter":tone=["С места событий","Личное мнение","Обсуждают сегодня"][s.media[outlet].size()%3]
  var text="Кабинет сохраняет инициативу. Поддержка — %.1f%%."%s.metrics.approval if tone=="Курс правительства" else "Как это отразится на семьях? Индекс уровня жизни — %.1f."%s.metrics.living
  if outlet=="herter":text=["Жду подробностей от министров.","Интересно, что скажет парламент.","Какие будут последствия для бюджета?"][s.media[outlet].size()%3]
+ if outlet!="herter":
+  var heads={"economy":["Экономика под давлением","Бюджет теряет запас прочности"],"disaster":["Кабинет оценивает ущерб","Кто поможет пострадавшим?"],"protest":["Правительство отвечает на критику","Скандал в коридорах власти"],"science":["Исследователи добились прорыва","Что открытие даст людям?"]}
+  var loyal=outlet=="truth" or s.outlets[outlet]=="state"
+  if heads.has(event.kind):tone=heads[event.kind][0 if loyal else 1]
+  elif event.get("decree","")!="":tone=("Кабинет и парламент" if loyal else "Вопросы к власти")+"   /   "+event.decree
+  else:tone="Начало нового срока" if loyal else "Кому доверили страну?"
  s.media[outlet].push_front({"who":who,"title":tone,"body":text,"event":event})
  if s.media[outlet].size()>300:s.media[outlet].pop_back()
 func fact(text:String,kind:String="government"):
- var e={"id":s.history.size()+1,"country":s.country,"revision":s.revision,"snapshot":s.metrics.duplicate(),"date":stamp(),"text":text,"kind":kind}
+ var ref=text.get_slice(" ",0) if text.begins_with("D-") else ""
+ var e={"decree":ref,"id":s.history.size()+1,"country":s.country,"revision":s.revision,"snapshot":s.metrics.duplicate(),"date":stamp(),"text":text,"kind":kind}
  s.history.push_front(e)
  for o in PRESS:publish(o,e)
 func law(id:String)->Dictionary:
@@ -235,7 +242,8 @@ func advance(seconds:float):
    s.day+=1
    daily()
    if s.end!="":persist();return
-  publish("herter",{"date":stamp(),"text":"Сводка · бюджет %.2f · стабильность %.1f"%[s.metrics.treasury,s.metrics.stability],"kind":"economy"})
+  var topics=["Отчёт за сутки · казна %.2f"%s.metrics.treasury,"Утренняя сводка · поддержка %.1f%%"%s.metrics.approval,"Цены и доходы · инфляция %.2f%%"%s.metrics.inflation,"К вечеру · стабильность %.1f"%s.metrics.stability]
+  publish("herter",{"date":stamp(),"text":topics[int(s.clock/30)],"kind":"economy"})
   if s.clock==0:persist()
  s.clock=until
  s.rng_state=str(rng.state)

@@ -72,6 +72,9 @@ class LocalAI(godot: Godot): GodotPlugin(godot) {
             host.startActivity(android.content.Intent.createChooser(send,"Диагностика One Signature"))
         }
     }
+    @Volatile private var preparationMs = 0L
+    @Volatile private var inferenceMs = 0L
+    @UsedByGodot fun timings():String = "Подготовка файла ${preparationMs} мс · Вызов JNI ${inferenceMs} мс"
     @UsedByGodot fun analyze(sys:String, user:String, grammar:String):Boolean {
         val a = activity ?: return false
         if(busy) return false
@@ -81,8 +84,12 @@ class LocalAI(godot: Godot): GodotPlugin(godot) {
         worker.execute {
             try {
                 val file = File(a.filesDir, "qwen-$HASH.gguf")
+                val begin = android.os.SystemClock.elapsedRealtime()
                 if(file.length()!=396705472L) copyModel(a.assets.open("weights.gguf"), file)
+                val ready = android.os.SystemClock.elapsedRealtime()
+                preparationMs = ready - begin
                 result = String(infer(file.absolutePath.toByteArray(), sys.toByteArray(), user.toByteArray(), grammar.toByteArray()),Charsets.UTF_8)
+                inferenceMs = android.os.SystemClock.elapsedRealtime() - ready
                 if(result.isEmpty()) result = "EMPTY"
             } catch(e:Exception) { result = "MODEL" }
             finally { busy = false }
